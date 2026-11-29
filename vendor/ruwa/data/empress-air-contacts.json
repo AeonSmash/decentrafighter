@@ -1,0 +1,46 @@
+{
+  "air-jab": {
+    "sourcePoint": [
+      1507,
+      224
+    ],
+    "point": [
+      31.1,
+      72.13
+    ],
+    "radius": 8
+  },
+  "air-cross": {
+    "sourcePoint": [
+      1482,
+      306
+    ],
+    "point": [
+      24.02,
+      49.94
+    ],
+    "radius": 8
+  },
+  "air-kick": {
+    "sourcePoint": [
+      1888,
+      305
+    ],
+    "point": [
+      51.71,
+      35.77
+    ],
+    "radius": 8
+  },
+  "air-heel": {
+    "sourcePoint": [
+      1495,
+      468
+    ],
+    "point": [
+      41.84,
+      13.48
+    ],
+    "radius": 8
+  }
+}

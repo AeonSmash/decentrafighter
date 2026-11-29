@@ -1,0 +1,66 @@
+{
+  "ontherise-v2/double-trouble.png": {
+    "width": 1024,
+    "height": 1024
+  },
+  "ontherise-chain-v1/chain-0.png": {
+    "width": 1024,
+    "height": 1024
+  },
+  "ontherise-chain-v1/chain-1.png": {
+    "width": 1024,
+    "height": 1024
+  },
+  "ontherise-motion-v1/motion-0.png": {
+    "width": 1024,
+    "height": 1024
+  },
+  "ontherise-motion-v1/motion-1.png": {
+    "width": 1024,
+    "height": 1024
+  },
+  "ontherise-motion-v1/motion-2.png": {
+    "width": 1024,
+    "height": 1024
+  },
+  "ontherise-motion-v1/motion-3.png": {
+    "width": 1024,
+    "height": 1024
+  },
+  "ontherise-motion-v1/motion-4.png": {
+    "width": 1024,
+    "height": 512
+  },
+  "ontherise-normals-v1/normals-0.png": {
+    "width": 1024,
+    "height": 1024
+  },
+  "ontherise-normals-v1/normals-1.png": {
+    "width": 1024,
+    "height": 1024
+  },
+  "ontherise-normals-v1/normals-2.png": {
+    "width": 1024,
+    "height": 1024
+  },
+  "ontherise-normals-v1/normals-3.png": {
+    "width": 1024,
+    "height": 256
+  },
+  "ontherise-grapple-v1/grapple-0.png": {
+    "width": 1024,
+    "height": 1024
+  },
+  "ontherise-grapple-v1/grapple-1.png": {
+    "width": 1024,
+    "height": 768
+  },
+  "ontherise-hypnosis-v1/hypnosis.png": {
+    "width": 1024,
+    "height": 768
+  },
+  "ontherise-rush-v1/rush.png": {
+    "width": 1024,
+    "height": 768
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "rainbow-riot": {
+    "source": [
+      1497,
+      167
+    ],
+    "point": [
+      27.02,
+      84.54
+    ],
+    "radius": 8
+  },
+  "glitch-queen": {
+    "source": [
+      1508,
+      156
+    ],
+    "point": [
+      30.47,
+      87.86
+    ],
+    "radius": 8
+  }
+}

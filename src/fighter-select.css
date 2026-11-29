@@ -1,0 +1,51 @@
+#fighter-select-menu{position:fixed;inset:0;z-index:30;background:#090913f8;color:#fff0d5;overflow:auto;display:grid;place-items:center;font-family:Arial,sans-serif}
+#fighter-select-menu[hidden]{display:none}
+.select-shell{width:min(1180px,calc(100vw - 64px));padding:20px 38px 22px;margin:32px auto;box-sizing:border-box;background:#11101e url('/art/fighter-select-v1/theatre.png') center/cover;border:1px solid #7f5d6b;box-shadow:0 0 70px #000;position:relative}
+.select-shell::after{content:'';position:absolute;inset:-28px;pointer-events:none;border:40px solid transparent;border-image:url('/art/fighter-select-v1/ornate-border.png') 64 / 40px / 0 stretch}
+.select-header{padding:0!important;display:flex;justify-content:space-between;align-items:center;border:0!important;background:none!important;letter-spacing:.18em;font-size:11px;height:36px}
+.select-header b{margin-left:14px;color:#c49086;font-weight:normal}
+#fighter-select-menu button{font-family:inherit;cursor:pointer;border:0;background:transparent;color:inherit;border-radius:0}
+#fighter-select-menu button:focus-visible{outline:3px solid #7cfff0;outline-offset:3px}
+#fighter-select-menu button:disabled{opacity:.5;cursor:wait}
+#fighter-select-menu .menu-exit{font-size:11px;letter-spacing:.09em;background:url('/art/fighter-select-v1/button.png') center/100% 100%;padding:12px 20px}
+.select-title{display:block;width:min(800px,90%);height:auto;margin:0 auto}
+.select-status{display:flex;justify-content:space-between;color:#e4b96b;font-size:11px;letter-spacing:.17em;margin:0 0 22px}
+.selection-body{display:grid;grid-template-columns: minmax(270px,.92fr) minmax(390px,1.25fr);gap:36px}
+.selected-hero{position:relative;aspect-ratio:1;align-self:start;background:#191428;overflow:hidden}
+.hero-portrait{position:absolute;inset:9px;background:url('/art/fighter-select-v1/portraits.png') 0 0/200% 100%}
+.hero-border{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.fighter-card[aria-pressed=true] .card-frame{animation:selection-bloom 400ms ease-in-out infinite}
+@keyframes selection-bloom{0%,100%{filter:none}50%{filter:hue-rotate(55deg) saturate(2.4) brightness(1.13) drop-shadow(0 0 6px #7dff4d)}}
+.selected-badge{position:absolute;top:16px;left:16px;background:#f3cf70;color:#1c152b;font-weight:900;font-size:12px;padding:6px 12px;letter-spacing:.12em}
+.hero-caption{position:absolute;bottom:9px;left:9px;right:9px;padding:35px 22px 16px;background:linear-gradient(transparent,#100c20ed 45%)}
+.hero-caption small{color:#f2c16b;letter-spacing:.18em;font-size:11px}
+.hero-caption h2{font-size:clamp(24px,3vw,44px);font-style:italic;line-height:1;margin:8px 0;letter-spacing:-.03em}
+.hero-caption p{font-size:14px;margin:0;color:#e4cada}
+.roster-label{font-size:12px;color:#eccc89;letter-spacing:.1em;display:flex;justify-content:space-between;gap:8px;margin-bottom:10px;font-weight:bold}
+.roster-label small{font-weight:normal;color:#a09bb6;letter-spacing:0}
+.select-roster{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;max-width:554px}.select-details{min-width:0}
+#fighter-select-menu .fighter-card{position:relative;width:100%;height:auto;aspect-ratio:128/146;padding:0;min-width:0}
+.card-portrait{display:block;position:absolute;top:4px;left:4px;width:calc(100% - 8px);height:auto;aspect-ratio:1;background:url('/art/fighter-select-v1/portraits.png') 0 0/200% 100%}
+.card-frame{position:absolute;width:100%;height:auto;left:0;top:0}
+.card-name{position:absolute;bottom:0;left:0;width:100%;font-size:10px;letter-spacing:.07em;font-weight:bold}
+.card-check{position:absolute;top:3px;left:3px;background:#ffdf85;color:#171326;font-weight:900;padding:3px 8px;font-size:11px;display:none}
+.fighter-card[aria-pressed=true] .card-check{display:block}
+.fighter-card[aria-pressed=true] .card-name{color:#ffe291}
+.future-card{height:122px;width:122px;background:#13132499 url('/art/fighter-select-v1/frame.png') center/100% 100%;display:grid;align-content:center;justify-items:center;opacity:.42}
+.future-card b{font-size:54px;font-weight:normal;color:#8c8098}.future-card span{font-size:8px;letter-spacing:.05em}
+.fighter-summary{min-height:100px;padding:12px 0}.fighter-summary>strong{color:#f6b3a1;font-size:11px;letter-spacing:.14em}.fighter-summary p{color:#d6d0df;font-size:13px;line-height:1.5;max-width:470px;margin:7px 0 10px}
+#fighter-signatures{display:flex;flex-wrap:wrap;gap:6px}#fighter-signatures span{background:url('/art/fighter-select-v1/button-muted.png') center/100% 100%;font-size:10px;padding:8px 11px;color:#eadbbf}
+.music-picker{padding:16px 18px 10px;background:url('/art/fighter-select-v1/panel.png') center/100% 100%}
+.music-options{display:flex;gap:6px;margin-bottom:10px}
+#fighter-select-menu .music-options button{flex:1;background:url('/art/fighter-select-v1/button.png') center/100% 100%;padding:8px;font-size:10px;letter-spacing:.12em}
+#fighter-select-menu .music-options button[aria-pressed=true]{background-image:url('/art/fighter-select-v1/button-active.png');color:#211529;font-weight:bold}
+.music-now{display:flex;align-items:center;gap:8px}.music-now img{width:27px;height:27px}.music-now>div{flex:1}.music-now strong{font-size:12px}.music-now small{display:block;font-size:10px;color:#b1a9be;margin-top:4px}
+#fighter-select-menu #preview-fight-music{font-size:10px;padding:8px;background:url('/art/fighter-select-v1/button.png') center/100% 100%}
+.music-level{display:flex;gap:12px;align-items:center;font-size:9px;color:#bcb0c5;margin:12px 0 0;letter-spacing:.07em}.music-level input{flex:1;min-width:0;accent-color:#f1cd74}.music-level output{width:30px}#music-status{font-size:10px;line-height:1.3;color:#a99cb3;margin:6px 0 0}
+.selection-footer{display:grid;grid-template-columns:1.2fr .9fr;gap:12px 30px;margin-top:22px;align-items:center}.select-basics{font-size:12px;line-height:1.9;color:#c9bfce}.select-basics b{color:#ebc783;font-size:10px;margin-right:7px;letter-spacing:.08em}
+#fighter-select-menu .select-start{width:100%;height:58px;background:url('/art/fighter-select-v1/button-active.png') center/100% 100%;color:#241326;font-size:23px;font-weight:900;font-style:italic;letter-spacing:.04em;text-transform:uppercase}
+.select-budget{grid-column:1/-1;text-align:center;color:#b3a3bb;font-size:10px;margin:0}.select-budget strong{color:#d7cabb;font-weight:normal}
+@media(max-width:950px){.select-shell{padding:15px 18px}.selection-body{grid-template-columns:minmax(170px,.8fr) minmax(300px,1.2fr);gap:18px}.hero-caption{padding:28px 12px 12px}.hero-caption h2{font-size:24px}.select-header{font-size:9px}.select-header b{display:none}.select-status{margin-bottom:12px}.select-roster{gap:8px}.future-card{display:none}.select-title{width:90%}.selection-footer{gap:8px 12px}.select-basics{font-size:10px}.roster-label small{display:none}}
+@media(max-width:560px){.selection-body{grid-template-columns:1fr}.selected-hero{display:none}.select-shell{width:calc(100% - 32px);margin:18px auto;padding:15px 14px;border:0}.select-shell::after{inset:-14px;border-image-width:24px}.select-status{font-size:9px}.selection-footer{grid-template-columns:1fr}.selection-body{gap:0}.select-roster{justify-content:center}.select-budget{grid-column:1}.select-title{width:100%}.select-basics{font-size:11px}.select-details{max-width:440px;margin:auto;width:100%}}
+
+#starter-lesson{padding:10px 12px;margin:0 0 12px;background:#100d1ed9;border-left:3px solid #eccc89;font-size:12px;line-height:1.4}#starter-lesson strong{font-size:11px;letter-spacing:.1em;color:#eccc89}#starter-lesson p{margin:5px 0}

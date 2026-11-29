@@ -1,0 +1,675 @@
+{
+  "cell": 192,
+  "root": [
+    96,
+    168
+  ],
+  "bodyHeight": 113,
+  "clips": {
+    "jab": [
+      {
+        "sheet": "normals-0.png",
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 0
+      },
+      {
+        "sheet": "normals-0.png",
+        "x": 192,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 1
+      },
+      {
+        "sheet": "normals-0.png",
+        "x": 384,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 2
+      },
+      {
+        "sheet": "normals-0.png",
+        "x": 576,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 3
+      },
+      {
+        "sheet": "normals-0.png",
+        "x": 768,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 4
+      },
+      {
+        "sheet": "normals-0.png",
+        "x": 0,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 5
+      },
+      {
+        "sheet": "normals-0.png",
+        "x": 192,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 6
+      },
+      {
+        "sheet": "normals-0.png",
+        "x": 384,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 7
+      },
+      {
+        "sheet": "normals-0.png",
+        "x": 576,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 8
+      },
+      {
+        "sheet": "normals-0.png",
+        "x": 768,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 9
+      }
+    ],
+    "cross": [
+      {
+        "sheet": "normals-0.png",
+        "x": 0,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 0
+      },
+      {
+        "sheet": "normals-0.png",
+        "x": 192,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 1
+      },
+      {
+        "sheet": "normals-0.png",
+        "x": 384,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 2
+      },
+      {
+        "sheet": "normals-0.png",
+        "x": 576,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 3
+      },
+      {
+        "sheet": "normals-0.png",
+        "x": 768,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 4
+      },
+      {
+        "sheet": "normals-0.png",
+        "x": 0,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 5
+      },
+      {
+        "sheet": "normals-0.png",
+        "x": 192,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 6
+      },
+      {
+        "sheet": "normals-0.png",
+        "x": 384,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 7
+      },
+      {
+        "sheet": "normals-0.png",
+        "x": 576,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 8
+      },
+      {
+        "sheet": "normals-0.png",
+        "x": 768,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 9
+      }
+    ],
+    "front-kick": [
+      {
+        "sheet": "normals-1.png",
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 0
+      },
+      {
+        "sheet": "normals-1.png",
+        "x": 192,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 1
+      },
+      {
+        "sheet": "normals-1.png",
+        "x": 384,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 2
+      },
+      {
+        "sheet": "normals-1.png",
+        "x": 576,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 3
+      },
+      {
+        "sheet": "normals-1.png",
+        "x": 768,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 4
+      },
+      {
+        "sheet": "normals-1.png",
+        "x": 0,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 5
+      },
+      {
+        "sheet": "normals-1.png",
+        "x": 192,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 6
+      },
+      {
+        "sheet": "normals-1.png",
+        "x": 384,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 7
+      },
+      {
+        "sheet": "normals-1.png",
+        "x": 576,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 8
+      },
+      {
+        "sheet": "normals-1.png",
+        "x": 768,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 9
+      }
+    ],
+    "roundhouse": [
+      {
+        "sheet": "normals-1.png",
+        "x": 0,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 0
+      },
+      {
+        "sheet": "normals-1.png",
+        "x": 192,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 1
+      },
+      {
+        "sheet": "normals-1.png",
+        "x": 384,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 2
+      },
+      {
+        "sheet": "normals-1.png",
+        "x": 576,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 3
+      },
+      {
+        "sheet": "normals-1.png",
+        "x": 768,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 4
+      },
+      {
+        "sheet": "normals-1.png",
+        "x": 0,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 5
+      },
+      {
+        "sheet": "normals-1.png",
+        "x": 192,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 6
+      },
+      {
+        "sheet": "normals-1.png",
+        "x": 384,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 7
+      },
+      {
+        "sheet": "normals-1.png",
+        "x": 576,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 8
+      },
+      {
+        "sheet": "normals-1.png",
+        "x": 768,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 9
+      }
+    ],
+    "crouch-jab": [
+      {
+        "sheet": "normals-2.png",
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 0
+      },
+      {
+        "sheet": "normals-2.png",
+        "x": 192,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 1
+      },
+      {
+        "sheet": "normals-2.png",
+        "x": 384,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 2
+      },
+      {
+        "sheet": "normals-2.png",
+        "x": 576,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 3
+      },
+      {
+        "sheet": "normals-2.png",
+        "x": 768,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 4
+      },
+      {
+        "sheet": "normals-2.png",
+        "x": 0,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 5
+      },
+      {
+        "sheet": "normals-2.png",
+        "x": 192,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 6
+      },
+      {
+        "sheet": "normals-2.png",
+        "x": 384,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 7
+      },
+      {
+        "sheet": "normals-2.png",
+        "x": 576,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 8
+      },
+      {
+        "sheet": "normals-2.png",
+        "x": 768,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 9
+      }
+    ],
+    "crouch-cross": [
+      {
+        "sheet": "normals-2.png",
+        "x": 0,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 0
+      },
+      {
+        "sheet": "normals-2.png",
+        "x": 192,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 1
+      },
+      {
+        "sheet": "normals-2.png",
+        "x": 384,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 2
+      },
+      {
+        "sheet": "normals-2.png",
+        "x": 576,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 3
+      },
+      {
+        "sheet": "normals-2.png",
+        "x": 768,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 4
+      },
+      {
+        "sheet": "normals-2.png",
+        "x": 0,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 5
+      },
+      {
+        "sheet": "normals-2.png",
+        "x": 192,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 6
+      },
+      {
+        "sheet": "normals-2.png",
+        "x": 384,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 7
+      },
+      {
+        "sheet": "normals-2.png",
+        "x": 576,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 8
+      },
+      {
+        "sheet": "normals-2.png",
+        "x": 768,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 9
+      }
+    ],
+    "crouch-kick": [
+      {
+        "sheet": "normals-3.png",
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 0
+      },
+      {
+        "sheet": "normals-3.png",
+        "x": 192,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 1
+      },
+      {
+        "sheet": "normals-3.png",
+        "x": 384,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 2
+      },
+      {
+        "sheet": "normals-3.png",
+        "x": 576,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 3
+      },
+      {
+        "sheet": "normals-3.png",
+        "x": 768,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 4
+      },
+      {
+        "sheet": "normals-3.png",
+        "x": 0,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 5
+      },
+      {
+        "sheet": "normals-3.png",
+        "x": 192,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 6
+      },
+      {
+        "sheet": "normals-3.png",
+        "x": 384,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 7
+      },
+      {
+        "sheet": "normals-3.png",
+        "x": 576,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 8
+      },
+      {
+        "sheet": "normals-3.png",
+        "x": 768,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 9
+      }
+    ],
+    "crouch-heel": [
+      {
+        "sheet": "normals-3.png",
+        "x": 0,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 0
+      },
+      {
+        "sheet": "normals-3.png",
+        "x": 192,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 1
+      },
+      {
+        "sheet": "normals-3.png",
+        "x": 384,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 2
+      },
+      {
+        "sheet": "normals-3.png",
+        "x": 576,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 3
+      },
+      {
+        "sheet": "normals-3.png",
+        "x": 768,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 4
+      },
+      {
+        "sheet": "normals-3.png",
+        "x": 0,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 5
+      },
+      {
+        "sheet": "normals-3.png",
+        "x": 192,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 6
+      },
+      {
+        "sheet": "normals-3.png",
+        "x": 384,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 7
+      },
+      {
+        "sheet": "normals-3.png",
+        "x": 576,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 8
+      },
+      {
+        "sheet": "normals-3.png",
+        "x": 768,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 9
+      }
+    ]
+  },
+  "sheets": [
+    "normals-0.png",
+    "normals-1.png",
+    "normals-2.png",
+    "normals-3.png"
+  ],
+  "decodedBytesBeforeMips": 12582912,
+  "status": "browser-rehearsal",
+  "pngBytes": 1396325
+}

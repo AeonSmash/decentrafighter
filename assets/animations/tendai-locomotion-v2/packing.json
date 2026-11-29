@@ -1,0 +1,544 @@
+{
+  "walk": {
+    "source": "assets\\animations\\tendai-locomotion-v2\\source\\advance-guided.png",
+    "sourceSha256": "3bc7cec7b3fd38c09e2b6031b99b05ae99436988f21020e3020ae2a1dd29cbbd",
+    "scale": 0.2833652007648184,
+    "headWidthAtRuntime": 29.640000000000004,
+    "stride": 86,
+    "corrections": [
+      0.0,
+      -1.0999999999999996,
+      1.3000000000000007,
+      -3.3000000000000007,
+      1.1000000000000014,
+      0.0,
+      -1.5999999999999996,
+      -1.6999999999999993,
+      2.1999999999999993,
+      2.1000000000000014
+    ],
+    "frames": [
+      {
+        "sourceBounds": [
+          58,
+          16,
+          333,
+          405
+        ],
+        "uniformScale": 0.2833652007648184,
+        "translation": [
+          43,
+          58
+        ],
+        "alphaBounds": [
+          43,
+          58,
+          121,
+          168
+        ],
+        "support": {
+          "foot": "rear",
+          "x": 12.0,
+          "y": 1
+        },
+        "pixelSha256": "12c61270d8d83f4adb6e85bd84919f06365fdd2ec07f65ac05ba1d132a6d1064"
+      },
+      {
+        "sourceBounds": [
+          455,
+          16,
+          664,
+          405
+        ],
+        "uniformScale": 0.2833652007648184,
+        "translation": [
+          56,
+          58
+        ],
+        "alphaBounds": [
+          56,
+          58,
+          115,
+          168
+        ],
+        "support": {
+          "foot": "rear",
+          "x": 4.5,
+          "y": 1
+        },
+        "pixelSha256": "81a7e027527ee028ce2b197d3242e17c8c759e5fefdf2b39a93a9b28cfff21d3"
+      },
+      {
+        "sourceBounds": [
+          842,
+          15,
+          1007,
+          405
+        ],
+        "uniformScale": 0.2833652007648184,
+        "translation": [
+          66,
+          57
+        ],
+        "alphaBounds": [
+          66,
+          57,
+          113,
+          168
+        ],
+        "support": {
+          "foot": "rear",
+          "x": -6.5,
+          "y": 1
+        },
+        "pixelSha256": "54e7a570d96b8ae92e3c36a814f9e86b292a617f149678a35d4a4faa702465a6"
+      },
+      {
+        "sourceBounds": [
+          1200,
+          15,
+          1368,
+          405
+        ],
+        "uniformScale": 0.2833652007648184,
+        "translation": [
+          66,
+          57
+        ],
+        "alphaBounds": [
+          66,
+          57,
+          114,
+          168
+        ],
+        "support": {
+          "foot": "rear",
+          "x": -10.5,
+          "y": 1
+        },
+        "pixelSha256": "be46014b3fb206e6fa88429c8770b2e27489014ab72b8c331ed6c3906e6ea812"
+      },
+      {
+        "sourceBounds": [
+          1546,
+          14,
+          1762,
+          405
+        ],
+        "uniformScale": 0.2833652007648184,
+        "translation": [
+          59,
+          57
+        ],
+        "alphaBounds": [
+          59,
+          57,
+          120,
+          168
+        ],
+        "support": {
+          "foot": "rear",
+          "x": -23.5,
+          "y": 1
+        },
+        "pixelSha256": "e5f3f642bca4b2faef731f0d719cd89885ffff79220695c97de65f5d33285863"
+      },
+      {
+        "sourceBounds": [
+          70,
+          437,
+          329,
+          828
+        ],
+        "uniformScale": 0.2833652007648184,
+        "translation": [
+          46,
+          57
+        ],
+        "alphaBounds": [
+          46,
+          57,
+          119,
+          168
+        ],
+        "support": {
+          "foot": "lead",
+          "x": 10.0,
+          "y": 1
+        },
+        "pixelSha256": "ec482f5d3e922907d97108111a8d5d57ad575eed9b3f25fc7baa55510478da07"
+      },
+      {
+        "sourceBounds": [
+          450,
+          439,
+          657,
+          828
+        ],
+        "uniformScale": 0.2833652007648184,
+        "translation": [
+          54,
+          58
+        ],
+        "alphaBounds": [
+          54,
+          58,
+          113,
+          168
+        ],
+        "support": {
+          "foot": "lead",
+          "x": 3.0,
+          "y": 1
+        },
+        "pixelSha256": "685dcc31d26ef86300464943227e85e154dc450b803fc80d75703f2035dac3a7"
+      },
+      {
+        "sourceBounds": [
+          841,
+          440,
+          1007,
+          828
+        ],
+        "uniformScale": 0.2833652007648184,
+        "translation": [
+          66,
+          58
+        ],
+        "alphaBounds": [
+          66,
+          58,
+          113,
+          168
+        ],
+        "support": {
+          "foot": "lead",
+          "x": -5.5,
+          "y": 1
+        },
+        "pixelSha256": "dda645a6791711e9322734c848d71259f8f58364b93bbb36f3fa8786379cc5bd"
+      },
+      {
+        "sourceBounds": [
+          1201,
+          440,
+          1370,
+          828
+        ],
+        "uniformScale": 0.2833652007648184,
+        "translation": [
+          66,
+          58
+        ],
+        "alphaBounds": [
+          66,
+          58,
+          114,
+          168
+        ],
+        "support": {
+          "foot": "lead",
+          "x": -18.0,
+          "y": 1
+        },
+        "pixelSha256": "beaeb7cc6a53b6559d25b76ed66e1d5c01eff5c1e7984cb27c53df007fc08abb"
+      },
+      {
+        "sourceBounds": [
+          1531,
+          441,
+          1760,
+          828
+        ],
+        "uniformScale": 0.2833652007648184,
+        "translation": [
+          55,
+          58
+        ],
+        "alphaBounds": [
+          55,
+          58,
+          120,
+          168
+        ],
+        "support": {
+          "foot": "lead",
+          "x": -26.5,
+          "y": 1
+        },
+        "pixelSha256": "0fdbf26b61e515240f326445c05e3a1115efb3f5a965d5c5c93f068c3b6f8f57"
+      }
+    ]
+  },
+  "walk-back": {
+    "source": "assets\\animations\\tendai-locomotion-v2\\source\\retreat-guided.png",
+    "sourceSha256": "c5c14565d6ad9f520ebb8925e326921a98dffda3756e5f5c14c6f45ab2e2859f",
+    "scale": 0.3009137055837564,
+    "headWidthAtRuntime": 29.640000000000004,
+    "stride": 110,
+    "corrections": [
+      0.0,
+      -3.5,
+      -3.5,
+      -11.5,
+      -4.5,
+      0.0,
+      -2.5,
+      -5.5,
+      -9.5,
+      -8.5
+    ],
+    "frames": [
+      {
+        "sourceBounds": [
+          62,
+          19,
+          344,
+          399
+        ],
+        "uniformScale": 0.3009137055837564,
+        "translation": [
+          39,
+          54
+        ],
+        "alphaBounds": [
+          39,
+          54,
+          124,
+          168
+        ],
+        "support": {
+          "foot": "lead",
+          "x": -45.5,
+          "y": 1
+        },
+        "pixelSha256": "a6b89d3c935db9ac164a438b95504b908f0dda953fbe7345796ab1e9584f6fc5"
+      },
+      {
+        "sourceBounds": [
+          464,
+          19,
+          666,
+          400
+        ],
+        "uniformScale": 0.3009137055837564,
+        "translation": [
+          54,
+          53
+        ],
+        "alphaBounds": [
+          54,
+          53,
+          115,
+          168
+        ],
+        "support": {
+          "foot": "lead",
+          "x": -31.0,
+          "y": 1
+        },
+        "pixelSha256": "f8038696d843985c57d8647060cff19d0b76183188671e1dfa950c2f9d55f6a6"
+      },
+      {
+        "sourceBounds": [
+          862,
+          20,
+          1028,
+          398
+        ],
+        "uniformScale": 0.3009137055837564,
+        "translation": [
+          64,
+          54
+        ],
+        "alphaBounds": [
+          64,
+          54,
+          114,
+          168
+        ],
+        "support": {
+          "foot": "lead",
+          "x": -20.0,
+          "y": 1
+        },
+        "pixelSha256": "4abc066b0caa3637acba7fd2042b350f265bc578e13002e7a32514af05cc4b18"
+      },
+      {
+        "sourceBounds": [
+          1219,
+          20,
+          1389,
+          397
+        ],
+        "uniformScale": 0.3009137055837564,
+        "translation": [
+          64,
+          55
+        ],
+        "alphaBounds": [
+          64,
+          55,
+          115,
+          168
+        ],
+        "support": {
+          "foot": "lead",
+          "x": -1.0,
+          "y": 1
+        },
+        "pixelSha256": "f3a2f4d99c0c4577e9333ab66578a42654dd643211ad375c8f09c571bc6c7a19"
+      },
+      {
+        "sourceBounds": [
+          1559,
+          18,
+          1757,
+          400
+        ],
+        "uniformScale": 0.3009137055837564,
+        "translation": [
+          54,
+          53
+        ],
+        "alphaBounds": [
+          54,
+          53,
+          114,
+          168
+        ],
+        "support": {
+          "foot": "lead",
+          "x": 3.0,
+          "y": 1
+        },
+        "pixelSha256": "3d17254cfdacb927848967280110e7adbebbcc76c9441d4b6efe851b0bd1bfa1"
+      },
+      {
+        "sourceBounds": [
+          63,
+          441,
+          329,
+          827
+        ],
+        "uniformScale": 0.3009137055837564,
+        "translation": [
+          39,
+          52
+        ],
+        "alphaBounds": [
+          39,
+          52,
+          119,
+          168
+        ],
+        "support": {
+          "foot": "rear",
+          "x": -45.0,
+          "y": 1
+        },
+        "pixelSha256": "e0741ecef60d7b5b85da40deb8a451a1c041b0f7e94f0d40bbc595e82cef8948"
+      },
+      {
+        "sourceBounds": [
+          454,
+          441,
+          666,
+          826
+        ],
+        "uniformScale": 0.3009137055837564,
+        "translation": [
+          51,
+          52
+        ],
+        "alphaBounds": [
+          51,
+          52,
+          115,
+          168
+        ],
+        "support": {
+          "foot": "rear",
+          "x": -31.5,
+          "y": 1
+        },
+        "pixelSha256": "fc70e8f7e3ee597697e0cc865f701ff1d5ce19c9582983160c76de5eec9062de"
+      },
+      {
+        "sourceBounds": [
+          856,
+          442,
+          1027,
+          827
+        ],
+        "uniformScale": 0.3009137055837564,
+        "translation": [
+          64,
+          52
+        ],
+        "alphaBounds": [
+          64,
+          52,
+          115,
+          168
+        ],
+        "support": {
+          "foot": "rear",
+          "x": -17.5,
+          "y": 1
+        },
+        "pixelSha256": "84b05c5922f0f26307cc9fc84f6c1a76d0ed01be9d87ac3fea03dbc5da422d0d"
+      },
+      {
+        "sourceBounds": [
+          1208,
+          443,
+          1381,
+          827
+        ],
+        "uniformScale": 0.3009137055837564,
+        "translation": [
+          64,
+          52
+        ],
+        "alphaBounds": [
+          64,
+          52,
+          116,
+          168
+        ],
+        "support": {
+          "foot": "rear",
+          "x": -2.5,
+          "y": 1
+        },
+        "pixelSha256": "59a85430099851ffd017603155247d5fb1504b314aa73b3c6063d9a3e93ec797"
+      },
+      {
+        "sourceBounds": [
+          1537,
+          444,
+          1762,
+          828
+        ],
+        "uniformScale": 0.3009137055837564,
+        "translation": [
+          50,
+          52
+        ],
+        "alphaBounds": [
+          50,
+          52,
+          118,
+          168
+        ],
+        "support": {
+          "foot": "rear",
+          "x": 7.5,
+          "y": 1
+        },
+        "pixelSha256": "2c6ed254a17de7b39b60e2c653a3b52da3a41b84b04e5284982bf5ba9723e1a4"
+      }
+    ]
+  }
+}

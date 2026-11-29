@@ -1,0 +1,23 @@
+Decentra Fighter — separate licenses for code and creative content
+
+Copyright (c) 2026 AeonSmash and the respective contributors/rightsholders.
+
+The original software source code, tests, build scripts, technical configuration
+and functional runtime data in this release are licensed under the MIT License
+in LICENSE-CODE. This includes the bounded copy of the Ruwa combat/pilot code
+distributed in vendor/ruwa/src and its functional data and tests. It does not
+relicense any upstream repository or any other Aeonic Framework project.
+
+Original artwork, animation drawings, sprites, textures, models, music, sound,
+recordings, characters, story, lore, dialogue, narrative/design documents,
+branding and all Aeonic Framework story components are NOT covered by the MIT
+grant. They remain reserved under LICENSE-CONTENT, including creative content
+embedded in code or data files. Their location or format does not change this.
+
+These content restrictions do not limit the MIT rights in software logic,
+algorithms, mechanics, interfaces or functional data. Replace protected content
+with your own properly licensed material when reusing the open-source code.
+
+Third-party material retains its own licenses and notices. Character owners'
+rights and permissions are not transferred by this release. See LICENSING.md
+and THIRD_PARTY_NOTICES.md for the scope and attribution.

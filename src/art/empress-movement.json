@@ -1,0 +1,1005 @@
+{
+  "cell": 192,
+  "root": [
+    96,
+    168
+  ],
+  "bodyHeight": 113,
+  "clips": {
+    "walk": [
+      {
+        "sheet": "movement-0.png",
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 0
+      },
+      {
+        "sheet": "movement-0.png",
+        "x": 192,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 1
+      },
+      {
+        "sheet": "movement-0.png",
+        "x": 384,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 2
+      },
+      {
+        "sheet": "movement-0.png",
+        "x": 576,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 3
+      },
+      {
+        "sheet": "movement-0.png",
+        "x": 768,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 4
+      },
+      {
+        "sheet": "movement-0.png",
+        "x": 0,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 5
+      },
+      {
+        "sheet": "movement-0.png",
+        "x": 192,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 6
+      },
+      {
+        "sheet": "movement-0.png",
+        "x": 384,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 7
+      },
+      {
+        "sheet": "movement-0.png",
+        "x": 576,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 8
+      },
+      {
+        "sheet": "movement-0.png",
+        "x": 768,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 9
+      }
+    ],
+    "jump": [
+      {
+        "sheet": "movement-0.png",
+        "x": 0,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 0
+      },
+      {
+        "sheet": "movement-0.png",
+        "x": 192,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 1
+      },
+      {
+        "sheet": "movement-0.png",
+        "x": 384,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 2
+      },
+      {
+        "sheet": "movement-0.png",
+        "x": 576,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 3
+      },
+      {
+        "sheet": "movement-0.png",
+        "x": 768,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 4
+      },
+      {
+        "sheet": "movement-0.png",
+        "x": 0,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 5
+      },
+      {
+        "sheet": "movement-0.png",
+        "x": 192,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 6
+      },
+      {
+        "sheet": "movement-0.png",
+        "x": 384,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 7
+      },
+      {
+        "sheet": "movement-0.png",
+        "x": 576,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 8
+      },
+      {
+        "sheet": "movement-0.png",
+        "x": 768,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 9
+      }
+    ],
+    "guard": [
+      {
+        "sheet": "movement-1.png",
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 0
+      },
+      {
+        "sheet": "movement-1.png",
+        "x": 192,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 1
+      },
+      {
+        "sheet": "movement-1.png",
+        "x": 384,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 2
+      },
+      {
+        "sheet": "movement-1.png",
+        "x": 576,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 3
+      },
+      {
+        "sheet": "movement-1.png",
+        "x": 768,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 4
+      },
+      {
+        "sheet": "movement-1.png",
+        "x": 0,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 5
+      },
+      {
+        "sheet": "movement-1.png",
+        "x": 192,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 6
+      },
+      {
+        "sheet": "movement-1.png",
+        "x": 384,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 7
+      },
+      {
+        "sheet": "movement-1.png",
+        "x": 576,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 8
+      },
+      {
+        "sheet": "movement-1.png",
+        "x": 768,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 9
+      }
+    ],
+    "crouch-guard": [
+      {
+        "sheet": "movement-1.png",
+        "x": 0,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 0
+      },
+      {
+        "sheet": "movement-1.png",
+        "x": 192,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 1
+      },
+      {
+        "sheet": "movement-1.png",
+        "x": 384,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 2
+      },
+      {
+        "sheet": "movement-1.png",
+        "x": 576,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 3
+      },
+      {
+        "sheet": "movement-1.png",
+        "x": 768,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 4
+      },
+      {
+        "sheet": "movement-1.png",
+        "x": 0,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 5
+      },
+      {
+        "sheet": "movement-1.png",
+        "x": 192,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 6
+      },
+      {
+        "sheet": "movement-1.png",
+        "x": 384,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 7
+      },
+      {
+        "sheet": "movement-1.png",
+        "x": 576,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 8
+      },
+      {
+        "sheet": "movement-1.png",
+        "x": 768,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 9
+      }
+    ],
+    "hurt-head": [
+      {
+        "sheet": "movement-2.png",
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 0
+      },
+      {
+        "sheet": "movement-2.png",
+        "x": 192,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 1
+      },
+      {
+        "sheet": "movement-2.png",
+        "x": 384,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 2
+      },
+      {
+        "sheet": "movement-2.png",
+        "x": 576,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 3
+      },
+      {
+        "sheet": "movement-2.png",
+        "x": 768,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 4
+      },
+      {
+        "sheet": "movement-2.png",
+        "x": 0,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 5
+      },
+      {
+        "sheet": "movement-2.png",
+        "x": 192,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 6
+      },
+      {
+        "sheet": "movement-2.png",
+        "x": 384,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 7
+      },
+      {
+        "sheet": "movement-2.png",
+        "x": 576,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 8
+      },
+      {
+        "sheet": "movement-2.png",
+        "x": 768,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 9
+      }
+    ],
+    "hurt-body": [
+      {
+        "sheet": "movement-2.png",
+        "x": 0,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 0
+      },
+      {
+        "sheet": "movement-2.png",
+        "x": 192,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 1
+      },
+      {
+        "sheet": "movement-2.png",
+        "x": 384,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 2
+      },
+      {
+        "sheet": "movement-2.png",
+        "x": 576,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 3
+      },
+      {
+        "sheet": "movement-2.png",
+        "x": 768,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 4
+      },
+      {
+        "sheet": "movement-2.png",
+        "x": 0,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 5
+      },
+      {
+        "sheet": "movement-2.png",
+        "x": 192,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 6
+      },
+      {
+        "sheet": "movement-2.png",
+        "x": 384,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 7
+      },
+      {
+        "sheet": "movement-2.png",
+        "x": 576,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 8
+      },
+      {
+        "sheet": "movement-2.png",
+        "x": 768,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 9
+      }
+    ],
+    "knockdown": [
+      {
+        "sheet": "movement-3.png",
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 0
+      },
+      {
+        "sheet": "movement-3.png",
+        "x": 192,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 1
+      },
+      {
+        "sheet": "movement-3.png",
+        "x": 384,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 2
+      },
+      {
+        "sheet": "movement-3.png",
+        "x": 576,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 3
+      },
+      {
+        "sheet": "movement-3.png",
+        "x": 768,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 4
+      },
+      {
+        "sheet": "movement-3.png",
+        "x": 0,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 5
+      },
+      {
+        "sheet": "movement-3.png",
+        "x": 192,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 6
+      },
+      {
+        "sheet": "movement-3.png",
+        "x": 384,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 7
+      },
+      {
+        "sheet": "movement-3.png",
+        "x": 576,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 8
+      },
+      {
+        "sheet": "movement-3.png",
+        "x": 768,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 9
+      }
+    ],
+    "getup": [
+      {
+        "sheet": "movement-3.png",
+        "x": 0,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 0
+      },
+      {
+        "sheet": "movement-3.png",
+        "x": 192,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 1
+      },
+      {
+        "sheet": "movement-3.png",
+        "x": 384,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 2
+      },
+      {
+        "sheet": "movement-3.png",
+        "x": 576,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 3
+      },
+      {
+        "sheet": "movement-3.png",
+        "x": 768,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 4
+      },
+      {
+        "sheet": "movement-3.png",
+        "x": 0,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 5
+      },
+      {
+        "sheet": "movement-3.png",
+        "x": 192,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 6
+      },
+      {
+        "sheet": "movement-3.png",
+        "x": 384,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 7
+      },
+      {
+        "sheet": "movement-3.png",
+        "x": 576,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 8
+      },
+      {
+        "sheet": "movement-3.png",
+        "x": 768,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 9
+      }
+    ],
+    "air-jab": [
+      {
+        "sheet": "movement-4.png",
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 0
+      },
+      {
+        "sheet": "movement-4.png",
+        "x": 192,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 1
+      },
+      {
+        "sheet": "movement-4.png",
+        "x": 384,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 2
+      },
+      {
+        "sheet": "movement-4.png",
+        "x": 576,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 3
+      },
+      {
+        "sheet": "movement-4.png",
+        "x": 768,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 4
+      },
+      {
+        "sheet": "movement-4.png",
+        "x": 0,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 5
+      },
+      {
+        "sheet": "movement-4.png",
+        "x": 192,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 6
+      },
+      {
+        "sheet": "movement-4.png",
+        "x": 384,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 7
+      },
+      {
+        "sheet": "movement-4.png",
+        "x": 576,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 8
+      },
+      {
+        "sheet": "movement-4.png",
+        "x": 768,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 9
+      }
+    ],
+    "air-cross": [
+      {
+        "sheet": "movement-4.png",
+        "x": 0,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 0
+      },
+      {
+        "sheet": "movement-4.png",
+        "x": 192,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 1
+      },
+      {
+        "sheet": "movement-4.png",
+        "x": 384,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 2
+      },
+      {
+        "sheet": "movement-4.png",
+        "x": 576,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 3
+      },
+      {
+        "sheet": "movement-4.png",
+        "x": 768,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 4
+      },
+      {
+        "sheet": "movement-4.png",
+        "x": 0,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 5
+      },
+      {
+        "sheet": "movement-4.png",
+        "x": 192,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 6
+      },
+      {
+        "sheet": "movement-4.png",
+        "x": 384,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 7
+      },
+      {
+        "sheet": "movement-4.png",
+        "x": 576,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 8
+      },
+      {
+        "sheet": "movement-4.png",
+        "x": 768,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 9
+      }
+    ],
+    "air-kick": [
+      {
+        "sheet": "movement-5.png",
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 0
+      },
+      {
+        "sheet": "movement-5.png",
+        "x": 192,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 1
+      },
+      {
+        "sheet": "movement-5.png",
+        "x": 384,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 2
+      },
+      {
+        "sheet": "movement-5.png",
+        "x": 576,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 3
+      },
+      {
+        "sheet": "movement-5.png",
+        "x": 768,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 4
+      },
+      {
+        "sheet": "movement-5.png",
+        "x": 0,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 5
+      },
+      {
+        "sheet": "movement-5.png",
+        "x": 192,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 6
+      },
+      {
+        "sheet": "movement-5.png",
+        "x": 384,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 7
+      },
+      {
+        "sheet": "movement-5.png",
+        "x": 576,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 8
+      },
+      {
+        "sheet": "movement-5.png",
+        "x": 768,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 9
+      }
+    ],
+    "air-heel": [
+      {
+        "sheet": "movement-5.png",
+        "x": 0,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 0
+      },
+      {
+        "sheet": "movement-5.png",
+        "x": 192,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 1
+      },
+      {
+        "sheet": "movement-5.png",
+        "x": 384,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 2
+      },
+      {
+        "sheet": "movement-5.png",
+        "x": 576,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 3
+      },
+      {
+        "sheet": "movement-5.png",
+        "x": 768,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 4
+      },
+      {
+        "sheet": "movement-5.png",
+        "x": 0,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 5
+      },
+      {
+        "sheet": "movement-5.png",
+        "x": 192,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 6
+      },
+      {
+        "sheet": "movement-5.png",
+        "x": 384,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 7
+      },
+      {
+        "sheet": "movement-5.png",
+        "x": 576,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 8
+      },
+      {
+        "sheet": "movement-5.png",
+        "x": 768,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 9
+      }
+    ]
+  },
+  "sheets": [
+    "movement-0.png",
+    "movement-1.png",
+    "movement-2.png",
+    "movement-3.png",
+    "movement-4.png",
+    "movement-5.png"
+  ],
+  "status": "browser-rehearsal",
+  "pngBytes": 2162335,
+  "decodedBytesBeforeMips": 18874368
+}

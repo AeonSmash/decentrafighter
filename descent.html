@@ -1,0 +1,9 @@
+<!doctype html><html><head><meta charset="UTF-8"><title>Tendai aerial follow-up</title><style>
+body{margin:0;background:#14101d;color:#fff2d5;font:17px system-ui}main{max-width:1100px;margin:auto;padding:20px}h1{margin:0}button,select{font:inherit;padding:10px;background:#34263d;color:#fff2d5;border:1px solid #947143;border-radius:5px}nav{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}canvas{width:100%}input[type=range]{width:100%}p{color:#c5b6cd}
+</style></head><body><main><h1>Tendai — descending barrage</h1><p>Shared combat rehearsal. S + Space uppercut; release S and Space, then tap Space at the gold airborne cue. Browser fight uses Q. Three descending contacts, ground punch, jump-off.</p><nav>
+<select id="enemy"><option value="curtain-rigger">Curtain Rigger</option><option value="counterweight-rigger">Counterweight Rigger</option><option value="midnight-marionette">Midnight Marionette</option></select>
+<select id="facing"><option value="1">Facing right</option><option value="-1">Facing left</option></select>
+<select id="power"><option value="base">Base</option><option value="hype">Hype</option></select>
+<select id="scenario"><option value="hit">Confirm</option><option value="late">Late confirm</option><option value="held">Held special: no follow-up</option><option value="miss">Miss</option><option value="block">Block</option></select>
+<button id="play">Pause</button><button id="sound">Enable sound</button><label><input id="effects" type="checkbox">Effects</label><label><input id="guides" type="checkbox">Contacts</label></nav>
+<div id="stage" style="position:relative;padding-top:150px"><canvas id="review" width="1100" height="650"></canvas></div><input id="scrub" type="range" min="0" max="379" value="0"><p id="status"></p></main><script type="module" src="/src/descent-review.ts"></script></body></html>

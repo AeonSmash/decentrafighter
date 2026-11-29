@@ -1,0 +1,758 @@
+{
+  "fireball-lp": {
+    "contentHash": "d50d74ae92ba24b7a3d4f367766d5623bdd0875206b72b37461e6b73c0dea58d",
+    "phaseFrames": {
+      "startup": [
+        0,
+        1,
+        2
+      ],
+      "active": [
+        3
+      ],
+      "recovery": [
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "frames": [
+      {
+        "ticks": 1,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 3,
+        "x": 20,
+        "y": -73,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 6,
+        "x": 27,
+        "y": -68,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 1,
+        "x": 43.5,
+        "y": -82.5,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 3,
+        "x": 51,
+        "y": -70,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 4,
+        "x": 35,
+        "y": -69,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 5,
+        "x": 22,
+        "y": -72,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 8,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      }
+    ],
+    "release": {
+      "x": 43.5,
+      "y": -82.5
+    }
+  },
+  "uppercut-lp": {
+    "contentHash": "92925f9f9c7db17879fb8418836c86580017379f45fa9e20799f39e2a0a27630",
+    "phaseFrames": {
+      "startup": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "active": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "recovery": [
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    "frames": [
+      {
+        "ticks": 1,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 1,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 1,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 2,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 3,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 1,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 1,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 2,
+        "x": 27.5,
+        "y": -53.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "strike": 0
+      },
+      {
+        "ticks": 1,
+        "x": 28.5,
+        "y": -62.0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "strike": 0
+      },
+      {
+        "ticks": 1,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 1,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 2,
+        "x": 20.5,
+        "y": -92.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "strike": 1
+      },
+      {
+        "ticks": 1,
+        "x": 20.0,
+        "y": -84.0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "strike": 1
+      },
+      {
+        "ticks": 1,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 1,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 1,
+        "x": 18.5,
+        "y": -112.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "strike": 1
+      },
+      {
+        "ticks": 1,
+        "x": 17.5,
+        "y": -105.0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "strike": 1
+      },
+      {
+        "ticks": 2,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 2,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 3,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 4,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 5,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 5,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 4,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      }
+    ],
+    "takeoffFrame": 18,
+    "flight": {
+      "apex": 17,
+      "settle": 18,
+      "fall": 19,
+      "landing": [
+        20,
+        21,
+        22,
+        23
+      ]
+    }
+  },
+  "fireball-hp": {
+    "contentHash": "04e2d66496c5f92054a67cf67952e5731af94e19e1ce76cc09f0fcc2328bac3f",
+    "phaseFrames": {
+      "startup": [
+        0,
+        1,
+        2
+      ],
+      "active": [
+        3
+      ],
+      "recovery": [
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "frames": [
+      {
+        "ticks": 1,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 5,
+        "x": 20,
+        "y": -73,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 9,
+        "x": 27,
+        "y": -68,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 1,
+        "x": 44.5,
+        "y": -73.0,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 5,
+        "x": 51,
+        "y": -70,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 6,
+        "x": 35,
+        "y": -69,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 7,
+        "x": 22,
+        "y": -72,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 9,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      }
+    ],
+    "release": {
+      "x": 44.5,
+      "y": -73.0
+    }
+  },
+  "uppercut-hp": {
+    "contentHash": "92925f9f9c7db17879fb8418836c86580017379f45fa9e20799f39e2a0a27630",
+    "phaseFrames": {
+      "startup": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "active": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "recovery": [
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    "frames": [
+      {
+        "ticks": 1,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 2,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 2,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 3,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 4,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 2,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 2,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 2,
+        "x": 27.5,
+        "y": -53.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "strike": 0
+      },
+      {
+        "ticks": 2,
+        "x": 28.5,
+        "y": -62.0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "strike": 0
+      },
+      {
+        "ticks": 2,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 2,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 2,
+        "x": 20.5,
+        "y": -92.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "strike": 1
+      },
+      {
+        "ticks": 2,
+        "x": 20.0,
+        "y": -84.0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "strike": 1
+      },
+      {
+        "ticks": 2,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 2,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 2,
+        "x": 18.5,
+        "y": -112.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "strike": 2
+      },
+      {
+        "ticks": 2,
+        "x": 17.5,
+        "y": -105.0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "strike": 2
+      },
+      {
+        "ticks": 3,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 3,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 4,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 6,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 7,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 6,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 6,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      }
+    ],
+    "takeoffFrame": 28,
+    "flight": {
+      "apex": 17,
+      "settle": 18,
+      "fall": 19,
+      "landing": [
+        20,
+        21,
+        22,
+        23
+      ]
+    }
+  },
+  "palm-lp": {
+    "contentHash": "74ecdc49e2f7192371e0bf40ed6ec6d736c89925baeb63073c6ee6d35094fa10",
+    "phaseFrames": {
+      "startup": [
+        0,
+        1,
+        2
+      ],
+      "active": [
+        3,
+        4
+      ],
+      "recovery": [
+        5,
+        6,
+        7
+      ]
+    },
+    "frames": [
+      {
+        "ticks": 1,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 2,
+        "x": 15,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 4,
+        "x": 21,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 2,
+        "x": 39.0,
+        "y": -78.0,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 3,
+        "x": 42.0,
+        "y": -81.0,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 3,
+        "x": 30,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 6,
+        "x": 20,
+        "y": -74,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 10,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      }
+    ]
+  },
+  "palm-hp": {
+    "contentHash": "31baacf984a85963904f7e477a5e9fd9394056f82c8d3ea1d650184db1a843e8",
+    "phaseFrames": {
+      "startup": [
+        0,
+        1,
+        2
+      ],
+      "active": [
+        3,
+        4
+      ],
+      "recovery": [
+        5,
+        6,
+        7
+      ]
+    },
+    "frames": [
+      {
+        "ticks": 1,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 3,
+        "x": 15,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 7,
+        "x": 21,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 3,
+        "x": 40.0,
+        "y": -82.0,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 5,
+        "x": 44.0,
+        "y": -83.5,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 5,
+        "x": 30,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 9,
+        "x": 20,
+        "y": -74,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      {
+        "ticks": 15,
+        "x": 14,
+        "y": -75,
+        "offsetX": 0,
+        "offsetY": 0
+      }
+    ]
+  }
+}

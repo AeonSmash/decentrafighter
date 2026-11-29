@@ -1,0 +1,18 @@
+import {test,expect} from '@playwright/test'
+test('five-minute wall deadline expires through pause and retry resets it',async({page})=>{
+ const start=new Date('2026-11-23T18:00:00Z').getTime()
+ await page.clock.setFixedTime(start)
+ await page.goto('/blockout.html');await page.waitForFunction(()=>(window as any).blockoutSnapshot?.().ready)
+ const snapshot=()=>page.evaluate(()=>(window as any).blockoutSnapshot().duel)
+ await page.getByRole('button',{name:'Start first fight',exact:true}).click()
+ await page.getByRole('button',{name:'Pause',exact:true}).click()
+ await page.clock.setFixedTime(start+291000)
+ await expect.poll(async()=>(await snapshot()).timeRemaining).toBe('0:01')
+ let d=await snapshot();expect(d.phase).not.toBe('defeat');expect(d.paused).toBe(true)
+ await page.clock.setFixedTime(start+292000)
+ await expect.poll(async()=>(await snapshot()).phase).toBe('defeat')
+ d=await snapshot();expect(d.actors[0].hp).toBe(0);expect(d.timeRemaining).toBe('0:00');expect(d.cue).toContain('TIME UP')
+ await page.getByRole('button',{name:/^Retry fight/}).click()
+ await expect.poll(async()=>(await snapshot()).timeRemaining).toBe('4:52')
+ d=await snapshot();expect(d.phase).toBe('countdown');expect(d.actors[0].hp).toBe(140)
+})

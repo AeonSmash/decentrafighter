@@ -1,0 +1,26 @@
+import {detailTexturePaths} from './roster-detail'
+import {art} from './art'
+import {dwarfArt} from './dwarf-fighter-art'
+import {riseSheets} from './ontherise-live'
+import {chronoSheets} from './chrono-live'
+import {empressSheets} from './empress-live'
+import {spriteClips} from './cast-sprites'
+import {counterweightClips} from './counterweight-motion'
+import {marionetteClips} from './marionette-motion'
+import {throwArt} from './paired-throw-art'
+import {grappleArt} from './grapple-art'
+import {descentArt} from './descent-art'
+import type {PlayableFighter} from './playable-fighter'
+
+const sheets=(value:unknown):string[]=>!value||typeof value!=='object'?[]:Object.entries(value).flatMap(([k,v])=>k==='sheet'&&typeof v==='string'?[v]:sheets(v))
+const unique=(values:string[])=>[...new Set(values)]
+const banks:Record<PlayableFighter,string[]>={
+ tendai:unique(sheets(art.animations)),
+ 'ember-dwarf':unique(sheets(dwarfArt)).map(s=>'ember-dwarf-v1/'+s),
+ ontherise:Object.keys(riseSheets),'chrono-t':Object.keys(chronoSheets),'empress-trash':Object.keys(empressSheets)
+}
+const receiverIds=['curtain-rigger','counterweight-rigger','midnight-marionette'] as const
+const enemies=unique(sheets({normal:spriteClips('curtain-rigger'),counterweightClips,marionetteClips,receivers:receiverIds.map(id=>({throws:throwArt.characters[id],grapple:grappleArt[id],descent:descentArt[id]}))})).map(s=>'marionette-sprites/'+s)
+export const fighterTexturePaths=(fighter:PlayableFighter)=>detailTexturePaths(banks[fighter]).map(s=>'assets/art/'+s)
+/** Prime all three encounters and paired receiver poses before the countdown. */
+export const fightTexturePaths=(fighter:PlayableFighter)=>unique([...fighterTexturePaths(fighter),...detailTexturePaths(enemies).map(s=>'assets/art/'+s),'assets/art/effects/fire-v3.png'])

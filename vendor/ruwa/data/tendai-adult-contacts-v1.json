@@ -1,0 +1,692 @@
+{
+  "jab": {
+    "contentHash": "b013aa286d3d8207fb5f081c67cefebc951f8750ffc0d456e7436feab941efb9",
+    "frames": [
+      {
+        "frame": 3,
+        "pixelBounds": [
+          135,
+          80,
+          161,
+          91
+        ],
+        "near": 37,
+        "far": 67,
+        "bottom": 75,
+        "top": 90,
+        "x": 52.0,
+        "y": 82.5
+      },
+      {
+        "frame": 4,
+        "pixelBounds": [
+          135,
+          80,
+          163,
+          91
+        ],
+        "near": 37,
+        "far": 69,
+        "bottom": 75,
+        "top": 90,
+        "x": 53.0,
+        "y": 82.5
+      }
+    ]
+  },
+  "cross": {
+    "contentHash": "dec7febb14a0ba7a1e6e64e1bd71e4866737773586e1143aecaf75ae0a23e58b",
+    "frames": [
+      {
+        "frame": 3,
+        "pixelBounds": [
+          135,
+          67,
+          160,
+          95
+        ],
+        "near": 37,
+        "far": 66,
+        "bottom": 71,
+        "top": 103,
+        "x": 51.5,
+        "y": 87.0
+      },
+      {
+        "frame": 4,
+        "pixelBounds": [
+          135,
+          84,
+          159,
+          97
+        ],
+        "near": 37,
+        "far": 65,
+        "bottom": 69,
+        "top": 86,
+        "x": 51.0,
+        "y": 77.5
+      }
+    ]
+  },
+  "weak-kick": {
+    "contentHash": "5255b68b6b95b0d06243585d124535eb1be070f3bc5515e3b96714be023e2c3f",
+    "frames": [
+      {
+        "frame": 3,
+        "pixelBounds": [
+          129,
+          67,
+          146,
+          82
+        ],
+        "near": 31,
+        "far": 52,
+        "bottom": 84,
+        "top": 103,
+        "x": 41.5,
+        "y": 93.5
+      },
+      {
+        "frame": 4,
+        "pixelBounds": [
+          129,
+          67,
+          146,
+          82
+        ],
+        "near": 31,
+        "far": 52,
+        "bottom": 84,
+        "top": 103,
+        "x": 41.5,
+        "y": 93.5
+      }
+    ]
+  },
+  "strong-kick": {
+    "contentHash": "6e9ee98e38c25a30b47388f4401a0bde5365a94a631e168f01107d18e3031b4d",
+    "frames": [
+      {
+        "frame": 5,
+        "pixelBounds": [
+          160,
+          66,
+          177,
+          85
+        ],
+        "near": 62,
+        "far": 83,
+        "bottom": 81,
+        "top": 104,
+        "x": 72.5,
+        "y": 92.5
+      },
+      {
+        "frame": 6,
+        "pixelBounds": [
+          165,
+          65,
+          182,
+          81
+        ],
+        "near": 67,
+        "far": 88,
+        "bottom": 85,
+        "top": 105,
+        "x": 77.5,
+        "y": 95.0
+      }
+    ]
+  },
+  "low-lk": {
+    "contentHash": "897d151a8cb14ad679cb962ea3d9cdb1d300915294e82428b07bd1e5fbeebbff",
+    "frames": [
+      {
+        "frame": 3,
+        "pixelBounds": [
+          130,
+          124,
+          161,
+          156
+        ],
+        "near": 32,
+        "far": 67,
+        "bottom": 10,
+        "top": 46,
+        "x": 49.5,
+        "y": 28.0
+      },
+      {
+        "frame": 4,
+        "pixelBounds": [
+          130,
+          124,
+          161,
+          151
+        ],
+        "near": 32,
+        "far": 67,
+        "bottom": 15,
+        "top": 46,
+        "x": 49.5,
+        "y": 30.5
+      }
+    ]
+  },
+  "low-lp": {
+    "contentHash": "62d9fe2fbb4559e7f0f04bb527ac156a6a9e15807cbcbadf2ebbb65dd8ace0d1",
+    "frames": [
+      {
+        "frame": 2,
+        "pixelBounds": [
+          140,
+          102,
+          168,
+          115
+        ],
+        "near": 42,
+        "far": 74,
+        "bottom": 51,
+        "top": 68,
+        "x": 58.0,
+        "y": 59.5
+      }
+    ]
+  },
+  "low-hp": {
+    "contentHash": "eef684b36ec6d8746fa244034f7261d8361173c89b6fcf573625d149b48e6155",
+    "frames": [
+      {
+        "frame": 4,
+        "pixelBounds": [
+          114,
+          83,
+          128,
+          101
+        ],
+        "near": 16,
+        "far": 34,
+        "bottom": 65,
+        "top": 87,
+        "x": 25.0,
+        "y": 76.0
+      },
+      {
+        "frame": 5,
+        "pixelBounds": [
+          114,
+          84,
+          129,
+          101
+        ],
+        "near": 16,
+        "far": 35,
+        "bottom": 65,
+        "top": 86,
+        "x": 25.5,
+        "y": 75.5
+      }
+    ]
+  },
+  "low-hk": {
+    "contentHash": "57e354b23874e5384ec1144aaedeb80433a953af05ebabb093e13c62b7045f16",
+    "frames": [
+      {
+        "frame": 3,
+        "pixelBounds": [
+          140,
+          142,
+          171,
+          163
+        ],
+        "near": 42,
+        "far": 77,
+        "bottom": 3,
+        "top": 28,
+        "x": 59.5,
+        "y": 15.5
+      }
+    ]
+  },
+  "air-lp": {
+    "contentHash": "c32531c1058345ef922df68cb57515265d70386841d2c13647039f08f1d05e37",
+    "frames": [
+      {
+        "frame": 3,
+        "pixelBounds": [
+          130,
+          85,
+          156,
+          98
+        ],
+        "near": 32,
+        "far": 62,
+        "bottom": 68,
+        "top": 85,
+        "x": 47.0,
+        "y": 76.5
+      },
+      {
+        "frame": 4,
+        "pixelBounds": [
+          130,
+          84,
+          161,
+          97
+        ],
+        "near": 32,
+        "far": 67,
+        "bottom": 69,
+        "top": 86,
+        "x": 49.5,
+        "y": 77.5
+      }
+    ]
+  },
+  "air-hp": {
+    "contentHash": "680ebd149217ddea3782d93873f1e64003dcc8f6fc80ae41f9fd42050075e620",
+    "frames": [
+      {
+        "frame": 3,
+        "pixelBounds": [
+          130,
+          83,
+          159,
+          97
+        ],
+        "near": 32,
+        "far": 65,
+        "bottom": 69,
+        "top": 87,
+        "x": 48.5,
+        "y": 78.0
+      },
+      {
+        "frame": 4,
+        "pixelBounds": [
+          130,
+          84,
+          159,
+          97
+        ],
+        "near": 32,
+        "far": 65,
+        "bottom": 69,
+        "top": 86,
+        "x": 48.5,
+        "y": 77.5
+      }
+    ]
+  },
+  "air-lk": {
+    "contentHash": "3cae1250f12494d15cc68608121f9fdced5279d61e2d58cee89ba12b114eae52",
+    "frames": [
+      {
+        "frame": 3,
+        "pixelBounds": [
+          130,
+          120,
+          159,
+          141
+        ],
+        "near": 32,
+        "far": 65,
+        "bottom": 25,
+        "top": 50,
+        "x": 48.5,
+        "y": 37.5
+      },
+      {
+        "frame": 4,
+        "pixelBounds": [
+          130,
+          120,
+          159,
+          142
+        ],
+        "near": 32,
+        "far": 65,
+        "bottom": 24,
+        "top": 50,
+        "x": 48.5,
+        "y": 37.0
+      }
+    ]
+  },
+  "air-hk": {
+    "contentHash": "271bcb874f6a58bf00c5bea8d7643a28f1d8ff317382edd3e5e8ef10c83a6a7b",
+    "frames": [
+      {
+        "frame": 3,
+        "pixelBounds": [
+          132,
+          95,
+          160,
+          118
+        ],
+        "near": 34,
+        "far": 66,
+        "bottom": 48,
+        "top": 75,
+        "x": 50.0,
+        "y": 61.5
+      },
+      {
+        "frame": 4,
+        "pixelBounds": [
+          132,
+          98,
+          160,
+          119
+        ],
+        "near": 34,
+        "far": 66,
+        "bottom": 47,
+        "top": 72,
+        "x": 50.0,
+        "y": 59.5
+      }
+    ]
+  },
+  "palm-lp": {
+    "contentHash": "74ecdc49e2f7192371e0bf40ed6ec6d736c89925baeb63073c6ee6d35094fa10",
+    "frames": [
+      {
+        "frame": 3,
+        "pixelBounds": [
+          125,
+          78,
+          145,
+          102
+        ],
+        "near": 27,
+        "far": 51,
+        "bottom": 64,
+        "top": 92,
+        "x": 39.0,
+        "y": 78.0
+      },
+      {
+        "frame": 4,
+        "pixelBounds": [
+          125,
+          76,
+          151,
+          98
+        ],
+        "near": 27,
+        "far": 57,
+        "bottom": 68,
+        "top": 94,
+        "x": 42.0,
+        "y": 81.0
+      }
+    ]
+  },
+  "palm-hp": {
+    "contentHash": "31baacf984a85963904f7e477a5e9fd9394056f82c8d3ea1d650184db1a843e8",
+    "frames": [
+      {
+        "frame": 3,
+        "pixelBounds": [
+          125,
+          74,
+          147,
+          98
+        ],
+        "near": 27,
+        "far": 53,
+        "bottom": 68,
+        "top": 96,
+        "x": 40.0,
+        "y": 82.0
+      },
+      {
+        "frame": 4,
+        "pixelBounds": [
+          125,
+          74,
+          155,
+          95
+        ],
+        "near": 27,
+        "far": 61,
+        "bottom": 71,
+        "top": 96,
+        "x": 44.0,
+        "y": 83.5
+      }
+    ]
+  },
+  "fireball-lp": {
+    "contentHash": "d50d74ae92ba24b7a3d4f367766d5623bdd0875206b72b37461e6b73c0dea58d",
+    "frames": [
+      {
+        "frame": 3,
+        "pixelBounds": [
+          125,
+          61,
+          154,
+          110
+        ],
+        "near": 27,
+        "far": 60,
+        "bottom": 56,
+        "top": 109,
+        "x": 43.5,
+        "y": 82.5
+      }
+    ]
+  },
+  "fireball-hp": {
+    "contentHash": "04e2d66496c5f92054a67cf67952e5731af94e19e1ce76cc09f0fcc2328bac3f",
+    "frames": [
+      {
+        "frame": 3,
+        "pixelBounds": [
+          125,
+          79,
+          156,
+          111
+        ],
+        "near": 27,
+        "far": 62,
+        "bottom": 55,
+        "top": 91,
+        "x": 44.5,
+        "y": 73.0
+      }
+    ]
+  },
+  "uppercut-lp": {
+    "contentHash": "92925f9f9c7db17879fb8418836c86580017379f45fa9e20799f39e2a0a27630",
+    "frames": [
+      {
+        "frame": 7,
+        "pixelBounds": [
+          118,
+          108,
+          129,
+          121
+        ],
+        "near": 19,
+        "far": 36,
+        "bottom": 44,
+        "top": 63,
+        "x": 27.5,
+        "y": 53.5
+      },
+      {
+        "frame": 8,
+        "pixelBounds": [
+          119,
+          100,
+          130,
+          112
+        ],
+        "near": 20,
+        "far": 37,
+        "bottom": 53,
+        "top": 71,
+        "x": 28.5,
+        "y": 62.0
+      },
+      {
+        "frame": 11,
+        "pixelBounds": [
+          110,
+          69,
+          123,
+          82
+        ],
+        "near": 11,
+        "far": 30,
+        "bottom": 83,
+        "top": 102,
+        "x": 20.5,
+        "y": 92.5
+      },
+      {
+        "frame": 12,
+        "pixelBounds": [
+          111,
+          78,
+          121,
+          90
+        ],
+        "near": 12,
+        "far": 28,
+        "bottom": 75,
+        "top": 93,
+        "x": 20.0,
+        "y": 84.0
+      },
+      {
+        "frame": 15,
+        "pixelBounds": [
+          109,
+          49,
+          120,
+          62
+        ],
+        "near": 10,
+        "far": 27,
+        "bottom": 103,
+        "top": 122,
+        "x": 18.5,
+        "y": 112.5
+      },
+      {
+        "frame": 16,
+        "pixelBounds": [
+          108,
+          57,
+          119,
+          69
+        ],
+        "near": 9,
+        "far": 26,
+        "bottom": 96,
+        "top": 114,
+        "x": 17.5,
+        "y": 105.0
+      }
+    ]
+  },
+  "uppercut-hp": {
+    "contentHash": "92925f9f9c7db17879fb8418836c86580017379f45fa9e20799f39e2a0a27630",
+    "frames": [
+      {
+        "frame": 7,
+        "pixelBounds": [
+          118,
+          108,
+          129,
+          121
+        ],
+        "near": 19,
+        "far": 36,
+        "bottom": 44,
+        "top": 63,
+        "x": 27.5,
+        "y": 53.5
+      },
+      {
+        "frame": 8,
+        "pixelBounds": [
+          119,
+          100,
+          130,
+          112
+        ],
+        "near": 20,
+        "far": 37,
+        "bottom": 53,
+        "top": 71,
+        "x": 28.5,
+        "y": 62.0
+      },
+      {
+        "frame": 11,
+        "pixelBounds": [
+          110,
+          69,
+          123,
+          82
+        ],
+        "near": 11,
+        "far": 30,
+        "bottom": 83,
+        "top": 102,
+        "x": 20.5,
+        "y": 92.5
+      },
+      {
+        "frame": 12,
+        "pixelBounds": [
+          111,
+          78,
+          121,
+          90
+        ],
+        "near": 12,
+        "far": 28,
+        "bottom": 75,
+        "top": 93,
+        "x": 20.0,
+        "y": 84.0
+      },
+      {
+        "frame": 15,
+        "pixelBounds": [
+          109,
+          49,
+          120,
+          62
+        ],
+        "near": 10,
+        "far": 27,
+        "bottom": 103,
+        "top": 122,
+        "x": 18.5,
+        "y": 112.5
+      },
+      {
+        "frame": 16,
+        "pixelBounds": [
+          108,
+          57,
+          119,
+          69
+        ],
+        "near": 9,
+        "far": 26,
+        "bottom": 96,
+        "top": 114,
+        "x": 17.5,
+        "y": 105.0
+      }
+    ]
+  }
+}

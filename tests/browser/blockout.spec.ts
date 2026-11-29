@@ -1,0 +1,63 @@
+import {test,expect} from '@playwright/test'
+
+test('theatre galleries and backstage route share the rendered scene',async({page})=>{
+ const errors:string[]=[];page.on('pageerror',e=>errors.push(e.message))
+ await page.goto('/blockout.html');await page.waitForFunction(()=>(window as any).blockoutSnapshot?.().extrudedReady)
+ await page.getByRole('button',{name:'Reset dimensions'}).click()
+ const throne=(await page.evaluate(()=>(window as any).blockoutSnapshot())).camera
+ await page.screenshot({path:'review/theatre-throne.png'})
+ for(const view of ['west','east','upper','lower','backstage']){
+  await page.getByRole('button',{name:view,exact:true}).click()
+  const s=await page.evaluate(()=>(window as any).blockoutSnapshot())
+  expect(s.view).toBe(view);expect(s.camera).not.toEqual(throne)
+  await page.screenshot({path:`review/theatre-${view}.png`})
+ }
+ await page.getByRole('button',{name:'Open service passage',exact:true}).click()
+ expect((await page.evaluate(()=>(window as any).blockoutSnapshot())).passageOpen).toBe(true)
+ await page.getByRole('button',{name:'Close service passage',exact:true}).click()
+ expect((await page.evaluate(()=>(window as any).blockoutSnapshot())).passageOpen).toBe(false)
+ await page.getByRole('button',{name:'Throne',exact:true}).click()
+ expect((await page.evaluate(()=>(window as any).blockoutSnapshot())).camera).toEqual(throne)
+ expect(errors).toEqual([])
+})
+test('throne blockout loads actual art, changes scale and distance, and retains settings',async({page})=>{
+ const errors:string[]=[];page.on('pageerror',e=>errors.push(e.message))
+ await page.goto('/blockout.html');await page.waitForFunction(()=>(window as any).blockoutSnapshot?.().ready)
+ await page.getByRole('button',{name:'Reset dimensions'}).click()
+ let s=await page.evaluate(()=>(window as any).blockoutSnapshot());expect(s.config.distance).toBe(180);expect(s.renderCalls).toBeGreaterThan(100);expect(s.triangles).toBeGreaterThan(1000)
+ await page.screenshot({path:'review/blockout-throne.png'})
+ await page.getByLabel('distance',{exact:true}).fill('220');await page.getByLabel('fighterHeight',{exact:true}).fill('56')
+ await page.getByLabel('Tendai motion').selectOption('strong-kick');await page.waitForTimeout(300)
+ s=await page.evaluate(()=>(window as any).blockoutSnapshot());expect(s.stage[2]).toBe(322);expect(s.config.fighterHeight).toBe(56);expect(s.clip).toBe('strong-kick')
+ await page.getByRole('button',{name:'Overview',exact:true}).click();await page.screenshot({path:'review/blockout-overview.png'})
+ await page.reload();await page.waitForFunction(()=>(window as any).blockoutSnapshot?.().ready)
+ expect((await page.evaluate(()=>(window as any).blockoutSnapshot())).config.distance).toBe(220)
+ await page.getByRole('button',{name:'Reset dimensions'}).click();await page.getByRole('button',{name:'Spectator',exact:true}).click();await page.screenshot({path:'review/blockout-spectator.png'})
+ expect(errors).toEqual([])
+})
+
+test('extruded idle loads, loops one silhouette at a time, rotates and compares with flat art',async({page})=>{
+ const errors:string[]=[];page.on('pageerror',e=>errors.push(e.message))
+ await page.goto('/blockout.html')
+ await page.waitForFunction(()=>(window as any).blockoutSnapshot?.().extrudedReady)
+ await page.getByRole('button',{name:'Reset dimensions'}).click()
+ const seen=new Set<string>()
+ for(let i=0;i<36;i++){
+  const s=await page.evaluate(()=>(window as any).blockoutSnapshot())
+  expect(s.extrudedVisible).toBe(true);expect(s.heroVisible).toBe(false)
+  expect(s.activeReliefFrames).toHaveLength(1);seen.add(s.activeReliefFrames[0])
+  await page.waitForTimeout(95)
+ }
+ expect(seen.size).toBe(8)
+ await page.screenshot({path:'review/relief-idle-front.png'})
+ await page.getByLabel('Inspect idle angle').selectOption('60')
+ await page.screenshot({path:'review/relief-idle-angle.png'})
+ await page.getByLabel('Inspect idle angle').selectOption('90')
+ await page.screenshot({path:'review/relief-idle-side.png'})
+ await page.getByLabel('Extruded idle (other moves stay flat)').uncheck()
+ await expect.poll(async()=> (await page.evaluate(()=>(window as any).blockoutSnapshot())).heroVisible).toBe(true)
+ await page.getByLabel('Extruded idle (other moves stay flat)').check()
+ await page.getByLabel('Tendai motion').selectOption('jab')
+ await expect.poll(async()=> (await page.evaluate(()=>(window as any).blockoutSnapshot())).extrudedVisible).toBe(false)
+ expect(errors).toEqual([])
+})

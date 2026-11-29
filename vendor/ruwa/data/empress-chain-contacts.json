@@ -1,0 +1,57 @@
+{
+  "knee": {
+    "source": [
+      1480,
+      239
+    ],
+    "point": [
+      32.54,
+      64.93
+    ],
+    "radius": 8
+  },
+  "hook": {
+    "source": [
+      1492,
+      201
+    ],
+    "point": [
+      25.29,
+      74.6
+    ],
+    "radius": 8
+  },
+  "uppercut": {
+    "source": [
+      1466,
+      89
+    ],
+    "point": [
+      17.79,
+      105.04
+    ],
+    "radius": 8
+  },
+  "ground-punch": {
+    "source": [
+      1686,
+      363
+    ],
+    "point": [
+      21.48,
+      18.22
+    ],
+    "radius": 8
+  },
+  "dumpster-finish": {
+    "source": [
+      1447,
+      250
+    ],
+    "point": [
+      18.0,
+      59.9
+    ],
+    "radius": 8
+  }
+}

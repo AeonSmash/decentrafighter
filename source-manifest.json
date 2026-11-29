@@ -1,0 +1,2881 @@
+{
+  "version": "0.70.0",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "f307fdb6135549965738500390700813f829740440a9a176ef8568fc7b075534",
+      "sourceSha256": "f307fdb6135549965738500390700813f829740440a9a176ef8568fc7b075534"
+    },
+    {
+      "path": "LICENSE-CODE",
+      "sha256": "3ea06985e1421f7ba1c0027ad2b658f76a103e0891f87c2bb5a7af786765cfb1",
+      "sourceSha256": "3ea06985e1421f7ba1c0027ad2b658f76a103e0891f87c2bb5a7af786765cfb1"
+    },
+    {
+      "path": "LICENSE-CONTENT",
+      "sha256": "adc55b3ec98cecc585a5cd05edbf6574071ab55891c23b166bee5419012679ba",
+      "sourceSha256": "adc55b3ec98cecc585a5cd05edbf6574071ab55891c23b166bee5419012679ba"
+    },
+    {
+      "path": "LICENSING.md",
+      "sha256": "8d0dfd24d574ced16f0be7899a29dfd067b6e0e7dd543d14d612ae13f8153a01",
+      "sourceSha256": "8d0dfd24d574ced16f0be7899a29dfd067b6e0e7dd543d14d612ae13f8153a01"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "sha256": "dcdfaeb0539db947b33cc1b0d7460a7135055acdf6f9ecb417972f2a23abd0cc",
+      "sourceSha256": "dcdfaeb0539db947b33cc1b0d7460a7135055acdf6f9ecb417972f2a23abd0cc"
+    },
+    {
+      "path": "assets/animations/cast-attack-inbetweens-v1/baseline-base.json",
+      "sha256": "df6bbddfea091bfb50c153d1c99a74ba438b42cf07139451131e303e346a8c6c",
+      "sourceSha256": "0db29ea728df081dbcb0a96552a27a7ce02f52d8bf3a9cb3ef9005de665d381a"
+    },
+    {
+      "path": "assets/animations/cast-attack-inbetweens-v1/baseline-counterweight.json",
+      "sha256": "49153255908f31a1fbf67345890b43bfe826b68c5472020b34c3c248ef9ddd3d",
+      "sourceSha256": "15afc467bc8cbb1d354a1b2980846e395e7bc632818934b9302cfad666af6f43"
+    },
+    {
+      "path": "assets/animations/cast-attack-inbetweens-v1/baseline-marionette.json",
+      "sha256": "8d8b7bd19c9247b8073e68800cd6f4e306cf957953de7a4b829540195a8f43e4",
+      "sourceSha256": "8c52098ba8094ec60127010ae825c24e7b2ee85cec97f3dced328125035b7490"
+    },
+    {
+      "path": "assets/animations/marionette-sprites-v1/manifest.json",
+      "sha256": "05e4c8153518f77fbad6cc340c431727519043e4edc0a06f9958302a6b6d6fea",
+      "sourceSha256": "798759a8d3ac2919c39556ad2bf317bc3bed0382b860f92953d5fca2339d8b1b"
+    },
+    {
+      "path": "assets/animations/tendai-identity-v2/baseline-scene.json",
+      "sha256": "7a39a1977ca3c5136ab1ac01c772b2257adef047ca81ef05f09c239dda6f65bf",
+      "sourceSha256": "7a39a1977ca3c5136ab1ac01c772b2257adef047ca81ef05f09c239dda6f65bf"
+    },
+    {
+      "path": "assets/animations/tendai-locomotion-v2/baseline/manifest.json",
+      "sha256": "c9b87ca4189ca0753a5f1aebcd5971c513cc892920d988986f3ff969898a6404",
+      "sourceSha256": "a24c21b15b932d6820a5484e6dc577681f9b0aefed3f26b10426643c13338324"
+    },
+    {
+      "path": "assets/animations/tendai-locomotion-v2/packing.json",
+      "sha256": "91a3c2a858bf5fb4223e5a350266eed4141ff73aa15595ce1b3da084fe337640",
+      "sourceSha256": "0d9d12cc176d42d229d6673d1e10999759036a1b004f37b37bf19384a837d0db"
+    },
+    {
+      "path": "assets/animations/tendai-normal-inbetweens-v1/baseline-contacts.json",
+      "sha256": "dc64f756271affba234431171751a58c77caa3fadf7b5da7a4ebe639199e63fb",
+      "sourceSha256": "b65b650439ff3b215866ee4576b9efe50ef8f4faa7dcd8f76d61e8b7d7d44f6e"
+    },
+    {
+      "path": "assets/animations/tendai-normal-inbetweens-v1/baseline-scene.json",
+      "sha256": "bf57a0b3a7ced2e5bc170de9a8bf910669339754149c13c1157ec7541dd093e0",
+      "sourceSha256": "9049b095718d188be7922c7a0816fc5ddb37ca0bb272130ee46be5858cd596be"
+    },
+    {
+      "path": "blockout.html",
+      "sha256": "e1e054c82d1d4d4df8e7003ca884c4832f0da3bba79a925e011517e8a5e5bc35",
+      "sourceSha256": "e1e054c82d1d4d4df8e7003ca884c4832f0da3bba79a925e011517e8a5e5bc35"
+    },
+    {
+      "path": "cast.html",
+      "sha256": "95081d2390565c713b3fe75a1b3b2e4489ccf379f2b0bda23fed3a0bd60ca3db",
+      "sourceSha256": "95081d2390565c713b3fe75a1b3b2e4489ccf379f2b0bda23fed3a0bd60ca3db"
+    },
+    {
+      "path": "chrono-t.html",
+      "sha256": "70bb195860d358d26c886de3c4893434ba1dfdcf560f9c367e1532f7cf06cbdc",
+      "sourceSha256": "70bb195860d358d26c886de3c4893434ba1dfdcf560f9c367e1532f7cf06cbdc"
+    },
+    {
+      "path": "descent.html",
+      "sha256": "6d95502942da7bbbe39b88d4a3cb9279250a9ffe6ae00bac64ab6b57c05bcf07",
+      "sourceSha256": "6d95502942da7bbbe39b88d4a3cb9279250a9ffe6ae00bac64ab6b57c05bcf07"
+    },
+    {
+      "path": "ember-dwarf.html",
+      "sha256": "4e1f544c7940c2524ce9f41b4a4c95dc878738e0c5495d22dfdfc6d53b5e5ead",
+      "sourceSha256": "e340686554469db36f1fa4908e8daa2e6e1d9834032107bd78f8c15c19152288"
+    },
+    {
+      "path": "empress-trash.html",
+      "sha256": "e35a41a53df3e6b80c9ed0fcd36fdfd937127b06f6d53c1e44d8535e582cea70",
+      "sourceSha256": "1a0e4e11877f7f5e8522ccfbd5b90b9599ecf935f2ea749cee95f0a136173569"
+    },
+    {
+      "path": "fire-specials.html",
+      "sha256": "6a0c3a218c6166771c784695a3c134f3f3957b90bcb604b1ed02749d4937c91c",
+      "sourceSha256": "e657f00868764d2ba3dbb56c3650e4489148072af1774bc79e60c51fb1910f8d"
+    },
+    {
+      "path": "index.html",
+      "sha256": "c19879736855ff4a825afb985247517aa3371fd9b1a8636879a7346690c5bc47",
+      "sourceSha256": "c19879736855ff4a825afb985247517aa3371fd9b1a8636879a7346690c5bc47"
+    },
+    {
+      "path": "ontherise.html",
+      "sha256": "82085ea65bb3cd616bae92b921f22f02193eaf1a4e7d66cc7d13771a772095be",
+      "sourceSha256": "aacaba3a38d7eeab879edbf86b4d103368d62b03b9707c5927838650ec9b3555"
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "10b8e54427ce87ea73b031afc1688aa7418c3e8f62f5ad88fa720c07de578aec",
+      "sourceSha256": "7690b11a05a9c3361699e90f34ea423a720feb83ccf68396ddd832820d50e6b5"
+    },
+    {
+      "path": "package.json",
+      "sha256": "3aa72a6128a00e51b853e04b484b4ed25a1d9113d852230df1ad79727c3af063",
+      "sourceSha256": "9438a918f45135faf3784c9ab46a8e1d5d61488319084439ac19d4cda2bef21d"
+    },
+    {
+      "path": "playwright.config.ts",
+      "sha256": "d61824497eac8883e7a5623bdf918e94a12d61d5da3be912d9de9c0d4f526076",
+      "sourceSha256": "d61824497eac8883e7a5623bdf918e94a12d61d5da3be912d9de9c0d4f526076"
+    },
+    {
+      "path": "public/THREE-LICENSE.txt",
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+      "sourceSha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+    },
+    {
+      "path": "scene/.dclignore",
+      "sha256": "c4ddf29bf80083e21295b2ff979f87d6eb9812eebbb21ded6a33c5a0aeac49ea",
+      "sourceSha256": "53b54f76e3000a2fad91344c2d3b8a7e86927e6c896d616c00879faa5db8ccc5"
+    },
+    {
+      "path": "scene/package-lock.json",
+      "sha256": "8c19c4d4c713a732f46ee05335f9a4f38acffc829dd1ceb5d654889f93967e64",
+      "sourceSha256": "e18d00dff3b8eaaeb78c59f1ff58597be7335872eab2bcd87b3ef6b9676bf10b"
+    },
+    {
+      "path": "scene/package.json",
+      "sha256": "c70f9a0bd6d0572df5aac3a5f9630712aec2b2c265a50e6cf97351508229b469",
+      "sourceSha256": "76285a7d5e2fc6dfa2910e9a0349ab082d0f80b56956139266a684eec7bb9254"
+    },
+    {
+      "path": "scene/scene.json",
+      "sha256": "10bdba163de5e9efc0de32661c0d9de2e7a4d978cc7a56ef1c7e13f1e3f0bfdc",
+      "sourceSha256": "10bdba163de5e9efc0de32661c0d9de2e7a4d978cc7a56ef1c7e13f1e3f0bfdc"
+    },
+    {
+      "path": "scene/src/arcade-hud.tsx",
+      "sha256": "1cc0114473d6e8809cadb2e8b42eae10c8025a225832d892bb6562f92bcd0c93",
+      "sourceSha256": "1cc0114473d6e8809cadb2e8b42eae10c8025a225832d892bb6562f92bcd0c93"
+    },
+    {
+      "path": "scene/src/blockout-hud.tsx",
+      "sha256": "84d7149d72071a8fe4323f249ebcbf786174b84168d6199b959c8399ebaf21df",
+      "sourceSha256": "28d68d99e842bc5981e17a2456518984a18de831a22ae3a30b9d3f76bbd2f226"
+    },
+    {
+      "path": "scene/src/combat-lab.ts",
+      "sha256": "2e4d32380efbac7b0361e16a6c75cb61923dde8491fbbacb2e3bd8d20e098ffa",
+      "sourceSha256": "0d8da261ab87e177b2a95052891a10b186d134aed9e42d39e9e2dad7a1d7f0c4"
+    },
+    {
+      "path": "scene/src/fight-music.ts",
+      "sha256": "7ac009db1adf5f3e5386b5394b3126f058d3d34af2a3de777b422895d251d284",
+      "sourceSha256": "7ac009db1adf5f3e5386b5394b3126f058d3d34af2a3de777b422895d251d284"
+    },
+    {
+      "path": "scene/src/fighter-material.ts",
+      "sha256": "f3e4d5687e5b56f10d5314fc1d9608ba695403a283ed86bcd629efd056339af2",
+      "sourceSha256": "68e8683903d21d8628b1f1c6e0cf991e1f07b07b584064542d2399d80d1624c5"
+    },
+    {
+      "path": "scene/src/fighter-select-hud.tsx",
+      "sha256": "2db4abfb48a0f6fbe712d58c8bdaf9d999c566b211e70b41384582cd22caef30",
+      "sourceSha256": "ac8fe9276a49f788e519f6ea6b6026999bf12253223b8dbe574278336d24f7ac"
+    },
+    {
+      "path": "scene/src/index.ts",
+      "sha256": "095c74bae74208396a972e281849a78f5c1d831a59c3dfcd32ce7afe0c07e436",
+      "sourceSha256": "554f51298c1a4a50a6c3712e240c989adc50732c095dd03d42ccf1e53ef23d5b"
+    },
+    {
+      "path": "scene/src/native-sprite-surfaces.ts",
+      "sha256": "9e312fdc227f6dbc9ab4900f940f171c2d37414cac38db2985dceeb1d7ed8a36",
+      "sourceSha256": "9e312fdc227f6dbc9ab4900f940f171c2d37414cac38db2985dceeb1d7ed8a36"
+    },
+    {
+      "path": "scene/src/show-sprites.ts",
+      "sha256": "6ccfc6d5435795932ed2e31e39f852bdeb1cd5ec5627d2842112575f5aff822b",
+      "sourceSha256": "cddebdcf6bfe59bdccc683389d7a887923880dd735bf420b0a48997a9bd10dbe"
+    },
+    {
+      "path": "scene/src/sprite-preload.ts",
+      "sha256": "21dae1b1a46ad5852f2e5fc2e543211c2f48e2ddb2c7142ec159d7fd8a3a5402",
+      "sourceSha256": "21dae1b1a46ad5852f2e5fc2e543211c2f48e2ddb2c7142ec159d7fd8a3a5402"
+    },
+    {
+      "path": "scene/src/sprite-textures.ts",
+      "sha256": "16ae71c8f9530e9b6d7370d1a59a91f3d2524f979ecc5a625e725fb8de68414f",
+      "sourceSha256": "16ae71c8f9530e9b6d7370d1a59a91f3d2524f979ecc5a625e725fb8de68414f"
+    },
+    {
+      "path": "scene/src/theater-cues.ts",
+      "sha256": "4a78f19009e146fed0e468fd0f95ad6f2c4931e1a4601efae06ab8aea994894e",
+      "sourceSha256": "4a78f19009e146fed0e468fd0f95ad6f2c4931e1a4601efae06ab8aea994894e"
+    },
+    {
+      "path": "scene/src/theater-discoveries.ts",
+      "sha256": "40d0c954ecab5c96e1b101d6fbfe588c621914fd7e884a027d45ea3f5726f6c4",
+      "sourceSha256": "40d0c954ecab5c96e1b101d6fbfe588c621914fd7e884a027d45ea3f5726f6c4"
+    },
+    {
+      "path": "scene/src/theater-lighting.ts",
+      "sha256": "3efd380beb04e76dab1f4a850dd9910c9cb5817fe398a935c2fe00241eb0b3a2",
+      "sourceSha256": "7d7663d1afcf17b59f30dcad159f66b77963bcc9463fe30f684cdd40ff3c420e"
+    },
+    {
+      "path": "scene/src/theater-show-hud.tsx",
+      "sha256": "fc90a03e682880f2662e5882b30e5bb522ae94461f8d39059c0636b9e9d5dd38",
+      "sourceSha256": "384ee32d5e18ad28205f2f93278451b0f334cb8fb24c0033afbed8c7901acc4e"
+    },
+    {
+      "path": "scene/src/theater-show.ts",
+      "sha256": "5c687e2085479d06d28cb4a31d5daf2aa27e2c2ff01b875c68ebbe148d5f93d4",
+      "sourceSha256": "465e3365ccc80cc0697cdf652056278619bad83ec27980640d1350add03f47d1"
+    },
+    {
+      "path": "scene/src/theater-transit.ts",
+      "sha256": "8e808027a7b2aa18db15bb868121de407383b30d1d87be60de7cb365895c50b8",
+      "sourceSha256": "6277a24980475ae14550f103e09ad7670be7ed84931ea3bf012f7592eaf27659"
+    },
+    {
+      "path": "scene/src/throne-fight.ts",
+      "sha256": "9ab4eaeea3c7824872065f457bcb0e453b3dae569dbd281ba494be748312fbf0",
+      "sourceSha256": "4a115a1ac5e6e47969a9cfb47fbfdf772876b47489481b18b2141941324644a2"
+    },
+    {
+      "path": "scene/tools/sdk.cjs",
+      "sha256": "09c1142eb07cd2a313c8702c7688cf69eb13ece497496f4229580dc71b7d43db",
+      "sourceSha256": "09c1142eb07cd2a313c8702c7688cf69eb13ece497496f4229580dc71b7d43db"
+    },
+    {
+      "path": "scene/tools/use-workspace-sdk.cjs",
+      "sha256": "43b991c8a8f38c49a239cbb987a721e01255e7cd308ca15a1e39262040a17ecb",
+      "sourceSha256": "43b991c8a8f38c49a239cbb987a721e01255e7cd308ca15a1e39262040a17ecb"
+    },
+    {
+      "path": "scene/tsconfig.json",
+      "sha256": "6e20197f45aed93de3e78e6b44bfed3d23a50d48d3aacf085fc01d34f9705bee",
+      "sourceSha256": "6e20197f45aed93de3e78e6b44bfed3d23a50d48d3aacf085fc01d34f9705bee"
+    },
+    {
+      "path": "sprites.html",
+      "sha256": "0e16eed23e24cecd393a02a6b8e3d2a76ec32b23aa6185a5069799356f35e950",
+      "sourceSha256": "4e6813419403f9647e570f09b55012413ffc860c475579f1da0b1b496c035f70"
+    },
+    {
+      "path": "src/arcade-hud-browser.ts",
+      "sha256": "31c7283e7e3e440f6541ead76ce8a1643a72821a70cfa0fb6d61c8825332a4f8",
+      "sourceSha256": "31c7283e7e3e440f6541ead76ce8a1643a72821a70cfa0fb6d61c8825332a4f8"
+    },
+    {
+      "path": "src/arcade-hud.css",
+      "sha256": "6a91727e0e756e3a55eb91e42aa043e0d03b6f1f29d281833f1864445d7dd041",
+      "sourceSha256": "1aca3fb66508b32b9dee9c7d92196ce3117379fd80e803763c96e4e3378f5ea1"
+    },
+    {
+      "path": "src/arcade-hud.ts",
+      "sha256": "8f54cb4d18fc789905e0a3512b441548c80f806972e947eba336393a9f7206dc",
+      "sourceSha256": "8f54cb4d18fc789905e0a3512b441548c80f806972e947eba336393a9f7206dc"
+    },
+    {
+      "path": "src/art.ts",
+      "sha256": "9496fa2ec920bbec55f5ee50b6f7745da50e4c13079a4de70c7ef570e116b99c",
+      "sourceSha256": "a4f21bd7a415455f47f8a5ba7cf610e68f0eb9acdc66f1b3385e1abbdbde780e"
+    },
+    {
+      "path": "src/art/cast-throws.json",
+      "sha256": "59cf915764c69f3d335e5cc971a3e1b3bcd35bed47d4a448356f9fd4d95809e5",
+      "sourceSha256": "2a0e546ef7166a52d04d09de476d9f148917b0113c6abe63b0069006985e3e3f"
+    },
+    {
+      "path": "src/art/chrono-fx.json",
+      "sha256": "e8b4d1d64da57f0cf8e6d2594150a11dac49b1a779a2b1993ec5256b39ec2604",
+      "sourceSha256": "14aaa0cb6f269cdbaac5fad33ae4fe1203ce811ab0c05747e5612d8ea30021d9"
+    },
+    {
+      "path": "src/art/chrono-t.json",
+      "sha256": "3dbae34eed02f39a07b000dd4fbd3cbe66fac19906103ff555ba630c3397fa93",
+      "sourceSha256": "6dd9aaae503c96990aa998db69c3db4391755621ce244e99ded1fc0eb3601954"
+    },
+    {
+      "path": "src/art/counterweight-fight.json",
+      "sha256": "34fb9715ee8d8d262a967016a631892c96caa39a1a2adc53eda8195e1b931426",
+      "sourceSha256": "988088e5aab0a073d848505d80156874b82a4a1afda60fad9a9fb2715c3448d8"
+    },
+    {
+      "path": "src/art/ember-dwarf.json",
+      "sha256": "e11fa65ea6516461103b8b8cfb3cc1e16f937b01ae71775b3ef3feb3d6e4b475",
+      "sourceSha256": "f7bbdd000df54a2cf3db7b97d5c9d7a9020f2ee77a3edc54dfc477440cde8c8a"
+    },
+    {
+      "path": "src/art/empress-chain.json",
+      "sha256": "89ecbeef752c310427eab02ab2df7f299b129f976c6ff7bf79ab7e4aa468da8f",
+      "sourceSha256": "931004fdc89418602f5782db1ab8a2523ebc95d8fbdc8e9c4b7cad31b07fe71a"
+    },
+    {
+      "path": "src/art/empress-disposal.json",
+      "sha256": "0667942ee7f07556753d914698d9c041f30e66202cba0972032093643182ae5b",
+      "sourceSha256": "ea23a28ae4234b927954db9992fd5c7eb792e009f8faa39ca1c6d6c75640a705"
+    },
+    {
+      "path": "src/art/empress-movement.json",
+      "sha256": "20c644d9edc92178dbf50560dee716d8584b7d73885fcb5adc17a7347c628a6a",
+      "sourceSha256": "1d8df4c96e3d5880e6bb81028493ea13c42b114cad56d0a1c341e26727e487eb"
+    },
+    {
+      "path": "src/art/empress-normals.json",
+      "sha256": "86ca72cf49df839cdd3264efaa98e3038994f845068bf60f1ca6136d3803ae47",
+      "sourceSha256": "a19bef0ee43c866270fc345a0d88f93c14cc13dbb93e27f92d5f14be5e119b47"
+    },
+    {
+      "path": "src/art/empress-royalty.json",
+      "sha256": "5ddae58fbf197af9aa3b4bc339b72e47690d76573b5747930e06fb931b829073",
+      "sourceSha256": "6b25475160ae1f7013adbdac335af2ac0a0352c51a82d9612e93ad808df4bee2"
+    },
+    {
+      "path": "src/art/empress-specials.json",
+      "sha256": "55e68757001acf936e38e8ca6dfb7c959774449ecf8e96762b880ea0b07404cb",
+      "sourceSha256": "96460b3b846cce4c365a19ab97fb7c4db2660f456f21a9fac4643d1c380d8370"
+    },
+    {
+      "path": "src/art/grapple-strikes.json",
+      "sha256": "3a75d4afcc75a30b27f74e196afa3ad1f25dd565f8e8480bd4155f9c956cabf2",
+      "sourceSha256": "05acd324513736fa164b3ace9456f634720014805af106f51e5fecf192b56a10"
+    },
+    {
+      "path": "src/art/marionette-fight.json",
+      "sha256": "c4f1ead8238bec42c645ec6f6cab896c34a019d610cb1bac85d5f458b2d4efe9",
+      "sourceSha256": "2a624e95a4cd0868b0ec3b73454e2a5f06dcb91df9df3a078d896d50adc05867"
+    },
+    {
+      "path": "src/art/marionette-sprites.json",
+      "sha256": "7ccb9b0e4fbc7bbb0ff6b06d6fc87c71d279bc627727b245167cb4c5c3d04330",
+      "sourceSha256": "fbb092439bbcb8194210d2663bb25427074e57259415ed9bcf72db7c7962c02d"
+    },
+    {
+      "path": "src/art/ontherise-chain.json",
+      "sha256": "be9816aac99b183aa28e06a8c0f1630bdd45974d7bd8f74c3c0617ddb561011d",
+      "sourceSha256": "a3d0afc3c114bd6768406f64e15f0506781d72d1750bcc9fbb518a3b3603eee8"
+    },
+    {
+      "path": "src/art/ontherise-grapple.json",
+      "sha256": "0ff37d77f23a51b2cb452f863fd7da56f9c33ca8fe9bc1a0a318d8134633b351",
+      "sourceSha256": "f2bf6bdc4ae7e388cb33958ba3990478b8bd2860528fae5c6a5c2b2236459863"
+    },
+    {
+      "path": "src/art/ontherise-hypnosis.json",
+      "sha256": "d4f9b1aa16a9f01aa4aafba26f43b973fc6572ab7970672fbae42450fa641cd4",
+      "sourceSha256": "d58018765cb579ed1e8f735438254c1fa645078a4d327a21b1c80754630ef244"
+    },
+    {
+      "path": "src/art/ontherise-motion.json",
+      "sha256": "dec0d53f6408015276f862a81461d651875d061453888179bb66ce2478e1aef5",
+      "sourceSha256": "b3869d6122cf1a542184db15832b9683bf2b3bc900a6410827b1ad0f6d7a48cc"
+    },
+    {
+      "path": "src/art/ontherise-normals.json",
+      "sha256": "4fec0dcdfac09a074caa905c85aea59747a8a02d2b0828c0345e274730027b6b",
+      "sourceSha256": "618e0e4e2255853d71645415362f1a7fc1ce411101bca0b531969407327a0d36"
+    },
+    {
+      "path": "src/art/ontherise-rush.json",
+      "sha256": "542e454865642d34d1ca367e5a66895059d92c7dfdb64384bf4fdea12f7b155c",
+      "sourceSha256": "4640ed7c23e87c4ac549aebad375087ff9ea8fc144b22715a594390953e903e5"
+    },
+    {
+      "path": "src/art/ontherise-sheets.json",
+      "sha256": "acf50087733a3d9916527a95a4abb92ca99671417711d0b2dcd369e2ce817e38",
+      "sourceSha256": "850569da58f0424a4c659994b9b9e44819ac0b8a5f68fcba2d36a04f389a8902"
+    },
+    {
+      "path": "src/art/ontherise.json",
+      "sha256": "d29e6f4299424163ed0cf48e5ec9a7246cc7f82a84ae992c28e081f984372cf9",
+      "sourceSha256": "07579f049950052c284c0258425313001055ee0ace947b848dcecf43840c4a1c"
+    },
+    {
+      "path": "src/art/paired-throws.json",
+      "sha256": "861aa2eacdeb2f35061131ce18d5eba2a276864c8aa7d27158c2d6b943486c89",
+      "sourceSha256": "1bbba4c88819446dfad90edbe2809d35a04cd5d64b9d50ea416d20e0967868f5"
+    },
+    {
+      "path": "src/art/roster-detail.json",
+      "sha256": "73193c01ca62c37ee76516ea8f9d0df310d5de4ff2507fb28d5fcb65cb763678",
+      "sourceSha256": "435f325cc418b374354bd8ec5cfe410b8e3d0be0dead9204f015acf679d875e7"
+    },
+    {
+      "path": "src/art/selection-cheers.json",
+      "sha256": "b5bd8cbf2eb9b50fa8dee0ebac6b04841441cec2120f0b745e5b6f2941d66ed1",
+      "sourceSha256": "10db101471a183bd1ee372c792fa1f47fcd676ee4d19eeda64adc8fc7a1d0d48"
+    },
+    {
+      "path": "src/art/show-assets.json",
+      "sha256": "bac3d1f53d65088583784163bc0c5e466d7deb27914b5f64db7df60985b02205",
+      "sourceSha256": "bac3d1f53d65088583784163bc0c5e466d7deb27914b5f64db7df60985b02205"
+    },
+    {
+      "path": "src/art/tendai-descent.json",
+      "sha256": "e571bf457fd41b24a170c26b0fd5810424e8a372c517af155e4f2dc52a2706fe",
+      "sourceSha256": "6fd8c674163ee7362729f1aa9a77a0ed4f43b4b6c69d36060904133b56946d70"
+    },
+    {
+      "path": "src/art/tendai-sacrifice-throw.json",
+      "sha256": "bd5982829a6ed493e27543ff89afe81f51d63ce7d19a0e2f9e7ab706d82220b2",
+      "sourceSha256": "8045e8ba18c810cc2800561f61c6fba5ccbd61302d3950754487285f74e15f0d"
+    },
+    {
+      "path": "src/art/tendai-transition-anchors.json",
+      "sha256": "5859a614d28b07a9667e6d8bb8582889873aa0ea775d733dfbb6a7a7def43679",
+      "sourceSha256": "d042db94a5a4910137d8d173f730c0652c12b4109d47191879ced7484c39ddd1"
+    },
+    {
+      "path": "src/art/tendai-unified.json",
+      "sha256": "e61b0e80d6eec41373f85c937000f71b9a7ccda6f19bd1b270a5952578bea459",
+      "sourceSha256": "aa9a2237578c9bc5de90bbf7c41156ae61cd5f294179cd90bcbac841f6c94937"
+    },
+    {
+      "path": "src/art/tendai.json",
+      "sha256": "f8d2e2bfd716b56d62b0ac27eb6b8977ba1b9ae0320e22a22d0584fa3d52e7ad",
+      "sourceSha256": "f8d2e2bfd716b56d62b0ac27eb6b8977ba1b9ae0320e22a22d0584fa3d52e7ad"
+    },
+    {
+      "path": "src/art/theater-finish.json",
+      "sha256": "44c8c06d574372116175f5941ad31a4ceef13fe94bb052821b73507f366962f3",
+      "sourceSha256": "44c8c06d574372116175f5941ad31a4ceef13fe94bb052821b73507f366962f3"
+    },
+    {
+      "path": "src/blockout-preview.ts",
+      "sha256": "308bbc06a81df90f440bc46740cb129dea89706227abbb33e10d9adbd2a33f32",
+      "sourceSha256": "7bfd2acea95e380f3df0653c39efe40d57a11475048b9a2a7ea76a2d17846530"
+    },
+    {
+      "path": "src/blockout-settings.json",
+      "sha256": "35fb3293a7c49eb674bb27e203115abf194de172f76a675d9d905c5b5238f64f",
+      "sourceSha256": "35fb3293a7c49eb674bb27e203115abf194de172f76a675d9d905c5b5238f64f"
+    },
+    {
+      "path": "src/blockout-stress.ts",
+      "sha256": "445c5c2039b26b030c45ebf71863553674040b9e8ceca621b9698f8c9af6ad1a",
+      "sourceSha256": "445c5c2039b26b030c45ebf71863553674040b9e8ceca621b9698f8c9af6ad1a"
+    },
+    {
+      "path": "src/blockout.css",
+      "sha256": "1f789178eb665465ae57365cc6f1873e1796eacb6325e9e5483ff6a567888e83",
+      "sourceSha256": "d67cbf3d3f98e875f39f29c8286dbd0a251a95ed09c260d069d6a2a0e490bb2a"
+    },
+    {
+      "path": "src/blockout.ts",
+      "sha256": "35e170a2ab13d3097b9abcf243cbc70160e32cd65539b513e79900f975efb059",
+      "sourceSha256": "54222c21594f602fca7955406dbb0f216193d46c62f22b993b5856a6d89b7a8e"
+    },
+    {
+      "path": "src/cast-model-browser.ts",
+      "sha256": "30ef4f172cd9ddf12b04f1b36e54dfa223ec5fa0803ac1455e80812c6162524e",
+      "sourceSha256": "30ef4f172cd9ddf12b04f1b36e54dfa223ec5fa0803ac1455e80812c6162524e"
+    },
+    {
+      "path": "src/cast-motion.ts",
+      "sha256": "58abeda955d953ff1463151211a7b6970f08a20b0ae948e4bde27f88fb2a47a3",
+      "sourceSha256": "1b670f8a3faf7f602f73fb5ef7167ca9641b3d24ebceb052e926448ec256cdfe"
+    },
+    {
+      "path": "src/cast-preview.ts",
+      "sha256": "51b166add696fc663743413410317ef7a5a84b9a598e26b76ee8cbdda40f5b6c",
+      "sourceSha256": "51b166add696fc663743413410317ef7a5a84b9a598e26b76ee8cbdda40f5b6c"
+    },
+    {
+      "path": "src/cast-reaction.ts",
+      "sha256": "bdf50d84c0c52e91e976fd4702fcf378ec8ad3987264a6932a576ed3901ad64c",
+      "sourceSha256": "8e52551bcac6bac79f2ec487363c7fd4a7858173b66529d14c7cabd2a1acf674"
+    },
+    {
+      "path": "src/cast-sprite-browser.ts",
+      "sha256": "539e5a70b92ce9846f845ecee3de9986a7932b68bdf0f3c12387aac43ca47751",
+      "sourceSha256": "ac9f4cd6f0a89d900538ba9cdc91fd7409b91ba535a6bd4624546317b92e780f"
+    },
+    {
+      "path": "src/cast-sprites.ts",
+      "sha256": "97125ea17bbab08b2a70f358feb6a4160c48c8bfe28850eaef6994b798e147ef",
+      "sourceSha256": "4cfaf8751fa8604dc278b597f5b3ee5c08874147cade0b5ca1a749855fbc83d7"
+    },
+    {
+      "path": "src/cast-transition-review.ts",
+      "sha256": "a1fd2548a3d7fd211543ed2cb8d86796ad24a5fae6db15a6027a5fd05adc7c5c",
+      "sourceSha256": "7af61748666b82d9589e76735bc3b34eda078fad66a8900aefc3f7f70618b941"
+    },
+    {
+      "path": "src/chrono-effects.ts",
+      "sha256": "f330272241110ff7a0441d5be1bb9b0b301d90d9da35f2a07023fce46d71066f",
+      "sourceSha256": "f330272241110ff7a0441d5be1bb9b0b301d90d9da35f2a07023fce46d71066f"
+    },
+    {
+      "path": "src/chrono-live.ts",
+      "sha256": "6bcfc54d6585eebf3512f72d81df3f0a289e9d8e7bf91e473b3c4d493f3095fa",
+      "sourceSha256": "659814b2b34655ca5ac8c3d24db941842a816e6f48db320165d8e1a34903ec9c"
+    },
+    {
+      "path": "src/chrono-motion.ts",
+      "sha256": "0085f725bded153ff37c5e6abf27132ac92230eefe8614b4cf67ab95b42978e0",
+      "sourceSha256": "0085f725bded153ff37c5e6abf27132ac92230eefe8614b4cf67ab95b42978e0"
+    },
+    {
+      "path": "src/chrono-page.ts",
+      "sha256": "1af3d166306d0be294965136e7b4607a49334444644d1352bd73d3ef0c66eec9",
+      "sourceSha256": "10333362559787360aa9669ebbb3c9031e6dad3349d4731ce718597898d56755"
+    },
+    {
+      "path": "src/counterweight-director.ts",
+      "sha256": "ceb69bb6e964839f84e13af23eea5f51e0e24ee938d891ed915879995b2b189f",
+      "sourceSha256": "70460251b550dd05238e114ebca933e06e9a0d7d18751ad016fb211fd5c83d3d"
+    },
+    {
+      "path": "src/counterweight-motion.ts",
+      "sha256": "443c1ff6eebbe9719926bc5bfae240df30a4290bc891d9de5af115b81247a104",
+      "sourceSha256": "c0455dd7d654ef34b971ecf5d59edf5f7fc31c50bceab6812d17158c54d08c6d"
+    },
+    {
+      "path": "src/descent-art.ts",
+      "sha256": "0f99d4de5bfc19683de9b5e86c632da21d441c13e26dcfbbe6fc3846f9964536",
+      "sourceSha256": "a1870863af66a0fcd2cd900c9ffbd8c5358c366f9e3d772f4b6911e96ca88d23"
+    },
+    {
+      "path": "src/descent-rehearsal.ts",
+      "sha256": "56b6b532fc9dbeb8169ee7b93ee20029b4d2935aa5a49a45d07af5bbddc1b0d5",
+      "sourceSha256": "f0e5140aaf5bcb8bf88243aa05cbde9402137f16c6f772c525ac2dc4f9f93e9d"
+    },
+    {
+      "path": "src/descent-review.ts",
+      "sha256": "e26c54e0cc877841a29351d509910b70b25986cb7639d2fde6dc093ee160529a",
+      "sourceSha256": "6d144d80a29b71df5521ce25d894ca87ce3099d40ead248479f9722410067ac9"
+    },
+    {
+      "path": "src/detail-canvas.ts",
+      "sha256": "6594bf2de4f1f91330fe6d2fec9c765af073269fff974bcdfa20d6d5d6a5e480",
+      "sourceSha256": "6594bf2de4f1f91330fe6d2fec9c765af073269fff974bcdfa20d6d5d6a5e480"
+    },
+    {
+      "path": "src/duel-audio-browser.ts",
+      "sha256": "fc81fa12ec00c596a588fc0884957d8b43b4865fde42e39997a493fadb838628",
+      "sourceSha256": "00249d686d49f8d5486f38cb674d976cab09bb8f4f4c53af5a891347336d9b75"
+    },
+    {
+      "path": "src/duel-feedback.ts",
+      "sha256": "3660c6a98846007edcac611c5959058471430fa89ac57e43812f425cea430b77",
+      "sourceSha256": "a50062c4e409c7c537bf6efd0218f6fc287972f1d0c22410d85faeec76bdc205"
+    },
+    {
+      "path": "src/duel-input.ts",
+      "sha256": "b23f55418b9ab133cd2b341683b57edfdeed37edcca0442d32f60bcc0b46ed72",
+      "sourceSha256": "b23f55418b9ab133cd2b341683b57edfdeed37edcca0442d32f60bcc0b46ed72"
+    },
+    {
+      "path": "src/duel-presentation.ts",
+      "sha256": "8c941aa5ac5a528cac6bf38923434145893d7810fef1f32abb461b962e3f0653",
+      "sourceSha256": "b2484be1850e2acc1821c90f56d2389698d3c16a7989bc56dc3710e49cdbcbae"
+    },
+    {
+      "path": "src/dwarf-chain-browser.ts",
+      "sha256": "c127a9074598f4d00227148441959a2468d8795786de7e978522150cdb973897",
+      "sourceSha256": "fe3c26d1199ff7c6ef7224d5a715239add3250efe1dc654ca8f916fed2f476d4"
+    },
+    {
+      "path": "src/dwarf-chain-presentation.ts",
+      "sha256": "32e8e77ec5638bf586fb1d332d43d894a28d708803504f2d6bfea8f726abc6d7",
+      "sourceSha256": "f6b1209355cb363287f9292b90f4d2edea04fc1aad74f72da7560d262aead237"
+    },
+    {
+      "path": "src/dwarf-defense-motion.ts",
+      "sha256": "4c998480e43f0412c94e908338fcb2c51fc611611c40bf46705f109e7a6a80b5",
+      "sourceSha256": "4c998480e43f0412c94e908338fcb2c51fc611611c40bf46705f109e7a6a80b5"
+    },
+    {
+      "path": "src/dwarf-fighter-art.ts",
+      "sha256": "1b3926a93f14656c9c55916951267f4f8d09a92e3a1786af73386c5b883a62ea",
+      "sourceSha256": "dffae2d1723d75a81251f1756758023733cd77841c99386fc1c7ed32e9274b55"
+    },
+    {
+      "path": "src/dwarf-grapple-motion.ts",
+      "sha256": "fb25939ee1c9206f20cebf9afed9dbfe2145f50414c4cd8395d440ce7fe6634a",
+      "sourceSha256": "fb25939ee1c9206f20cebf9afed9dbfe2145f50414c4cd8395d440ce7fe6634a"
+    },
+    {
+      "path": "src/dwarf-target-pose.ts",
+      "sha256": "8998d0fd7c690720b25b2549febbf44681e62401a717d7c49217752600dcd0b3",
+      "sourceSha256": "8998d0fd7c690720b25b2549febbf44681e62401a717d7c49217752600dcd0b3"
+    },
+    {
+      "path": "src/ember-dwarf-motion.ts",
+      "sha256": "ccc0632d12eb99a407f020f3dd8164e52a9934d33fd9c87d7f2e42afca9d56c6",
+      "sourceSha256": "02a23d5ea66709b58bb40d64b987f048930eaf86889d72957e620518eb9726c9"
+    },
+    {
+      "path": "src/ember-dwarf-page.ts",
+      "sha256": "fe6dd641b173864e6c5bd634ecb25427e4661c933685541b49ef5cd47ca1f2a0",
+      "sourceSha256": "03761667fb34d8066f5cdf62e102ef39574ee3f7b0d280d98fbf107ba1cab91e"
+    },
+    {
+      "path": "src/empress-disposal.ts",
+      "sha256": "6133d188d754ee53ecd113e142fb33147012bfe558808357aabc92eb55f22e08",
+      "sourceSha256": "6133d188d754ee53ecd113e142fb33147012bfe558808357aabc92eb55f22e08"
+    },
+    {
+      "path": "src/empress-live.ts",
+      "sha256": "65bdb01db97d441d5de2c0076eb95e31d02bc3e1de006a0323d2d9fd71134e6e",
+      "sourceSha256": "967459bd49f4f85be0852a607efac16e96050ae1cd96b6015f9ca846d504f327"
+    },
+    {
+      "path": "src/empress-movement.ts",
+      "sha256": "41594e203c2b2eb6a5ec4373ff0fee9f64e6ccbecd59c09b3885db74144194a5",
+      "sourceSha256": "41594e203c2b2eb6a5ec4373ff0fee9f64e6ccbecd59c09b3885db74144194a5"
+    },
+    {
+      "path": "src/empress-normal-art.ts",
+      "sha256": "7ddfe88664ff3e893e1efebe068f6696b170afecc7b8115dece96980b65c61c8",
+      "sourceSha256": "7ddfe88664ff3e893e1efebe068f6696b170afecc7b8115dece96980b65c61c8"
+    },
+    {
+      "path": "src/empress-page.ts",
+      "sha256": "c7bee20b4e4552e5686ff35e303051aad3a28d47bd16c6e66e1a2499684ffa2a",
+      "sourceSha256": "ddcd998f9702ec11cb2074b40ce45cc30fd2f100e14062d138f587601b345e85"
+    },
+    {
+      "path": "src/empress-royalty.ts",
+      "sha256": "36e7e425339ae11dab3202298b24bfcccf45c46fe376f6aef8ef422684946d7b",
+      "sourceSha256": "36e7e425339ae11dab3202298b24bfcccf45c46fe376f6aef8ef422684946d7b"
+    },
+    {
+      "path": "src/encounter.ts",
+      "sha256": "96c979d2b6454fe6c6e1024430ae3a17ad0367fd48356c894577a815e7d518a2",
+      "sourceSha256": "64f107dad95b03acbc99d9570ad101495625e803816f413ceb1387d2720b7aa1"
+    },
+    {
+      "path": "src/enemy-intro.ts",
+      "sha256": "df3c8d0214469a351f0b7034a246bced219d9615ad59158193ddb647b15de960",
+      "sourceSha256": "c6aeea2056c33741cd754adef17c362386487ebbd823bb3a7143bba5b044a28b"
+    },
+    {
+      "path": "src/enemy-tactics.ts",
+      "sha256": "c6ffc36cf9f8c115da6904effc637dd44b9f843b0040577982159f6ad1c2e645",
+      "sourceSha256": "c6ffc36cf9f8c115da6904effc637dd44b9f843b0040577982159f6ad1c2e645"
+    },
+    {
+      "path": "src/enemy-throws.ts",
+      "sha256": "d33fe1829e219a95ac09b912a6bf3eca3c9f5797a48a682f91fba87cf6ad0e35",
+      "sourceSha256": "d33fe1829e219a95ac09b912a6bf3eca3c9f5797a48a682f91fba87cf6ad0e35"
+    },
+    {
+      "path": "src/fight-music-browser.ts",
+      "sha256": "507eb2167b4f6b9426664fd6f6fc00f8ee449d7048b8d5e0beb129634a933f0d",
+      "sourceSha256": "507eb2167b4f6b9426664fd6f6fc00f8ee449d7048b8d5e0beb129634a933f0d"
+    },
+    {
+      "path": "src/fight-textures.ts",
+      "sha256": "8e9e3371abf2c21937fdf060978ceae2ebd956df02aab4e41557e83112cb3db9",
+      "sourceSha256": "041dc7b1133ec9b2f58606bf9ecddf31929e158b5dc806ee303ec2c31dae671e"
+    },
+    {
+      "path": "src/fight-view.ts",
+      "sha256": "33b0dc768a57549da83727d44059369ad6c6bf15c4f5ee514e5f3ecb76c09242",
+      "sourceSha256": "33b0dc768a57549da83727d44059369ad6c6bf15c4f5ee514e5f3ecb76c09242"
+    },
+    {
+      "path": "src/fighter-controls.ts",
+      "sha256": "913518a393d0958198fbb318b96688381922474f0a399ceac32838ebbdc9682c",
+      "sourceSha256": "913518a393d0958198fbb318b96688381922474f0a399ceac32838ebbdc9682c"
+    },
+    {
+      "path": "src/fighter-select-browser.ts",
+      "sha256": "7b17bc4bdccf67c67213694565f858c8b2b02ddd73750eb0ffa9a352cc4d4a6f",
+      "sourceSha256": "419718c890afc7d5819054b7c341ede707b35ce5572b1d96081dd3a224dcb348"
+    },
+    {
+      "path": "src/fighter-select.css",
+      "sha256": "cd8bf0f58db4bce660d2209fac49dbb0ea728bff219280388b81776166af3b5f",
+      "sourceSha256": "c78f33fe49a9761afa88dfd481190df0c7ab4ce8e38398a2fe5993efaca70d26"
+    },
+    {
+      "path": "src/fighter-select.ts",
+      "sha256": "d829cc918b9f72f6ba3b47ccffb72d9d7e9ed603eacb50a664dd3e73e2ecf4e4",
+      "sourceSha256": "2c5afaffdfb6cff1cd611f3a6a663c104d627f26c5173a4797d3b13e5ea7bc03"
+    },
+    {
+      "path": "src/fire-projectiles.ts",
+      "sha256": "08505909e0b64f8f9e2808c80c207a638f3eb7e900364dc663d2779fd5250d29",
+      "sourceSha256": "5407f6f74d6f0472b0a1e809d10fa87ab54559be5243c21b453d8038990d05ff"
+    },
+    {
+      "path": "src/fire-reaction.ts",
+      "sha256": "256514aafa38ca849840e6baf2faa5b69aef1e3c11c01e70cf92b69103d8f9ef",
+      "sourceSha256": "4151bb778719881074c1aceeb77ae20fd25e69572d4525278d1e11d26c107cc0"
+    },
+    {
+      "path": "src/fire-specials-page.ts",
+      "sha256": "3518bafa4e403cd6de0f971f48fe831357f08308f857c2f46333081f916db1cc",
+      "sourceSha256": "7b8d8b4e38a8a9faa9a63be44540624882fb226e69d031f9ebff430662a2a282"
+    },
+    {
+      "path": "src/first-run.ts",
+      "sha256": "23aa129bc9aa57cfe767cc9402aeadac2c1caf321d2c575ebd2cb21888275fcf",
+      "sourceSha256": "30150a25363496db0c18e3047d71d44f91804a6b35a4d66a250d6dc0ed96144f"
+    },
+    {
+      "path": "src/grapple-art.ts",
+      "sha256": "b65d3ec4e67c567b5b3e5b6e4a3d401c77f60421aded277dea6b90d9e5588157",
+      "sourceSha256": "f84deb45d5e64cf70308f6460bb01ce4004c66834b7d6720d70bf868c8f5db4e"
+    },
+    {
+      "path": "src/grapple-cue-browser.ts",
+      "sha256": "b5be41322de7d11735bf454f1e77bd055742b27ec81654f1bcc05100db8eac22",
+      "sourceSha256": "b5be41322de7d11735bf454f1e77bd055742b27ec81654f1bcc05100db8eac22"
+    },
+    {
+      "path": "src/grapple-layers.ts",
+      "sha256": "71e0afd4f918e20ab17b26556880b67c473aa760807658036be4112cd708386b",
+      "sourceSha256": "71e0afd4f918e20ab17b26556880b67c473aa760807658036be4112cd708386b"
+    },
+    {
+      "path": "src/grapple-presentation.ts",
+      "sha256": "9c055ed278a6e0aaab4b7129ff993a7b945780e83a1ee8052fd6f84626704ab4",
+      "sourceSha256": "9c055ed278a6e0aaab4b7129ff993a7b945780e83a1ee8052fd6f84626704ab4"
+    },
+    {
+      "path": "src/ground-return.ts",
+      "sha256": "2a89af23e131874d2dd149aed6cc4ed9b733a0021726aa2a5162093ed1dfb838",
+      "sourceSha256": "2a89af23e131874d2dd149aed6cc4ed9b733a0021726aa2a5162093ed1dfb838"
+    },
+    {
+      "path": "src/hype.ts",
+      "sha256": "b0d4533b90d7549f952d1f4d09384c85b1c13664e3231c8d748b10205fa88cfb",
+      "sourceSha256": "b0d4533b90d7549f952d1f4d09384c85b1c13664e3231c8d748b10205fa88cfb"
+    },
+    {
+      "path": "src/hypnosis-effects.ts",
+      "sha256": "c573ea7580292d68418939db76d6764f5a844cab8e9d1a61b2545c9e8cfe5a42",
+      "sourceSha256": "c573ea7580292d68418939db76d6764f5a844cab8e9d1a61b2545c9e8cfe5a42"
+    },
+    {
+      "path": "src/impact-rehearsal.ts",
+      "sha256": "45ce89b6bb8c3cc02c97f19b67d34262450e760da260ad9f82af3d2459469b5a",
+      "sourceSha256": "e37e747bbfc9634e92334245e50213c6798dcf4fc9913fdd8666ef2bf40a0c4b"
+    },
+    {
+      "path": "src/main.ts",
+      "sha256": "9e3b74a0ffabeffdb12a43de4bd73c5196699e991582b098b851240d5fca2cc7",
+      "sourceSha256": "83077884ceaf771b3858341638e377cbbf618389395b7278fd9d8d38b178ede5"
+    },
+    {
+      "path": "src/marionette-director.ts",
+      "sha256": "82c7d9c5b3138127734afb65b0c45dcdbdb896c03675526d05b02c58d3232f12",
+      "sourceSha256": "447b4b2b0fa2b454199331970c010c77ab05ab67f1816a058e5434df8ded3fac"
+    },
+    {
+      "path": "src/marionette-motion.ts",
+      "sha256": "0583e8c530796d9ebcbe1e0f7895b6da6ced92e9bff0483762607147e793bdcb",
+      "sourceSha256": "1905c64797dde8a63fd335b060b4e01e11bd78b5a6ccec5d5e3cc297dbe0ca7d"
+    },
+    {
+      "path": "src/native-fight-input.ts",
+      "sha256": "86a370667aeafb7a9daf5c7cfa8fb049b4ed39d8ce4b8252f75172ed555661fe",
+      "sourceSha256": "86a370667aeafb7a9daf5c7cfa8fb049b4ed39d8ce4b8252f75172ed555661fe"
+    },
+    {
+      "path": "src/neutral-loop.ts",
+      "sha256": "87998930c5df4a826b16baae436c77ae189a87e967009be01cff1bea2211c479",
+      "sourceSha256": "87998930c5df4a826b16baae436c77ae189a87e967009be01cff1bea2211c479"
+    },
+    {
+      "path": "src/neutral-motion.ts",
+      "sha256": "b02aaa3879fb08d7a4fa52de58bc87126bc85c862f4d81516ffa38db830ae1b1",
+      "sourceSha256": "5cde59041d42c026a420e91271b4bb57f5e822bd0b2b9cc1b6dc05d433a503d1"
+    },
+    {
+      "path": "src/ontherise-anchors.ts",
+      "sha256": "bf01e1e7fd70559a9f7c590124b56a2340ce4525890b2c4a465e9e00ed55f8c1",
+      "sourceSha256": "11ab52bcae5cabc35d2b037b170b8b9d75e3a7839692a3bf1eaad0f0f7b983c8"
+    },
+    {
+      "path": "src/ontherise-grapple-art.ts",
+      "sha256": "e847447da5aedb10227ef07cde03bcc2bef5fb63aabb1a0ee81c9b72a30a09fa",
+      "sourceSha256": "3314f82991f8bcc2229daa628cc262068c2224488d3452f63512f9de5a372a33"
+    },
+    {
+      "path": "src/ontherise-hypnosis.ts",
+      "sha256": "77a230fefb6f3b5b5e5f796048e697988e11f06e7df5d7e01528e63cc2b64feb",
+      "sourceSha256": "77a230fefb6f3b5b5e5f796048e697988e11f06e7df5d7e01528e63cc2b64feb"
+    },
+    {
+      "path": "src/ontherise-live.ts",
+      "sha256": "c1182bea1bdb983d19c17a7f20468ed45ff0c4cc3cfdd6124a73c573ba7f2c8b",
+      "sourceSha256": "58e83ecd9bb8c462046aa60d9b7957b1143d131fd6b190ff9c3e0674f4347290"
+    },
+    {
+      "path": "src/ontherise-motion.ts",
+      "sha256": "fbfa45cb14882811c34271b74be509ac48de202fa4f2338f14d3d14024808693",
+      "sourceSha256": "fbfa45cb14882811c34271b74be509ac48de202fa4f2338f14d3d14024808693"
+    },
+    {
+      "path": "src/ontherise-page.ts",
+      "sha256": "d26f95f48222b7186a7fb0c8e9b0c1b8f54867e211493b94e0562d0e99003604",
+      "sourceSha256": "ceeac052b010f1c849add38e525c1193c0b2b2c5abd68ca85b1896f59e6d8b1e"
+    },
+    {
+      "path": "src/ontherise-partner.ts",
+      "sha256": "06b0fb683e1fd7f2dd047fd19da9d3bf6e4ef01ef11820999710399f16b94f7a",
+      "sourceSha256": "06b0fb683e1fd7f2dd047fd19da9d3bf6e4ef01ef11820999710399f16b94f7a"
+    },
+    {
+      "path": "src/ontherise-rush.ts",
+      "sha256": "7b471d030e951f621aac8485c96f018d233c058134b0e3e1a39ec554af75044c",
+      "sourceSha256": "7b471d030e951f621aac8485c96f018d233c058134b0e3e1a39ec554af75044c"
+    },
+    {
+      "path": "src/opening-coach.ts",
+      "sha256": "60e62bde49c8a8667f3aca636b53b1ed1c20ed0051decd00e2b2fb8c960acedd",
+      "sourceSha256": "3250aecb1c61176879a50de12811baffc1f238e0ca1eab9413e84c308018ecf0"
+    },
+    {
+      "path": "src/paired-throw-art.ts",
+      "sha256": "8dcccbaf6b18ef43c0eba8c3acb7c49fa7aa72cdd6742ec1c9096ffa9c67c6df",
+      "sourceSha256": "669fcd4086e755d9f3e8f2f59f1f3118dbbdc63bce12227c7427d57ebdd86ff7"
+    },
+    {
+      "path": "src/playable-fighter.ts",
+      "sha256": "3577df9e4e46b65de3bb9b8cdc0e026852aceabff2647b509e02621b0702b7fc",
+      "sourceSha256": "0c805ecaa933692fd460a4967eeec6b040795defce2eee4da64de6712ff203a3"
+    },
+    {
+      "path": "src/player-onboarding.ts",
+      "sha256": "50289d87e7feed36f214aa06487c5a2c03a1fb0cfd047d59f3acce2343e96a20",
+      "sourceSha256": "e495112a6db4de6260e8689503829df3818b1644ffe77fcb5a891d4078b34419"
+    },
+    {
+      "path": "src/render-cache.ts",
+      "sha256": "5f1002d6cf16a4cedd09476494e0f285d079b48d992f208561c128d872f6c109",
+      "sourceSha256": "5f1002d6cf16a4cedd09476494e0f285d079b48d992f208561c128d872f6c109"
+    },
+    {
+      "path": "src/render.ts",
+      "sha256": "35724a566b1e631422102d96ce1254723444127459580bf0e2904db400436a66",
+      "sourceSha256": "0f29f7d5d1f7249831dc362c761b3e3c0fb945974ad64a2f63d5a523e198138d"
+    },
+    {
+      "path": "src/roster-detail.ts",
+      "sha256": "43997e913a5cd03558c86ca92014de96f67ddcbc78384d6a7785b59e86ffda67",
+      "sourceSha256": "13c054e94d74aa94d7f5d637aefb2b73b34a76a670322eb672b9c09fb1776ef9"
+    },
+    {
+      "path": "src/selection-cheers.ts",
+      "sha256": "33dcaad59dc45017600f883212f477a4c07975112f1a19c401a1920f8e9c42e3",
+      "sourceSha256": "33dcaad59dc45017600f883212f477a4c07975112f1a19c401a1920f8e9c42e3"
+    },
+    {
+      "path": "src/show-sprites-browser.ts",
+      "sha256": "61c4934b518efce8e4c989e08997874d63cef66f2c8c843767de6f860fb21454",
+      "sourceSha256": "57d645d6aaf3ad5fdcae80e0c216e0b4768bbba504e8b0423be7b9ff36f531c3"
+    },
+    {
+      "path": "src/sprite-bindings.ts",
+      "sha256": "a2f2dc1c128aa8f73e6a74a2265b4dc7272abdc1fc0d1f3e1745fa7114531af2",
+      "sourceSha256": "a2f2dc1c128aa8f73e6a74a2265b4dc7272abdc1fc0d1f3e1745fa7114531af2"
+    },
+    {
+      "path": "src/sprite-plane.ts",
+      "sha256": "91d5dada6f77638b5c68c280aaa244020c919e44d7b1eb46c56b575988546f15",
+      "sourceSha256": "91d5dada6f77638b5c68c280aaa244020c919e44d7b1eb46c56b575988546f15"
+    },
+    {
+      "path": "src/sprite-preview.ts",
+      "sha256": "12c3216ae4b1a141dcd974438663dc563e4e84647a4d3299c5ef9b8a43a1631b",
+      "sourceSha256": "e25656a7255487f12ab41d4969a2d6f34a8c57abfd449b6bde66a032b22dee6b"
+    },
+    {
+      "path": "src/style.css",
+      "sha256": "3c93749fd75900581254bc4d65e1c4a400303036882e988a31d21cab51a29ce3",
+      "sourceSha256": "3c93749fd75900581254bc4d65e1c4a400303036882e988a31d21cab51a29ce3"
+    },
+    {
+      "path": "src/tendai-flow-page.ts",
+      "sha256": "81cf80a0c5ded991a1b520f87c220766128d7fe7975781f39dd678ebc870f774",
+      "sourceSha256": "0608b5f4f3144eea5ffb505fe7bb827165d13a30340007b47bb28ce7b5c3974f"
+    },
+    {
+      "path": "src/tendai-flow-review.ts",
+      "sha256": "34a7fb93d4c58a0e05e5b75d3235592459e46c9d01024061efcce9aeaa616949",
+      "sourceSha256": "9cbea4fa8e1fd4c6838d59779fd23a75d40917090f724039e579582bc96fb7ae"
+    },
+    {
+      "path": "src/tendai-hit-audio.ts",
+      "sha256": "5ceee7d442f9daa58b985a97233d3409f26a8ae174e2041db44d0ffde133b4d9",
+      "sourceSha256": "5ceee7d442f9daa58b985a97233d3409f26a8ae174e2041db44d0ffde133b4d9"
+    },
+    {
+      "path": "src/tendai-transitions.ts",
+      "sha256": "73f0572bf79d09b084f81d6cf1b9cdcbafd3f57fdeb1c2a276217a92822efe38",
+      "sourceSha256": "73f0572bf79d09b084f81d6cf1b9cdcbafd3f57fdeb1c2a276217a92822efe38"
+    },
+    {
+      "path": "src/tendai-unified-review.ts",
+      "sha256": "43897f3e59e03f500232670de5d59670d18301138897ba36053bc44eba29cd9b",
+      "sourceSha256": "db94f67d15dc650d764e0575bfc7d429490b32140d5de515ac9140e05e195e21"
+    },
+    {
+      "path": "src/tendai-unified-selection.ts",
+      "sha256": "5d08b1e905c5f67fcd8a23e9294bb612a8b41b9d2de534109ee78294687406b7",
+      "sourceSha256": "5d08b1e905c5f67fcd8a23e9294bb612a8b41b9d2de534109ee78294687406b7"
+    },
+    {
+      "path": "src/tendai-unified-transitions.ts",
+      "sha256": "c3dc261f386c475c05a33d91ca399f52cec03858ab0eb6d1a62ce7c1286b8636",
+      "sourceSha256": "c3dc261f386c475c05a33d91ca399f52cec03858ab0eb6d1a62ce7c1286b8636"
+    },
+    {
+      "path": "src/texture-ready.ts",
+      "sha256": "da2635d8e9f5a060fd0ca8e4598dfd25fd57f037e5e08f6ecd22a24aa99ee26e",
+      "sourceSha256": "da2635d8e9f5a060fd0ca8e4598dfd25fd57f037e5e08f6ecd22a24aa99ee26e"
+    },
+    {
+      "path": "src/theater-attract.ts",
+      "sha256": "f82346c07be240b6d9a07db4d2fe0236020e0ac30068e28ba2b84e59130da199",
+      "sourceSha256": "8b74e20c7abd2b1458c2dab1b140601a01de7955d93ac20aa01c7b3c78df4247"
+    },
+    {
+      "path": "src/theater-browser.ts",
+      "sha256": "f5800da7ffdd96539a045cfae455f97798567cc7db451fabde3ffcb091e73170",
+      "sourceSha256": "f5800da7ffdd96539a045cfae455f97798567cc7db451fabde3ffcb091e73170"
+    },
+    {
+      "path": "src/theater-cues-browser.ts",
+      "sha256": "d26081190dc613e4902a79b7df94baa9e926d35be77dee6c46e0f5b38d5e05dc",
+      "sourceSha256": "d26081190dc613e4902a79b7df94baa9e926d35be77dee6c46e0f5b38d5e05dc"
+    },
+    {
+      "path": "src/theater-cues.ts",
+      "sha256": "732b06a10767877f3702e22602789c213935d2d2e7a570859c665f0c5eae4c65",
+      "sourceSha256": "732b06a10767877f3702e22602789c213935d2d2e7a570859c665f0c5eae4c65"
+    },
+    {
+      "path": "src/theater-discoveries-browser.ts",
+      "sha256": "2732d381b59336da75cf0cb6d8b4bd5bfc4a26f080aba6eb7fb3686e418eeaac",
+      "sourceSha256": "6f9d525c181ff3fb7d623cb5770d516f6e15771cf63f337b9bc2ceba5b445e0b"
+    },
+    {
+      "path": "src/theater-discoveries.ts",
+      "sha256": "290fc87034fb35a4315162a3ff0fc286a6e1abddac6aca639efeb306fe557834",
+      "sourceSha256": "6e58b05f63806c6bd7ef6902dff4dd663d9e897d471df82798033e578d0f47e6"
+    },
+    {
+      "path": "src/theater-entrance.ts",
+      "sha256": "aca5b5badf5f02c40631666344c8a87549153ca58bf1c63c3b5ec153611ed724",
+      "sourceSha256": "66355aa059102d5ed83a36542282ae8e2145e6a765b7c42bcab0504f2055e153"
+    },
+    {
+      "path": "src/theater-finish.ts",
+      "sha256": "2404bce6c889f0f987aeaafa874b14460f0aa60455f1bfa009d21718902538ce",
+      "sourceSha256": "705cbf33c0c9b3778980386208801f5c1e9b6057f2c50635cfa0f15a7380309f"
+    },
+    {
+      "path": "src/theater-lanterns.ts",
+      "sha256": "cc6f5abe1712525297fb4436f0b3755503a1fc9f32f38e0f458c7362c3ef0999",
+      "sourceSha256": "cc6f5abe1712525297fb4436f0b3755503a1fc9f32f38e0f458c7362c3ef0999"
+    },
+    {
+      "path": "src/theater-lighting-browser.ts",
+      "sha256": "ef5fcea38a134418053ee0a8e81de2db2b490f6cf54a7d2f5bbadb66abc1f5b2",
+      "sourceSha256": "2cfe58b1a6ddeb9c086721db6b9c3cab47937d7ee4963a6c1974bfedbe5fdaf5"
+    },
+    {
+      "path": "src/theater-lighting.ts",
+      "sha256": "07011dd195244c5571e20f4543ca73de3e68b8caf5bcc827af36a951afe08757",
+      "sourceSha256": "07011dd195244c5571e20f4543ca73de3e68b8caf5bcc827af36a951afe08757"
+    },
+    {
+      "path": "src/theater-ride.ts",
+      "sha256": "cee973182f15328383307c837568b357ca41de4e26b69008863a172c2761641f",
+      "sourceSha256": "cee973182f15328383307c837568b357ca41de4e26b69008863a172c2761641f"
+    },
+    {
+      "path": "src/theater-show-art.ts",
+      "sha256": "20726a862704015f89979bc4489b6a98718b99ff7dc5afb65b8341c32ed1f626",
+      "sourceSha256": "375b24c7023b027b7a26b6a11b25adad16b80bdfcb6b119025aa9fa399cd3792"
+    },
+    {
+      "path": "src/theater-show-browser.ts",
+      "sha256": "d87f4afc6a5a293d23a2394274b98f72e1506e5ddd0926bb38d613872aba66e1",
+      "sourceSha256": "b7185e699f5c80236200dd9b760d040f8d0fd0635363dbac2c35d9e4e5cfe893"
+    },
+    {
+      "path": "src/theater-show.ts",
+      "sha256": "eb983a6a629605f64dbb1d4348cb79380359ffe8e8939ebe328beeae4476bbbe",
+      "sourceSha256": "1738767f019390e992bdda5ed1a9ac06c1cd44c1b0894c4c7fced94ab4be16fb"
+    },
+    {
+      "path": "src/theater-transit-browser.ts",
+      "sha256": "a50d4965fd566f857107a16ebb530fdcced543a22fcd1758132795674311d342",
+      "sourceSha256": "55465c20fffe85563b9e6ed22b1d4bbcb27abbdf9e31a093251fff361c8d6ea4"
+    },
+    {
+      "path": "src/theater-transit.ts",
+      "sha256": "80149daa51647b78beda73a7424fbb86bf7fe8242182dcd956d8207572fc1c31",
+      "sourceSha256": "80149daa51647b78beda73a7424fbb86bf7fe8242182dcd956d8207572fc1c31"
+    },
+    {
+      "path": "src/theater.ts",
+      "sha256": "b4da188682d11d9ed83eaa43909c81fa17f363f6702f9671111ba5a045c78c48",
+      "sourceSha256": "27ddee0f7808eb23013d35b92fbe1cf108ca3f6f80ca8f0ac4348a9e3dda0e04"
+    },
+    {
+      "path": "src/throne-duel.ts",
+      "sha256": "6b5739441e4ef3beeeb14f6d6036f679ad2aea1836ca62fa009d252dd2aa84d8",
+      "sourceSha256": "20e2e6bbfca02941857c7dab2ed4138e40b9bdeae708e49440f04fcb3f755ca9"
+    },
+    {
+      "path": "src/throne-fight-browser.ts",
+      "sha256": "1141df9ea16f03b5e33f7647a49adbc6bb119c1bbdad11099f6a868e07b8cd29",
+      "sourceSha256": "7d1cd3e929087672bfca6bf1894022426dc46b2e25b6ef7a5aced57ba8bf41c5"
+    },
+    {
+      "path": "src/throw-rehearsal.ts",
+      "sha256": "e50e1d9a7e26c73e75bae48a4723c8d6d22d04e89db7962d181fcdce6ec654c2",
+      "sourceSha256": "937b0fbff751de008b7670cdb52578589be5fa3d0456b87206ab3176563e5771"
+    },
+    {
+      "path": "src/throw-review.ts",
+      "sha256": "abc5d64aa4dce9d37576c4d515b2db163d0bfeaa3176a8efc765caf4f74266b7",
+      "sourceSha256": "37259cb6aadf247fd150b475e32607aec7cb93c809a0928ad3e365a96fbe2248"
+    },
+    {
+      "path": "src/uppercut-review.ts",
+      "sha256": "e2a938876c51446cacacd2d3c35a22d5ada5a6ab11636dc3b17286ef9ab4d8dc",
+      "sourceSha256": "e8828d54acf6d94d9974fbe79ca381f400852e656fb83534c677a8eed587399b"
+    },
+    {
+      "path": "tendai-flow.html",
+      "sha256": "028769b68eb00251a7f3ddd6e5f3c3135752ebb8e24c4920d14e5ea9c3a1d705",
+      "sourceSha256": "8a431253a4f9abafecd56a518129cc45a393633f7cef02159bd77ff681c905d5"
+    },
+    {
+      "path": "tendai-unified.html",
+      "sha256": "eda9c3366998bbc451fcb738f4367e3c06b05bc1c3867990d9942377c842dd25",
+      "sourceSha256": "d9b5cca10bb4618d899f734fad5026ad1b3339522dcee81cb3d283f3af220e38"
+    },
+    {
+      "path": "tests/animation-budget.test.ts",
+      "sha256": "4f749a60c233bc36de3785783cf780ab9c1f654dd8d72bcf25bcdabbe165b7c6",
+      "sourceSha256": "18085a317f6c42b74073159c0021ca6e113518f1db82254b3737e945b3832baf"
+    },
+    {
+      "path": "tests/art.test.ts",
+      "sha256": "0c381e42900f561ee71c372ccf6752e31b355de1a70b10aba3be97354e21abcb",
+      "sourceSha256": "0c381e42900f561ee71c372ccf6752e31b355de1a70b10aba3be97354e21abcb"
+    },
+    {
+      "path": "tests/blockout.test.ts",
+      "sha256": "78a8539f4454d35857acb319db42924f834611c2dd8814e15a8be086c78453ed",
+      "sourceSha256": "78a8539f4454d35857acb319db42924f834611c2dd8814e15a8be086c78453ed"
+    },
+    {
+      "path": "tests/browser/blockout.spec.ts",
+      "sha256": "e0364e80a776bf6247e2d2f349e255d8c2fcfcb0bdc2c102b36b45395e0647c0",
+      "sourceSha256": "5fb2e4e67775119fd1c9436bf3313b8c22f7fdfe2ac6533fab7aea2bf40a8c16"
+    },
+    {
+      "path": "tests/browser/cast-attack-inbetweens.spec.ts",
+      "sha256": "e03c656cb2e804b404a34ec65b9d4e73baca9e0e766d7d2a463271651ff1a189",
+      "sourceSha256": "e03c656cb2e804b404a34ec65b9d4e73baca9e0e766d7d2a463271651ff1a189"
+    },
+    {
+      "path": "tests/browser/cast-reactions.spec.ts",
+      "sha256": "6f194e66351a951497b9699796ef75507e6887b4d4ecccb6a544cf3b996693c0",
+      "sourceSha256": "6f194e66351a951497b9699796ef75507e6887b4d4ecccb6a544cf3b996693c0"
+    },
+    {
+      "path": "tests/browser/cast-throws.spec.ts",
+      "sha256": "a0296c0a7d8221602f88dc6df21c7f95eceb975218f989ffb2653716e23b0f16",
+      "sourceSha256": "a0296c0a7d8221602f88dc6df21c7f95eceb975218f989ffb2653716e23b0f16"
+    },
+    {
+      "path": "tests/browser/cast-transitions.spec.ts",
+      "sha256": "1fae4c497f412dcd19e6e077d422ef32701a2b2e948a54b32475d88cd5d47e3d",
+      "sourceSha256": "1fae4c497f412dcd19e6e077d422ef32701a2b2e948a54b32475d88cd5d47e3d"
+    },
+    {
+      "path": "tests/browser/cast.spec.ts",
+      "sha256": "82b653e8d519fed7c8536c526ec0cd65ac4d137b148ff7e8f2802bbee9bd1009",
+      "sourceSha256": "82b653e8d519fed7c8536c526ec0cd65ac4d137b148ff7e8f2802bbee9bd1009"
+    },
+    {
+      "path": "tests/browser/character-polish.spec.ts",
+      "sha256": "1b853a8fafafc5ca3038be4fe81a4d544dd2db93ba330f950532b90348ed8add",
+      "sourceSha256": "1b853a8fafafc5ca3038be4fe81a4d544dd2db93ba330f950532b90348ed8add"
+    },
+    {
+      "path": "tests/browser/chrono-t.spec.ts",
+      "sha256": "bf2715a9b2fe6e81ea9813055a78553e6444582d8b909d9b342af6f9b4f301da",
+      "sourceSha256": "bf2715a9b2fe6e81ea9813055a78553e6444582d8b909d9b342af6f9b4f301da"
+    },
+    {
+      "path": "tests/browser/context-controls.spec.ts",
+      "sha256": "ad1b660b785924e29116e88507b4a511689eef755d6e7ff66d3bc0e10c26a22b",
+      "sourceSha256": "9a2b13947636c66a32cd19bd3c1ac51286c4f98b55a0fd132bfea8adc1d83440"
+    },
+    {
+      "path": "tests/browser/control-flow.spec.ts",
+      "sha256": "5b028f35b1ee8196af0b8729b1790d9b061f12886c1003003847827ab88e7e11",
+      "sourceSha256": "5b028f35b1ee8196af0b8729b1790d9b061f12886c1003003847827ab88e7e11"
+    },
+    {
+      "path": "tests/browser/descent.spec.ts",
+      "sha256": "ee80a99753034eccc40f81f034cd84462e474f75c83acb53ccef6fc14c1270b0",
+      "sourceSha256": "ee80a99753034eccc40f81f034cd84462e474f75c83acb53ccef6fc14c1270b0"
+    },
+    {
+      "path": "tests/browser/dwarf-chain.spec.ts",
+      "sha256": "e1e93359e14b1397747e1f61c159bee50fb0fbd9a9bf66e7e7784bc0a83719bf",
+      "sourceSha256": "a5cf75e122b615db2519738732644d3c52057064831d6ad7e262e633a9b1e516"
+    },
+    {
+      "path": "tests/browser/dwarf-defense.spec.ts",
+      "sha256": "a07e11eba60c271d71531f8e0c84777e1860eaeed1cb5010c3edc16aeb85fd14",
+      "sourceSha256": "a07e11eba60c271d71531f8e0c84777e1860eaeed1cb5010c3edc16aeb85fd14"
+    },
+    {
+      "path": "tests/browser/dwarf-fire.spec.ts",
+      "sha256": "0b32ead5b8ef19df527142bbde841a3fab34737e865faf89a3951599c62655bc",
+      "sourceSha256": "0b32ead5b8ef19df527142bbde841a3fab34737e865faf89a3951599c62655bc"
+    },
+    {
+      "path": "tests/browser/dwarf-front-slam.spec.ts",
+      "sha256": "847920f30f19531c36a84d1085bb6867d61f0f08b7f43e0f68d5fb2b9c635567",
+      "sourceSha256": "847920f30f19531c36a84d1085bb6867d61f0f08b7f43e0f68d5fb2b9c635567"
+    },
+    {
+      "path": "tests/browser/dwarf-grapple.spec.ts",
+      "sha256": "97249d40d29fe84a4d9e98e671dba2e1fe9f3630aafc245c40642a1d371ce5c7",
+      "sourceSha256": "97249d40d29fe84a4d9e98e671dba2e1fe9f3630aafc245c40642a1d371ce5c7"
+    },
+    {
+      "path": "tests/browser/dwarf-molotov.spec.ts",
+      "sha256": "367ff1b26c8527cf8bbf06a2edf0e6ca29d130a9625c316bcd26e75ee8d560bf",
+      "sourceSha256": "367ff1b26c8527cf8bbf06a2edf0e6ca29d130a9625c316bcd26e75ee8d560bf"
+    },
+    {
+      "path": "tests/browser/dwarf-rehearsal-controls.spec.ts",
+      "sha256": "c602bb790f798e38849fddd223c59217ab3cbc98ca6fadb222e469eb1b4f4f69",
+      "sourceSha256": "ab5d409602894011fb47c60d56247dc4055524c36226920dfc1fcee6ea3897c6"
+    },
+    {
+      "path": "tests/browser/dwarf-throne.spec.ts",
+      "sha256": "cc01e644c076b6e1908bd2b1a11c8255ebc2f8721d40d0a38465c7c070ef5b5d",
+      "sourceSha256": "09b7277fb6a7a5ce06f8a49b1adef53a2a4dd67e0b3decc784e20edd24112e8d"
+    },
+    {
+      "path": "tests/browser/ember-dwarf.spec.ts",
+      "sha256": "8c6ea61bb4f2ed41807f441efc61d054a293e522a4512fc36d3537680b0ff74c",
+      "sourceSha256": "8c6ea61bb4f2ed41807f441efc61d054a293e522a4512fc36d3537680b0ff74c"
+    },
+    {
+      "path": "tests/browser/empress-chain.spec.ts",
+      "sha256": "8dff006d5fac510a3eb114f95f77e61c166fa1c437a480b973c94e3c01886d1a",
+      "sourceSha256": "8dff006d5fac510a3eb114f95f77e61c166fa1c437a480b973c94e3c01886d1a"
+    },
+    {
+      "path": "tests/browser/empress-disposal-approach.spec.ts",
+      "sha256": "1066ab80fd44d7f7f4bf3e628e0903095ff666d5cac198b96be759b0b749900c",
+      "sourceSha256": "1066ab80fd44d7f7f4bf3e628e0903095ff666d5cac198b96be759b0b749900c"
+    },
+    {
+      "path": "tests/browser/empress-disposal.spec.ts",
+      "sha256": "d71f023446537848c73a8e3ff1828737fe3cb68f389a206d7e4904dbdd8afcb8",
+      "sourceSha256": "d71f023446537848c73a8e3ff1828737fe3cb68f389a206d7e4904dbdd8afcb8"
+    },
+    {
+      "path": "tests/browser/empress-movement.spec.ts",
+      "sha256": "29e4cae7ddbc162cc533b0da0e128e22d7f1d270039dd40d9c074e3810f076e2",
+      "sourceSha256": "29e4cae7ddbc162cc533b0da0e128e22d7f1d270039dd40d9c074e3810f076e2"
+    },
+    {
+      "path": "tests/browser/empress-normals.spec.ts",
+      "sha256": "3931290ca2076466889491af17a9d1293d7702df5ccec990bb7c78e7a13061ee",
+      "sourceSha256": "3931290ca2076466889491af17a9d1293d7702df5ccec990bb7c78e7a13061ee"
+    },
+    {
+      "path": "tests/browser/empress-royalty.spec.ts",
+      "sha256": "1a927ba1042a788a9b39a4f71fc39a3d5aa19855054f66b411698666858ed104",
+      "sourceSha256": "1a927ba1042a788a9b39a4f71fc39a3d5aa19855054f66b411698666858ed104"
+    },
+    {
+      "path": "tests/browser/empress-specials-throne.spec.ts",
+      "sha256": "4319266f7402e1f8d8906609dff820c033228ba881e9187e0aac9b3a8db090aa",
+      "sourceSha256": "b3a3eae9fea105021fa5eacf675a43fc3121f96304e63b70c79db576ce00ced2"
+    },
+    {
+      "path": "tests/browser/empress-specials.spec.ts",
+      "sha256": "65cde92e8d18fc44ba951c1732aad21d1f60f2f8205ebd8af911259d48c8cde5",
+      "sourceSha256": "65cde92e8d18fc44ba951c1732aad21d1f60f2f8205ebd8af911259d48c8cde5"
+    },
+    {
+      "path": "tests/browser/fight-opening.spec.ts",
+      "sha256": "e73d18f505352ffaa83a401af3891197548bc436e059ec460a435c6b3009d9b3",
+      "sourceSha256": "7d82efa7e51f3f44af4a16b81ea6797357dcbbfcb0048f4db9de736a31c7fdcb"
+    },
+    {
+      "path": "tests/browser/fight.spec.ts",
+      "sha256": "24c926a6e306c203e59934f20639aeaa108d6cd81f0f7ddb2731fd4838cb0332",
+      "sourceSha256": "0a85f4dcbeedefa4abff7107d13894c4a4ffc87e2a76061635463049f8be2f18"
+    },
+    {
+      "path": "tests/browser/fighter-select.spec.ts",
+      "sha256": "f0447cf2ab441fd5e5fa5524fc13c1ce5472776d8dc39cab2ab131056356e00d",
+      "sourceSha256": "f0447cf2ab441fd5e5fa5524fc13c1ce5472776d8dc39cab2ab131056356e00d"
+    },
+    {
+      "path": "tests/browser/fire-specials.spec.ts",
+      "sha256": "86682d7c5e573d89753cf954d47476da2abbe543b960684c59543c4a90c42494",
+      "sourceSha256": "86682d7c5e573d89753cf954d47476da2abbe543b960684c59543c4a90c42494"
+    },
+    {
+      "path": "tests/browser/fireball-responses.spec.ts",
+      "sha256": "0587985962a451095ca64a9be82d67583f1d7d9dde99820733f7cb200de43fed",
+      "sourceSha256": "95cb73c7b3cb4e8029b5ad3cfe79fedde9ce3c586b68ff512b43b492af194b58"
+    },
+    {
+      "path": "tests/browser/first-run.spec.ts",
+      "sha256": "54e477a392744fc5769dd3bf84e7cae26350b08fc0eeaabdc093d415967df60d",
+      "sourceSha256": "2da98c96af96f6419364de0a6db8b84a8be901849d7f8803594a21417ea19fbb"
+    },
+    {
+      "path": "tests/browser/graphics-stress.spec.ts",
+      "sha256": "8a34bf69eb3c572ce73e056ff137ee7da3f7431595f6ae490dcf58e2b354c84f",
+      "sourceSha256": "8a34bf69eb3c572ce73e056ff137ee7da3f7431595f6ae490dcf58e2b354c84f"
+    },
+    {
+      "path": "tests/browser/grapple-cue.spec.ts",
+      "sha256": "11c82e0f0dc04963605a355820192a909249108c6c38a97085633bc47cdb39d5",
+      "sourceSha256": "0b33bd9480e22a866908b7d6dbb7bf2418f662791336870e1388af8385fc7d2a"
+    },
+    {
+      "path": "tests/browser/grapple-input.spec.ts",
+      "sha256": "f288678f78809214fafe1c47433594113c69d3bd6950ae826ac450fc3ffc42c9",
+      "sourceSha256": "ce4545eb9b72ab891c5a244d94c828f338f3e4e9b5539f09a3560c0cfeb7ea44"
+    },
+    {
+      "path": "tests/browser/grapple-strikes.spec.ts",
+      "sha256": "ee8bd08e196f2f71d942e2f4c6e1b0fcdab9af88c7f0cddd393bd3d964c2e1e7",
+      "sourceSha256": "901299eaee653e878166a266c1962398ab140b8774b473a1d058e120cf2d585e"
+    },
+    {
+      "path": "tests/browser/hype.spec.ts",
+      "sha256": "efd53c33ed0e2b02078b01eb5c39f3a57047db6d5ad9c95373c89d8e40acd037",
+      "sourceSha256": "efd53c33ed0e2b02078b01eb5c39f3a57047db6d5ad9c95373c89d8e40acd037"
+    },
+    {
+      "path": "tests/browser/impact-standard.spec.ts",
+      "sha256": "28c22562938043ade6ffa7efdc3d9770778f3d0799cd340c244994e020f08eb0",
+      "sourceSha256": "28c22562938043ade6ffa7efdc3d9770778f3d0799cd340c244994e020f08eb0"
+    },
+    {
+      "path": "tests/browser/normal-inbetweens.spec.ts",
+      "sha256": "80cc0f70f23c649c95e8177c5c2300441bb365b76f51facd9599ae38ad72e6fd",
+      "sourceSha256": "80cc0f70f23c649c95e8177c5c2300441bb365b76f51facd9599ae38ad72e6fd"
+    },
+    {
+      "path": "tests/browser/ontherise-grapple.spec.ts",
+      "sha256": "644740315b69fc75fc2cd36d0da747f7cf929b5500da6acd2ec7ee7b82f9e962",
+      "sourceSha256": "6ec9e234be2dee54cc27d7d1b56ed332a401a3c08c37e87d067047e9733f49c0"
+    },
+    {
+      "path": "tests/browser/ontherise-hypnosis.spec.ts",
+      "sha256": "05df5e66d206952a3babbfa6932230f046f5b92a96a90c98b548724f60a7b683",
+      "sourceSha256": "50c6ea19cb599d24ddc4a410530fc74697f5aa155ece0c63f740576459dc493b"
+    },
+    {
+      "path": "tests/browser/ontherise-motion.spec.ts",
+      "sha256": "ac02fc8e333e0efc16767f3a38bc64641ef227122603ae659af1aa7dd2e5732b",
+      "sourceSha256": "ac02fc8e333e0efc16767f3a38bc64641ef227122603ae659af1aa7dd2e5732b"
+    },
+    {
+      "path": "tests/browser/ontherise-normals.spec.ts",
+      "sha256": "49838f1775e7aab58512ca6db65d3037774d505c9261463de8efdb5a51b763af",
+      "sourceSha256": "49838f1775e7aab58512ca6db65d3037774d505c9261463de8efdb5a51b763af"
+    },
+    {
+      "path": "tests/browser/ontherise-throne.spec.ts",
+      "sha256": "db3829e7e080d2a90f45662e2531bd47c271767929c5c560cb984948deb33062",
+      "sourceSha256": "db3829e7e080d2a90f45662e2531bd47c271767929c5c560cb984948deb33062"
+    },
+    {
+      "path": "tests/browser/ontherise.spec.ts",
+      "sha256": "ce1c978e9a6539743ba748f6f8807309a37a4e360677e2e7ea4836a5c8131f20",
+      "sourceSha256": "e90da38166b4c3df1ea5d35a8bc6538dda0cf3ad188526118596e325573a71ec"
+    },
+    {
+      "path": "tests/browser/opening-coach.spec.ts",
+      "sha256": "7f3340148df1084a4c45c511716de3194d7ca359a09cf4e1a4db71e7c2b08e39",
+      "sourceSha256": "8a1c45e69177d95f36e345fe3b970cb2913642a4c086259f3cc4634246ef6494"
+    },
+    {
+      "path": "tests/browser/phoenix-art.spec.ts",
+      "sha256": "e1d1dcfaea8d7dd603d2fb63dfdc7d182614edc6a043b90c496381db9a883766",
+      "sourceSha256": "e1d1dcfaea8d7dd603d2fb63dfdc7d182614edc6a043b90c496381db9a883766"
+    },
+    {
+      "path": "tests/browser/player-instructions.spec.ts",
+      "sha256": "198df69a8953cd21b48f4735a4330b3ea46c3b38b2f6181d0cee9a4b46dc9b78",
+      "sourceSha256": "f00783ecdb22a7d600140757f9ea4a12f61a9522f4b7ceea8564fb72aa0b5aa7"
+    },
+    {
+      "path": "tests/browser/player-journey.spec.ts",
+      "sha256": "8b5b268288096e541efabef958416402eb8b4f96dbb28440caa5955c17c4af9b",
+      "sourceSha256": "f4eaa39fd51740707c6340edb20e7462e62b88bb535bab04fd67e6b56b5a7381"
+    },
+    {
+      "path": "tests/browser/prism-rush.spec.ts",
+      "sha256": "dec06870b2b223c1c1a6cca338705ddf786807560c1b24627abab1674da6a640",
+      "sourceSha256": "dec06870b2b223c1c1a6cca338705ddf786807560c1b24627abab1674da6a640"
+    },
+    {
+      "path": "tests/browser/rigger-kit.spec.ts",
+      "sha256": "0cd7d0a1a65be57fa24d529a6619db14c79fac77da12d708975d10c9f8237302",
+      "sourceSha256": "7d34dcb46207b9d334ab8871ea3ba0895e7cc7e4236fb53468c8e8e284db3acc"
+    },
+    {
+      "path": "tests/browser/rigger-specials.spec.ts",
+      "sha256": "356c2accb9fc4854e628e8ebe1046a05f8366d0e6994b6cfb2e85d568dfa9d6d",
+      "sourceSha256": "88fdb691dab6a014f67934fc67de0a5c6b7443e7bb1014a95f53b9e53bb6c511"
+    },
+    {
+      "path": "tests/browser/run-deadline.spec.ts",
+      "sha256": "6389ff895d0a2c869b39e427a6ad401f8e10f92db74ff341e72b54d1162b065e",
+      "sourceSha256": "e3edce582f1f1d42fcf3636b545e2c9098292b2b065ae0757b0c57c993079dad"
+    },
+    {
+      "path": "tests/browser/shared-fighter-keys.spec.ts",
+      "sha256": "297e53614272010ca7fbe249927262a8b0a1376f730c98d67cb226c45733e1de",
+      "sourceSha256": "297e53614272010ca7fbe249927262a8b0a1376f730c98d67cb226c45733e1de"
+    },
+    {
+      "path": "tests/browser/sprite-loading.spec.ts",
+      "sha256": "4356cdd7012838a008172342ccb31bfced73ad7ee4ae5c317f2bc0f8ee95fa00",
+      "sourceSha256": "4356cdd7012838a008172342ccb31bfced73ad7ee4ae5c317f2bc0f8ee95fa00"
+    },
+    {
+      "path": "tests/browser/sprites.spec.ts",
+      "sha256": "38c4d1ac53e23a80d5d6ea22d78d472d75341b82f951db1ab9c209d3b135ac42",
+      "sourceSha256": "95198aa3514cb0b57bfb071f642c1b099083931017980ff37d6e06ca708754ed"
+    },
+    {
+      "path": "tests/browser/tendai-flow.spec.ts",
+      "sha256": "8358578fae92c96208bd8307c95827542814fed43b7ff0b77b728d22529aec1e",
+      "sourceSha256": "8358578fae92c96208bd8307c95827542814fed43b7ff0b77b728d22529aec1e"
+    },
+    {
+      "path": "tests/browser/tendai-identity.spec.ts",
+      "sha256": "a4cf6b4ab57813d1a17ef4a84e2d52f7b3c99eaeb938c22415c3c10cc596a538",
+      "sourceSha256": "a4cf6b4ab57813d1a17ef4a84e2d52f7b3c99eaeb938c22415c3c10cc596a538"
+    },
+    {
+      "path": "tests/browser/tendai-response.spec.ts",
+      "sha256": "b02c2e26c58b671cfbe6f6b049db3124014d2da04018b8e078f7855a027648b0",
+      "sourceSha256": "b02c2e26c58b671cfbe6f6b049db3124014d2da04018b8e078f7855a027648b0"
+    },
+    {
+      "path": "tests/browser/tendai-unified.spec.ts",
+      "sha256": "0cd632e2659bb9fd04c416cfef51060e76c5f1b8c8112a7fb6806518c3236b21",
+      "sourceSha256": "0cd632e2659bb9fd04c416cfef51060e76c5f1b8c8112a7fb6806518c3236b21"
+    },
+    {
+      "path": "tests/browser/tendai-walk.spec.ts",
+      "sha256": "a518c06b60fb1fd1b8da4b672c02001bbbfabae279ea0aea12c2e8e616446908",
+      "sourceSha256": "a518c06b60fb1fd1b8da4b672c02001bbbfabae279ea0aea12c2e8e616446908"
+    },
+    {
+      "path": "tests/browser/theater-discoveries.spec.ts",
+      "sha256": "b1e143d7989d5eee540504ed1e281e51e6262884ab771a8211f940d699e4b017",
+      "sourceSha256": "b1e143d7989d5eee540504ed1e281e51e6262884ab771a8211f940d699e4b017"
+    },
+    {
+      "path": "tests/browser/theater-entrance.spec.ts",
+      "sha256": "f1158fc9e256d5ebc6831a2bc1023cd93c7152731cda3d724312d4f19b19b9a6",
+      "sourceSha256": "2deae3f5eb81561a2fd67f032edffcff35b9cf28c775cfa670b3aa73df6a1e36"
+    },
+    {
+      "path": "tests/browser/theater-exploration.spec.ts",
+      "sha256": "e0a15ca8f73f0b669ddee11a3d1f31d0f1e3d1d3770fdbfa0a6f162f5961ce69",
+      "sourceSha256": "e0a15ca8f73f0b669ddee11a3d1f31d0f1e3d1d3770fdbfa0a6f162f5961ce69"
+    },
+    {
+      "path": "tests/browser/theater-interior.spec.ts",
+      "sha256": "2681d6d167fbc56da31e16ec240ea1178bc484eef93fac7ec562e637132de4d9",
+      "sourceSha256": "ee4ebb30efd55151636f641a5e8299a8ade8b9f28ce4046a825fa2890a67115d"
+    },
+    {
+      "path": "tests/browser/theater-lanterns.spec.ts",
+      "sha256": "7af900fd2e500527bfb434d49bc2eee14e27ac7d2838972c5e6faddd7a974ad6",
+      "sourceSha256": "7af900fd2e500527bfb434d49bc2eee14e27ac7d2838972c5e6faddd7a974ad6"
+    },
+    {
+      "path": "tests/browser/theater-show-run.spec.ts",
+      "sha256": "5d08d2af4dac04d9f9cc90c2e5225ef772a8672e29299480219bd594a6890d74",
+      "sourceSha256": "f2b08f378e434324df3d3d933449ce3afd128bfd31a5ce8805f24d1dc2e32ec0"
+    },
+    {
+      "path": "tests/browser/theater-show.spec.ts",
+      "sha256": "fff17957fefcbe0f506d17d2d2bc58d6717c700b72822d500800a938885ebbb5",
+      "sourceSha256": "bbdf87daf8b4a1d8806d2ceae531b3383975dcb300691da643d3a49d51d297a2"
+    },
+    {
+      "path": "tests/browser/throne-duel.spec.ts",
+      "sha256": "512cf043852d98ea6915bbc81d40bc807c17fb88a19b38d724988ac57ed80802",
+      "sourceSha256": "113e3087845b4b9ea6255fd406c2e53e29b2174e2f8bf779467739109811e15f"
+    },
+    {
+      "path": "tests/browser/throws.spec.ts",
+      "sha256": "b896ba43c7657ac94f0a5e5f067160f47b4cb0dfbebea5b6f8f0df953f03ff83",
+      "sourceSha256": "b896ba43c7657ac94f0a5e5f067160f47b4cb0dfbebea5b6f8f0df953f03ff83"
+    },
+    {
+      "path": "tests/browser/twin-tempest.spec.ts",
+      "sha256": "5c291592018488dd9a932e52af6073df58869bacc851821ca70d95f4c54d7449",
+      "sourceSha256": "7134cb69a59c4df6038de975fc42b67d7bd72e9b31fc38aded122635672a7b3d"
+    },
+    {
+      "path": "tests/browser/uppercut-feedback.spec.ts",
+      "sha256": "f7a4718a047106f4857a5ca2fc26e6f9b43c5d616fa45dc662d7744aa01f10a1",
+      "sourceSha256": "df036afc71104bbb9d81cf17e0cdf1a6ac2d303e959c0c80d8b7cdd14ae16956"
+    },
+    {
+      "path": "tests/browser/uppercut.spec.ts",
+      "sha256": "18f86099a08bc63173b537b1360c6f92011879b8a16173c41cd819a47da84a00",
+      "sourceSha256": "538582a7f82220c49f984b79cd3ed7b22f11014fb9810f5f522d3ed7e5c92780"
+    },
+    {
+      "path": "tests/cast-attack-inbetweens.test.ts",
+      "sha256": "d1ad3d8496f88ef6205ad9f4e5b166c9d25258a9f816614b5fb025a2a19361f0",
+      "sourceSha256": "d1ad3d8496f88ef6205ad9f4e5b166c9d25258a9f816614b5fb025a2a19361f0"
+    },
+    {
+      "path": "tests/cast-reactions.test.ts",
+      "sha256": "99cc2ea809ddb9a694a7c64b5e07b3d302ddb07acbb5a44a12564ee09eb3e8db",
+      "sourceSha256": "99cc2ea809ddb9a694a7c64b5e07b3d302ddb07acbb5a44a12564ee09eb3e8db"
+    },
+    {
+      "path": "tests/cast-sprites.test.ts",
+      "sha256": "d7ad13680b249c666d603718ce141c431552f962f1058c2da67bc964e9017aa8",
+      "sourceSha256": "d7ad13680b249c666d603718ce141c431552f962f1058c2da67bc964e9017aa8"
+    },
+    {
+      "path": "tests/cast-throws.test.ts",
+      "sha256": "d53a8bf57b8d9755ad652edd3a7bf3bc82d0148cd5f264ed49a6d790f15850a3",
+      "sourceSha256": "d53a8bf57b8d9755ad652edd3a7bf3bc82d0148cd5f264ed49a6d790f15850a3"
+    },
+    {
+      "path": "tests/cast-transitions.test.ts",
+      "sha256": "037f0c1fa2ac03cdce90ba4c708ae04bca401527e65ea8afd8c6ef00aef26c42",
+      "sourceSha256": "037f0c1fa2ac03cdce90ba4c708ae04bca401527e65ea8afd8c6ef00aef26c42"
+    },
+    {
+      "path": "tests/cast.test.ts",
+      "sha256": "cbc727661000d87f468c4479b4d07188d983c3f9afc3446bc14abc4099c52a32",
+      "sourceSha256": "cbc727661000d87f468c4479b4d07188d983c3f9afc3446bc14abc4099c52a32"
+    },
+    {
+      "path": "tests/character-polish.test.ts",
+      "sha256": "12e673828041c3036d54e3cb4b2fae5d5eff2c185e55e1464f7f633ebde50108",
+      "sourceSha256": "a39517c87a61d0e9fec4383592839c59c79d0bd3f32581f9aadf6e298b865c43"
+    },
+    {
+      "path": "tests/chrono-kit.test.ts",
+      "sha256": "cb4d4eed78b1e1ffc56370129518c30a0c707a3533e61aa6c93afac431ae4593",
+      "sourceSha256": "cb4d4eed78b1e1ffc56370129518c30a0c707a3533e61aa6c93afac431ae4593"
+    },
+    {
+      "path": "tests/chrono-live.test.ts",
+      "sha256": "a40ef619e6c2121df908c3e6e0156ff158afebbb1a93776c0b6a30a8f8b0be40",
+      "sourceSha256": "a40ef619e6c2121df908c3e6e0156ff158afebbb1a93776c0b6a30a8f8b0be40"
+    },
+    {
+      "path": "tests/chrono-motion.test.ts",
+      "sha256": "42afe6416672efc30b47ec1bdf377415a5f2000af37e8f01b30e6f2d77055599",
+      "sourceSha256": "42afe6416672efc30b47ec1bdf377415a5f2000af37e8f01b30e6f2d77055599"
+    },
+    {
+      "path": "tests/context-controls.test.ts",
+      "sha256": "06ad111bc5442d2ef3ffc55abc6e62ffc759a8e84b0516ef2c5632642825113a",
+      "sourceSha256": "52465562bef3d44ec5adf3a1f9cbc66838447e465b43c7fc6dbd1a60cbef05be"
+    },
+    {
+      "path": "tests/control-flow.test.ts",
+      "sha256": "8589d085230b41b9096ce3cc675ef242a5177036a61efc4d7ee3dbda17a571a8",
+      "sourceSha256": "8589d085230b41b9096ce3cc675ef242a5177036a61efc4d7ee3dbda17a571a8"
+    },
+    {
+      "path": "tests/countdown-audio.test.ts",
+      "sha256": "72ed10c6dadc674d8a750ab3d021773885e0f02cbee7ae32351cf2b0811bcd83",
+      "sourceSha256": "c7d86e8d6e97715b99b51b9fd96fa32a228d761c68282ffb877c719918f33a6c"
+    },
+    {
+      "path": "tests/counterweight-fight.test.ts",
+      "sha256": "56fd122d671859cd6721441eb627e46e7da2dd67d2c0c8bac7f8970df4376f55",
+      "sourceSha256": "7c2d2f1d7f5c7b62b83cd18a95ebe5eabd04a8a4f26242effd1774804e89c124"
+    },
+    {
+      "path": "tests/descent.test.ts",
+      "sha256": "a8b77c9e2242ef7efc5b8931e97dfce6fecaf29e657ad9fd6f9505bf68d54daa",
+      "sourceSha256": "dd47f13e591ae29fe3df58086be89e9d33ec4537748e330e6ad92bfc48b4eaa2"
+    },
+    {
+      "path": "tests/double-trouble.test.ts",
+      "sha256": "26b84d2a44400c9040b32c09bffd70f0b5270c710038ec747425d618c294939d",
+      "sourceSha256": "a6fd3db9d0252d763ac49db565d80063874bcebdf6ec6ccb7c3fcbacfda6f11d"
+    },
+    {
+      "path": "tests/duel-feel.test.ts",
+      "sha256": "e24e3a8dc8c8521bcb07cec15676280f3d33cb44b0bfac73e441b39ea4bd343f",
+      "sourceSha256": "e24e3a8dc8c8521bcb07cec15676280f3d33cb44b0bfac73e441b39ea4bd343f"
+    },
+    {
+      "path": "tests/duel-input.test.ts",
+      "sha256": "895a0423a9d62bb695d211b85911737f7b48b254f1ffbd05baf90444c42150ad",
+      "sourceSha256": "895a0423a9d62bb695d211b85911737f7b48b254f1ffbd05baf90444c42150ad"
+    },
+    {
+      "path": "tests/dwarf-aerial.test.ts",
+      "sha256": "643c8b15d5b1475256afdebfca93c9bd2d319567068987d498e826aa26c7a504",
+      "sourceSha256": "643c8b15d5b1475256afdebfca93c9bd2d319567068987d498e826aa26c7a504"
+    },
+    {
+      "path": "tests/dwarf-chain.test.ts",
+      "sha256": "ba0fa30e54cdab99bd10be91ad6ab134fe56302d7a99bef6e779e7a3820fa4d9",
+      "sourceSha256": "ba0fa30e54cdab99bd10be91ad6ab134fe56302d7a99bef6e779e7a3820fa4d9"
+    },
+    {
+      "path": "tests/dwarf-defense.test.ts",
+      "sha256": "5958e6985785e8b93746dd8492ce64ec1f517454fe2922f9cfdbfea8db11fa38",
+      "sourceSha256": "2c29528a7af099ba13c345f89681ddf9263ca994aab101833fa9a1ef0838e1e9"
+    },
+    {
+      "path": "tests/dwarf-fire.test.ts",
+      "sha256": "9fb91f994f50ade17d44a371c56f236abe07b296009cb1dfe446369e9ea50922",
+      "sourceSha256": "9fb91f994f50ade17d44a371c56f236abe07b296009cb1dfe446369e9ea50922"
+    },
+    {
+      "path": "tests/dwarf-grapple.test.ts",
+      "sha256": "2f4ec5dbb81565d6e635a29658b74a222ce0011e8368fe8384a6682d3c466203",
+      "sourceSha256": "272647fb36b76603db2681c8fa3921a91da43423d4640e49e344e792661ab37b"
+    },
+    {
+      "path": "tests/dwarf-molotov.test.ts",
+      "sha256": "794ca403cbba63e7dbdc943d3c522a5e1824d28274a3db4f660d19f1b812f788",
+      "sourceSha256": "794ca403cbba63e7dbdc943d3c522a5e1824d28274a3db4f660d19f1b812f788"
+    },
+    {
+      "path": "tests/dwarf-throne.test.ts",
+      "sha256": "e018c3fc239a6dafec7874df738594e611fdee89d52acfdf5dcd3e5fb11bc59f",
+      "sourceSha256": "2e08c0c39cc44670539c2180234b7941b41e36593fc6f86a74368dec7588f41b"
+    },
+    {
+      "path": "tests/ember-dwarf.test.ts",
+      "sha256": "a2d397ea8b81b797b3c0ae7d077840fbe9ce9744d4bf4eb46ffd81d76875e210",
+      "sourceSha256": "a2d397ea8b81b797b3c0ae7d077840fbe9ce9744d4bf4eb46ffd81d76875e210"
+    },
+    {
+      "path": "tests/empress-chain.test.ts",
+      "sha256": "7409d321eb75491458e5a0bbee04e864f57a62385188a2705b669a6d14f3ee03",
+      "sourceSha256": "635be7bbdb9066684f27b857e626b76a533588b94c2731ce2154ba045b3fed21"
+    },
+    {
+      "path": "tests/empress-disposal.test.ts",
+      "sha256": "8b47a29a8f125f9e653dde93ea25cf72d7407c0167dc00e198525ba35ae75756",
+      "sourceSha256": "8b47a29a8f125f9e653dde93ea25cf72d7407c0167dc00e198525ba35ae75756"
+    },
+    {
+      "path": "tests/empress-movement.test.ts",
+      "sha256": "a168fef1d1b18d36236e2b4f489f512eb07aa6298aec2baf6a26015a44be7968",
+      "sourceSha256": "b2057bc07ec0704917964074a22356807b9cba44927c8975b7f262e225b570dd"
+    },
+    {
+      "path": "tests/empress-normals.test.ts",
+      "sha256": "0835c0560a6b399f7b209d9361140d65193b1752d6bd562eae3d2ea99cbe9db3",
+      "sourceSha256": "30a09d82dc47805c7be4fe2ecdd22e70e0ea4fee8db6867456658d4b8abacb1e"
+    },
+    {
+      "path": "tests/empress-royalty.test.ts",
+      "sha256": "6dc32b70d0d25513c082b1eea78b4ca4c144bd32cb5844c7e3ccb4f57c0f7896",
+      "sourceSha256": "6dc32b70d0d25513c082b1eea78b4ca4c144bd32cb5844c7e3ccb4f57c0f7896"
+    },
+    {
+      "path": "tests/empress-specials.test.ts",
+      "sha256": "439ab8b7126bbf62a5b6343d8b2e0f9267c6de57aa4c637a358db8a61a261b2a",
+      "sourceSha256": "439ab8b7126bbf62a5b6343d8b2e0f9267c6de57aa4c637a358db8a61a261b2a"
+    },
+    {
+      "path": "tests/encounter.test.ts",
+      "sha256": "4a40543014155d96d134aca6ef419a8d8ada1fa121cae6c07c0ed2ce4b8a1d1b",
+      "sourceSha256": "531f0c1e35b0f67ade717c511a6b10cc868b0034d5ba9f57f914b58f0fdd784c"
+    },
+    {
+      "path": "tests/enemy-tactics.test.ts",
+      "sha256": "58db189466ee68975bfb4c4d2c539a1f5f33f28d38e53ff14dc5e9d801a6e154",
+      "sourceSha256": "fccf8d035c82cb428027c206d9dced4ef144ef17ee255fab78b1fc9badfdeac8"
+    },
+    {
+      "path": "tests/fight-opening.test.ts",
+      "sha256": "d05fd996cb8690c2bf7a4a9773c4b47d643fbdfc8f5a80c7362483fd1ef5b6e5",
+      "sourceSha256": "794cfb642479ad04ba782c5326cccf2d017718603eff8d44a26d51a05d603aa3"
+    },
+    {
+      "path": "tests/fighter-controls.test.ts",
+      "sha256": "c1235f3577526b0ed93d8bc97a11a186e6ec7c879c6fc311cdcb4dd1257fa26b",
+      "sourceSha256": "f5c594a9bf4729d72b648c4aa59ddaa7ff525952a19499db15cf98ffb3eba044"
+    },
+    {
+      "path": "tests/fighter-select.test.ts",
+      "sha256": "8541f212addbbf30bc3e41bf0a65b6a2299fc4c09640ed3504945df1f0059b55",
+      "sourceSha256": "0fe7473891f2cbbbfae66810848feb997b4a6b17080462c5c41351757ad610d4"
+    },
+    {
+      "path": "tests/fireball-responses.test.ts",
+      "sha256": "dd4b8c8e19ce122b4c747df52e0c5e0d2bd55b2f618c1eb99b2ae381054c6723",
+      "sourceSha256": "8782573e67de36522d7867ee36b572ebe50cfecb518facadff6d6057f853e9c7"
+    },
+    {
+      "path": "tests/first-run.test.ts",
+      "sha256": "a2489ba2533d9feb656f683d4384d9adacd3ee81b23856f663bc2dcfe64c3ad5",
+      "sourceSha256": "662877e0638d96f77e43a99ebe592560797d8adc7b70da926bdb6107372a05b2"
+    },
+    {
+      "path": "tests/grapple-layers.test.ts",
+      "sha256": "b04843114e8893943ff1112fc72fafef2a425516ac470c7ff276d5581c5486e9",
+      "sourceSha256": "ac21ed30d3722a5cdfc10259de0ed2d4fb65a8ecebeedce8d8e038e557a40269"
+    },
+    {
+      "path": "tests/grapple-polish.test.ts",
+      "sha256": "d67b21042d6a4210fbc77099060fbfe206fd64f36d60b2d0d95dec918f9087cf",
+      "sourceSha256": "5a883676c890394d942c8674f5d5233aaf3ba230078b7ccf564756b9a11d46ac"
+    },
+    {
+      "path": "tests/grapple-strikes.test.ts",
+      "sha256": "77206ef33086cbaba250f7113801d5c4e2da86a39a24e97ef97e9a7a515dd037",
+      "sourceSha256": "b6a4191aab366fa43df6dcfe6055bba2444c9384439d3787fee7e45132f3ff02"
+    },
+    {
+      "path": "tests/ground-return.test.ts",
+      "sha256": "f0a080d9343b4156f3e889271c13872b6ba13a50476f3f19a08996901fe9a1ec",
+      "sourceSha256": "f0a080d9343b4156f3e889271c13872b6ba13a50476f3f19a08996901fe9a1ec"
+    },
+    {
+      "path": "tests/hype.test.ts",
+      "sha256": "5082bbf54b7cac2d3fdbe7065f9116d95289a13163253a96ff65cd7531f7551c",
+      "sourceSha256": "5082bbf54b7cac2d3fdbe7065f9116d95289a13163253a96ff65cd7531f7551c"
+    },
+    {
+      "path": "tests/impact-standard.test.ts",
+      "sha256": "e64c191039a51307f29ceb7ca48a98dcf6dc111810d071fc8624884d4ed2e9f5",
+      "sourceSha256": "e64c191039a51307f29ceb7ca48a98dcf6dc111810d071fc8624884d4ed2e9f5"
+    },
+    {
+      "path": "tests/legacy-art.test.ts",
+      "sha256": "df54167823f7c7c45d261621f12e12a1db5c04dc338943d7d5de3d06a1227731",
+      "sourceSha256": "9495a6d4e83d95e3c8b6179d875e4b77c233dc3f1f5497f85a80b0f979bf9c02"
+    },
+    {
+      "path": "tests/marionette-fight.test.ts",
+      "sha256": "dd41e40a1d596a1954d343a04b7898410d99a4c315aef11f25140d314ddf7346",
+      "sourceSha256": "963c356f30077edb3187046bad07f652b5739f589967b48fbf000a1e03cabc61"
+    },
+    {
+      "path": "tests/native-fight-input.test.ts",
+      "sha256": "513443441ad420c54e0ef6e48a93a198b81fae0ce556366bda59333d762d53f3",
+      "sourceSha256": "268c92317b43b5288fc3658376a61be41c241f373d7a3e0381bd994d075e171d"
+    },
+    {
+      "path": "tests/normal-inbetweens.test.ts",
+      "sha256": "3197d6988d7ac54f71997fa77a69bf9d7f819ff8a133fab6b64c2dcde7b91242",
+      "sourceSha256": "1fe766dc035dc1b10b22a81f0c8b9ec8617e123c586333380e8021e67c95bd54"
+    },
+    {
+      "path": "tests/ontherise-grapple.test.ts",
+      "sha256": "2670e095dfd540182a337480be248bfd2aa23f948931821a841efb10b23a7b4b",
+      "sourceSha256": "3ecb09b5237aad23dc3a6cfecdaba0b493a2659b4d26b35496b432af1699d082"
+    },
+    {
+      "path": "tests/ontherise-hypnosis.test.ts",
+      "sha256": "e1397dfe75d713c6014cc4a39befd0d47ec30833e59483e626f606ec171942a8",
+      "sourceSha256": "e1397dfe75d713c6014cc4a39befd0d47ec30833e59483e626f606ec171942a8"
+    },
+    {
+      "path": "tests/ontherise-motion.test.ts",
+      "sha256": "c2e23a95f298c08359c5570a02004f5d0656531f9bb99c60b507db31e87342f6",
+      "sourceSha256": "27aa885314b37656955b40f256beb345098fb8d40762258dee152a4e5743622e"
+    },
+    {
+      "path": "tests/ontherise-normals.test.ts",
+      "sha256": "42c5c7484c09a469d4949a031b729141bcfd192d25d5888f9a0bb7f4a2d47691",
+      "sourceSha256": "42c5c7484c09a469d4949a031b729141bcfd192d25d5888f9a0bb7f4a2d47691"
+    },
+    {
+      "path": "tests/ontherise-throne.test.ts",
+      "sha256": "06b3f3067a6a9716e111346c1d6b39be6b10fc707d1fbff1875c530e43f8a956",
+      "sourceSha256": "0e3c35a65745ef3cab637c8ad2479dbf09e6cfb18e7b6ee1c760f24329ff43d6"
+    },
+    {
+      "path": "tests/opening-coach.test.ts",
+      "sha256": "8110cc0dbe732181eb3d9253ea0fb8871f3eb30a5429ced6030549413f63ce72",
+      "sourceSha256": "ba549c5d749540c229ab703a4ecd02a604a0ec64e9220c689e90f59d68952e14"
+    },
+    {
+      "path": "tests/paired-throws.test.ts",
+      "sha256": "2ef91c80c92446a406b754200aa39a9ebfc64b2d90494437690e86ebe3e24b3e",
+      "sourceSha256": "2ef91c80c92446a406b754200aa39a9ebfc64b2d90494437690e86ebe3e24b3e"
+    },
+    {
+      "path": "tests/phoenix.test.ts",
+      "sha256": "ef9f294afb3c5ad7b14e4e06045c445b625c487c460bc7ff2468314b65d1aecb",
+      "sourceSha256": "5c4a2508599004eb3fa8b40f9b9aa09e6da9ce9a75222042cbd554b96bfac6ed"
+    },
+    {
+      "path": "tests/player-onboarding.test.ts",
+      "sha256": "214a5302991e4d4eff5766b70d8b0edce853c2746c000da630961db27c9802f3",
+      "sourceSha256": "214a5302991e4d4eff5766b70d8b0edce853c2746c000da630961db27c9802f3"
+    },
+    {
+      "path": "tests/pocket-furnace.test.ts",
+      "sha256": "2df7ca6245382e3f08860db56396849458f68c9c3295947890e8bde6bcff1e5a",
+      "sourceSha256": "bccdb63b5f77bf28f4f52a336d240d96552fcc2a423267b48acfa4346a985a09"
+    },
+    {
+      "path": "tests/prism-rush.test.ts",
+      "sha256": "96034ba791f2f00e67051d2d35eb5be201271e6a96071874ee0e04ad0fffd628",
+      "sourceSha256": "96034ba791f2f00e67051d2d35eb5be201271e6a96071874ee0e04ad0fffd628"
+    },
+    {
+      "path": "tests/relief.test.ts",
+      "sha256": "4557a02ecf9f819ebfb5237486afd5c9c53500f38883a0cf8f0f1c1ba3fa17da",
+      "sourceSha256": "4557a02ecf9f819ebfb5237486afd5c9c53500f38883a0cf8f0f1c1ba3fa17da"
+    },
+    {
+      "path": "tests/rigger-kit.test.ts",
+      "sha256": "e30cee5ee40cae38b97ab8b8f8f95acb540295ef9f358af98ef0b0564e2d0337",
+      "sourceSha256": "af779cee4bb87bfb161bd4c34b0ffe6ff56a910a948126fb721596dc8f274454"
+    },
+    {
+      "path": "tests/rigger-specials.test.ts",
+      "sha256": "4b4399b8bd3f273d8d07792c389c5d668f762a3d8368fa0cdceb54b599588365",
+      "sourceSha256": "4b4399b8bd3f273d8d07792c389c5d668f762a3d8368fa0cdceb54b599588365"
+    },
+    {
+      "path": "tests/roster-detail.test.ts",
+      "sha256": "a70c0808b6373be13aeb33115d477bd2d0cf417cf8103b1ed6d56ac9c7f82c86",
+      "sourceSha256": "53e74e9f07ebee57c77f4a0419ca0b8a8fa50e0d2035305e1b016e9c790d8ce0"
+    },
+    {
+      "path": "tests/run-deadline.test.ts",
+      "sha256": "daa242db7ffe327aa51a53fd605898473cc919f4d7c816a3be6b05b28680b0ca",
+      "sourceSha256": "520d7cf798ed6f7f1444bce218e65d02ab64ee6472e7c6b25192b5d48c037edd"
+    },
+    {
+      "path": "tests/sacrifice-throw.test.ts",
+      "sha256": "241c2444db59f13aa938536260845a30b80c12bb76e15cc15e0da20ecf308361",
+      "sourceSha256": "241c2444db59f13aa938536260845a30b80c12bb76e15cc15e0da20ecf308361"
+    },
+    {
+      "path": "tests/selection-cheers.test.ts",
+      "sha256": "dd8232f5f06f96a830a2441b7c7f173b58347bb66da1265a7ac6aa8a2760d2d1",
+      "sourceSha256": "dd8232f5f06f96a830a2441b7c7f173b58347bb66da1265a7ac6aa8a2760d2d1"
+    },
+    {
+      "path": "tests/specials.test.ts",
+      "sha256": "95809900e874f4bb403784b4d33ae5f5bd77c1e72fa9bf93f41319156cdd846b",
+      "sourceSha256": "95809900e874f4bb403784b4d33ae5f5bd77c1e72fa9bf93f41319156cdd846b"
+    },
+    {
+      "path": "tests/sprite-bindings.test.ts",
+      "sha256": "dc8b8fda29130264f257521ceca261fa838df92eae10e40f723ad9e0d9773490",
+      "sourceSha256": "dc8b8fda29130264f257521ceca261fa838df92eae10e40f723ad9e0d9773490"
+    },
+    {
+      "path": "tests/sprite-plane.test.ts",
+      "sha256": "912f6396bd01b05f695939ac7f0fa409fec1a4a07a6865d23409d7ad25e9997e",
+      "sourceSha256": "912f6396bd01b05f695939ac7f0fa409fec1a4a07a6865d23409d7ad25e9997e"
+    },
+    {
+      "path": "tests/tendai-hit-audio.test.ts",
+      "sha256": "b09aece8b9b47d2731f4cc67fea7443f3059725e7b09bca61408b98f2c0f8cf6",
+      "sourceSha256": "b09aece8b9b47d2731f4cc67fea7443f3059725e7b09bca61408b98f2c0f8cf6"
+    },
+    {
+      "path": "tests/tendai-locomotion.test.ts",
+      "sha256": "361d77223ca18d0dd58163c88804b64cde927135325d820206a4f754abeb9aa9",
+      "sourceSha256": "361d77223ca18d0dd58163c88804b64cde927135325d820206a4f754abeb9aa9"
+    },
+    {
+      "path": "tests/tendai-response.test.ts",
+      "sha256": "fb8400cb2dc8de4330c11766b252b05b70af6f0264006582045abb95f9de3cb5",
+      "sourceSha256": "fb8400cb2dc8de4330c11766b252b05b70af6f0264006582045abb95f9de3cb5"
+    },
+    {
+      "path": "tests/tendai-transitions.test.ts",
+      "sha256": "48a6e850313315c71fab9fc2efa7c314b37ab180215c3fb30de034b9d5f817b8",
+      "sourceSha256": "3636d0ed99b8846d36b66ce976a279a702d06197e4ed9b3d7e1c34c3f7fbbf40"
+    },
+    {
+      "path": "tests/tendai-unified-transitions.test.ts",
+      "sha256": "1b1361389f4e581719f7f61c8614f50c2f0d11db1572f25fc3d8ade9635ea29a",
+      "sourceSha256": "1b1361389f4e581719f7f61c8614f50c2f0d11db1572f25fc3d8ade9635ea29a"
+    },
+    {
+      "path": "tests/tendai-uppercut.test.ts",
+      "sha256": "fb35557b64054cf15840fdf00bbfa9ba8f839cad7aa4e613fc01097c4aca4c0b",
+      "sourceSha256": "fb35557b64054cf15840fdf00bbfa9ba8f839cad7aa4e613fc01097c4aca4c0b"
+    },
+    {
+      "path": "tests/theater-discoveries.test.ts",
+      "sha256": "056f75e89580ca8b9f039ac9766f0773ac44cef85876fe4c2496a958527cb2c0",
+      "sourceSha256": "056f75e89580ca8b9f039ac9766f0773ac44cef85876fe4c2496a958527cb2c0"
+    },
+    {
+      "path": "tests/theater-finish.test.ts",
+      "sha256": "9505fd2dad8d28271d96ed0dd68dd8556e8c2df8df18a1601cf39f7c48cbace2",
+      "sourceSha256": "7b05fcbb31fad6bd5ad834a1cfba80b8fd71915aba5b82930b9e41ec61debb4a"
+    },
+    {
+      "path": "tests/theater-lanterns.test.ts",
+      "sha256": "b7cf14240e9e750afaafc2c2984ff40c372aaa81622a16cdb1db591085a9e46b",
+      "sourceSha256": "b7cf14240e9e750afaafc2c2984ff40c372aaa81622a16cdb1db591085a9e46b"
+    },
+    {
+      "path": "tests/theater-ride.test.ts",
+      "sha256": "e5469b9c6d0d416b6592a81fdb3113646a5afe54c21afc324f74b63f69e67a34",
+      "sourceSha256": "72b58142de2d15abdf16798b27a239728e99e6ba2e76c08208eecaa6827ce43d"
+    },
+    {
+      "path": "tests/theater-show.test.ts",
+      "sha256": "74e41c1006242a30501ac8ed6ecb8f6503de8edcb7d41fc96ba96124ec9f0420",
+      "sourceSha256": "8e4e3abe1e3ba3e7699f6c98b7f6daf99c3bce448044fbae7dedb6f5adf211dd"
+    },
+    {
+      "path": "tests/throne-duel.test.ts",
+      "sha256": "764bbd50ac1825a0e20cef280bfeb6b02fce18de648d28c5562736234e0db534",
+      "sourceSha256": "3961de526fa3b2222fd2c54d532f104d17439da0175f4b6f90865382ce87c655"
+    },
+    {
+      "path": "tests/throne-feedback.test.ts",
+      "sha256": "60559dfb7dfb7a01d9a4b2d83717dea78c68efbf57f89339b48ed5b426ae3e5b",
+      "sourceSha256": "b0299177e4a380c496d2b76b46dfe978a0e69b3f0aa0cea0c38a3b8916f48450"
+    },
+    {
+      "path": "tests/twin-tempest.test.ts",
+      "sha256": "58033ac47fd20f18b9ecbd01957fdd004d334e944fb264de81bd9ecd5a797b8a",
+      "sourceSha256": "843f53664f1d099d8fd45f4818834dddf3a4b2c628f96999ad62ac14fedc857b"
+    },
+    {
+      "path": "tests/uppercut-feedback.test.ts",
+      "sha256": "d5c8d546cc91a47a7234dfa69417c202871721824a3cc5f09b8f1509e34df6c8",
+      "sourceSha256": "d5c8d546cc91a47a7234dfa69417c202871721824a3cc5f09b8f1509e34df6c8"
+    },
+    {
+      "path": "throws.html",
+      "sha256": "ec41ab10a824e4f9a836061a13e953652287c4c9516a0b8fcca9b08385708821",
+      "sourceSha256": "6e7e4b231591bbed9930b74bf6886dfea79ac2b9ecb9b38d6829d40065330a38"
+    },
+    {
+      "path": "tools/adult-preview.py",
+      "sha256": "309d9902a314e382d33ad475256554c8a4bd27c323e8bd57fb028195df699671",
+      "sourceSha256": "309d9902a314e382d33ad475256554c8a4bd27c323e8bd57fb028195df699671"
+    },
+    {
+      "path": "tools/assemble-uppercut-review.py",
+      "sha256": "3c5969ef4b2f4188d3a8b5dcf401b15001bda03cd20201145716fcd05a56f260",
+      "sourceSha256": "c3e1af2f162a8d96311bbe0f9f3f8c8377f346ecaf68930853c3647513207d70"
+    },
+    {
+      "path": "tools/audit-cast-frames.py",
+      "sha256": "078ebee021188b6720793791532a23927ed23c41f53216089446ee78ced51312",
+      "sourceSha256": "078ebee021188b6720793791532a23927ed23c41f53216089446ee78ced51312"
+    },
+    {
+      "path": "tools/audit-chrono-unified.py",
+      "sha256": "5c6540546f1c78c0fc3bc15d27b985aa19ff46f2a0edfaacb894aca219dda706",
+      "sourceSha256": "5c6540546f1c78c0fc3bc15d27b985aa19ff46f2a0edfaacb894aca219dda706"
+    },
+    {
+      "path": "tools/audit-dwarf-aerial.py",
+      "sha256": "c70433ef33ed9115f3de5b9dcbb000c8b1a56dfa4f4f4a583ca85168e8564cba",
+      "sourceSha256": "c70433ef33ed9115f3de5b9dcbb000c8b1a56dfa4f4f4a583ca85168e8564cba"
+    },
+    {
+      "path": "tools/audit-dwarf-front-slam.py",
+      "sha256": "4a077666b8b0e009ae6f43b950f7152a43eacb68c94357e341be98e514e2c375",
+      "sourceSha256": "4a077666b8b0e009ae6f43b950f7152a43eacb68c94357e341be98e514e2c375"
+    },
+    {
+      "path": "tools/audit-dwarf-specials.py",
+      "sha256": "d4de4828023df2bece6f61b217287f17a55f4b44d285ae8b796cc300f7beae0e",
+      "sourceSha256": "d4de4828023df2bece6f61b217287f17a55f4b44d285ae8b796cc300f7beae0e"
+    },
+    {
+      "path": "tools/audit-fire-pass.py",
+      "sha256": "dd20c7dc9cb88cfb7b24aaaf71487932e7a9fbe0a86a5c19008fd04ee501967b",
+      "sourceSha256": "dd20c7dc9cb88cfb7b24aaaf71487932e7a9fbe0a86a5c19008fd04ee501967b"
+    },
+    {
+      "path": "tools/audit-roster-detail.py",
+      "sha256": "6eb3e9f00d306f80360737db784378157199a5affe5ced632e345f4e77cb8a2d",
+      "sourceSha256": "2b19e3d922a4e87019faef3851fbd2f996a3d255d15aa932f388fbd19f260478"
+    },
+    {
+      "path": "tools/audit-scene-budget.ts",
+      "sha256": "805a6ba051c937614351115906330a6b8b822ac453dc51f519c1b419360278f0",
+      "sourceSha256": "daab1a1f5db4cf8351331a9b47e447f1881f5c62bd7d8bfa1422aab908c7d275"
+    },
+    {
+      "path": "tools/audit-sprite-library.py",
+      "sha256": "4d0fbbac07333b8e36cbe5ed360b3e199f2849e3446b351bb582ee0bab24fafa",
+      "sourceSha256": "4d0fbbac07333b8e36cbe5ed360b3e199f2849e3446b351bb582ee0bab24fafa"
+    },
+    {
+      "path": "tools/audit-tendai-current.py",
+      "sha256": "e821d72655588993a1e1e1f3f8dfa938f53188847470e13a0e6d2a82ff984e83",
+      "sourceSha256": "e821d72655588993a1e1e1f3f8dfa938f53188847470e13a0e6d2a82ff984e83"
+    },
+    {
+      "path": "tools/audit-tendai-identity.py",
+      "sha256": "cc640be9e697ebf9bda252352560234d813aa9d318a7c75a40336c62d2624d72",
+      "sourceSha256": "cc640be9e697ebf9bda252352560234d813aa9d318a7c75a40336c62d2624d72"
+    },
+    {
+      "path": "tools/audit-tendai-response.py",
+      "sha256": "40dd7cfec830dbff7f51ae56b5458d5a952031f25ab68f98ec910525f6900b1e",
+      "sourceSha256": "40dd7cfec830dbff7f51ae56b5458d5a952031f25ab68f98ec910525f6900b1e"
+    },
+    {
+      "path": "tools/build-arcade-audition.py",
+      "sha256": "9127e77b0c018262bb4ea0e5e9ba91e70c8ed77248f5744da0b00ad2f6aa64ef",
+      "sourceSha256": "e70c545fbd463ca1633c9eaf419d1edccd6426a8834c22b9f45256c2750a0672"
+    },
+    {
+      "path": "tools/build-class-audio.py",
+      "sha256": "ac9a3884aeab886b30f4701c06c5dab8d2d71d64711eb627b88edc4cc5307f2d",
+      "sourceSha256": "ac9a3884aeab886b30f4701c06c5dab8d2d71d64711eb627b88edc4cc5307f2d"
+    },
+    {
+      "path": "tools/build-idle-extrusion.py",
+      "sha256": "7243c6e4bc023e2b0364c47ef895b9eaa2cb579d4bbc30455e2fd882286454b0",
+      "sourceSha256": "7243c6e4bc023e2b0364c47ef895b9eaa2cb579d4bbc30455e2fd882286454b0"
+    },
+    {
+      "path": "tools/build-marionette-cast.py",
+      "sha256": "e45ff1a943a8a823c80e47073969be274769900f9ecedfa5ebb3433993a1e304",
+      "sourceSha256": "e45ff1a943a8a823c80e47073969be274769900f9ecedfa5ebb3433993a1e304"
+    },
+    {
+      "path": "tools/capture-cast-preview.mjs",
+      "sha256": "0ce45432eee5dc02391c8a9b8c36a400cf0151dd404feb6aa69f689d021784af",
+      "sourceSha256": "0ce45432eee5dc02391c8a9b8c36a400cf0151dd404feb6aa69f689d021784af"
+    },
+    {
+      "path": "tools/cast-frame-audit.html",
+      "sha256": "0569d09981063bfe9219d010b96771da59c6b2bf8c9fd5abce78e99603f7c010",
+      "sourceSha256": "0569d09981063bfe9219d010b96771da59c6b2bf8c9fd5abce78e99603f7c010"
+    },
+    {
+      "path": "tools/cast-uv-layouts.py",
+      "sha256": "6cced6157c9ba76fe07161d4eb7c4a70db75fd724dfa6fcc94a754c5e0aee4c8",
+      "sourceSha256": "6cced6157c9ba76fe07161d4eb7c4a70db75fd724dfa6fcc94a754c5e0aee4c8"
+    },
+    {
+      "path": "tools/export-cast-transitions.ts",
+      "sha256": "5cc89dd24092e44d6bf14c85531aa0d7d9c6206e19aba7aeeaf100c1587daca8",
+      "sourceSha256": "5cc89dd24092e44d6bf14c85531aa0d7d9c6206e19aba7aeeaf100c1587daca8"
+    },
+    {
+      "path": "tools/export-control-flow.ts",
+      "sha256": "8ed554f529792ffed4f8fad9e635e92f3d71387ed1d3465bbd5460e3fb586fd1",
+      "sourceSha256": "8b93584de8ff9b22e7cddda2452cdf1c53f173b64cd1d24c5cc0a015f38b22fb"
+    },
+    {
+      "path": "tools/export-public-source.py",
+      "sha256": "fb8e113d86b4d58142ab12e54d894a3059846514d045197d716fae12a6407876",
+      "sourceSha256": "fb8e113d86b4d58142ab12e54d894a3059846514d045197d716fae12a6407876"
+    },
+    {
+      "path": "tools/export-tendai-flow.ts",
+      "sha256": "77a469ee86faa1185b7376376ce59a6dd10e5c8eea04d22e045753aa965f80f1",
+      "sourceSha256": "77a469ee86faa1185b7376376ce59a6dd10e5c8eea04d22e045753aa965f80f1"
+    },
+    {
+      "path": "tools/export-tendai-transition-review.ts",
+      "sha256": "2b631872d77f88f249a99195799c9da5c62682005d9d8a144e344b6f34659fb4",
+      "sourceSha256": "2b631872d77f88f249a99195799c9da5c62682005d9d8a144e344b6f34659fb4"
+    },
+    {
+      "path": "tools/generate-announcer-v3.py",
+      "sha256": "a6f74188ab37803cf0d15e4e8ea644562e154bba2dc2c8e9ae41e418c6e4871c",
+      "sourceSha256": "a6f74188ab37803cf0d15e4e8ea644562e154bba2dc2c8e9ae41e418c6e4871c"
+    },
+    {
+      "path": "tools/generate-arcade-personalities.py",
+      "sha256": "ae9b7ae43d1e5696cc511b1a40a4393aea1f92e8487664b6c7c357bb586210ac",
+      "sourceSha256": "ae9b7ae43d1e5696cc511b1a40a4393aea1f92e8487664b6c7c357bb586210ac"
+    },
+    {
+      "path": "tools/generate-character-foley.py",
+      "sha256": "45147ba2c04c124a0399516900c9e38ca69b4163ea8655a89f72e80deab97b9b",
+      "sourceSha256": "067875b00a70e101da833c9c3556a2733f34e408afe174bad12043a86b40ccec"
+    },
+    {
+      "path": "tools/generate-class-audio.py",
+      "sha256": "6db2adb70b523058fd06bdbab6e3cbc453c22d9b94ea95d75c9482d185fd6590",
+      "sourceSha256": "6db2adb70b523058fd06bdbab6e3cbc453c22d9b94ea95d75c9482d185fd6590"
+    },
+    {
+      "path": "tools/generate-fighter-audio-v2.py",
+      "sha256": "bfb3e74c0bc902934b2587079dbd8d5f4c3ac647fdfee65f03005e4c9a8f6c2b",
+      "sourceSha256": "bfb3e74c0bc902934b2587079dbd8d5f4c3ac647fdfee65f03005e4c9a8f6c2b"
+    },
+    {
+      "path": "tools/generate-selection-cheers.py",
+      "sha256": "b7677d1b11c30436055e76b770c7c1cb3480fe85ed4c11b87c433f5f1ccb4614",
+      "sourceSha256": "b7677d1b11c30436055e76b770c7c1cb3480fe85ed4c11b87c433f5f1ccb4614"
+    },
+    {
+      "path": "tools/idle_relief.py",
+      "sha256": "a0be3b7a3b2664610ea05b58d6b9b07798673c020adb4183f733ebef3c8cf9e8",
+      "sourceSha256": "a0be3b7a3b2664610ea05b58d6b9b07798673c020adb4183f733ebef3c8cf9e8"
+    },
+    {
+      "path": "tools/import-ruwa.py",
+      "sha256": "9fa1c31c9d0d7ed9cabb6d0e004adf44ee75c65c233ab35f49e3cbe4358db536",
+      "sourceSha256": "9fa1c31c9d0d7ed9cabb6d0e004adf44ee75c65c233ab35f49e3cbe4358db536"
+    },
+    {
+      "path": "tools/inspect-adult.py",
+      "sha256": "d25e36af7fc8c41efe0341c601f4c5346087bfc53b3bd953990c9faf8b5f9f5c",
+      "sourceSha256": "d25e36af7fc8c41efe0341c601f4c5346087bfc53b3bd953990c9faf8b5f9f5c"
+    },
+    {
+      "path": "tools/inspect-cast-motion.py",
+      "sha256": "ae38ec0ff6eed296d96838f3c892b9a1b6cd97c1934073ad86fd9a2635fa792e",
+      "sourceSha256": "ae38ec0ff6eed296d96838f3c892b9a1b6cd97c1934073ad86fd9a2635fa792e"
+    },
+    {
+      "path": "tools/install-tendai-hit-map.py",
+      "sha256": "89be47ac11fb5ebded8f67c54bb033a90d1d81b8b44126b3d8b7b3983449705c",
+      "sourceSha256": "89be47ac11fb5ebded8f67c54bb033a90d1d81b8b44126b3d8b7b3983449705c"
+    },
+    {
+      "path": "tools/make-cast-throw-previews.py",
+      "sha256": "f723746e56bf9d057352bce93d9c0c91a30ca7d8f2996c44638ab786f9087304",
+      "sourceSha256": "f723746e56bf9d057352bce93d9c0c91a30ca7d8f2996c44638ab786f9087304"
+    },
+    {
+      "path": "tools/make-duel-audio.py",
+      "sha256": "cd4e6a2e01e5f49d80c7663659f087eb2fa1c2fe8a25564e15f03b7f180a4885",
+      "sourceSha256": "291632b50c96da1886c0e8e5edbb8c46b89244f6065a115bca8f7c312ffb99d0"
+    },
+    {
+      "path": "tools/make-fire-atlas.py",
+      "sha256": "2c7b57660a59e494b63e4733b769677bd796f78acfb6175d029847d8346c4478",
+      "sourceSha256": "d0e367fdf5495b0f4f598c4613c5149f401b496b55f3fb5480ee3f3fe513b06b"
+    },
+    {
+      "path": "tools/make-selector-sound.py",
+      "sha256": "110e69f9847d5c754a2a4f94ee73c5960f7aeb8847fa607c062f680d81300eb0",
+      "sourceSha256": "110e69f9847d5c754a2a4f94ee73c5960f7aeb8847fa607c062f680d81300eb0"
+    },
+    {
+      "path": "tools/master-announcer-v3.py",
+      "sha256": "d0dd5985121253a99951b72c1705a5ff2b454b7e0749454fb092e659c12b0335",
+      "sourceSha256": "d0dd5985121253a99951b72c1705a5ff2b454b7e0749454fb092e659c12b0335"
+    },
+    {
+      "path": "tools/master-character-foley.py",
+      "sha256": "79bcf89a98005bb623776cc983ad54782792d1aac1b53d32a73cc8f5da315b57",
+      "sourceSha256": "9a6665ed617a31bab40f1dbd0826cbdadf0bf32ddb24c5a874e1a3b0e9bb9064"
+    },
+    {
+      "path": "tools/master-dwarf-molotov-audio.py",
+      "sha256": "ec7b32129fa95e2a855770380ed2cff396f81dfb6caedbfc780de206ce3be33c",
+      "sourceSha256": "ec7b32129fa95e2a855770380ed2cff396f81dfb6caedbfc780de206ce3be33c"
+    },
+    {
+      "path": "tools/master-fighter-audio-v2.py",
+      "sha256": "63641f7d317f34461abeb8bcad152f52ddead5f566385c4285a9337892dd7273",
+      "sourceSha256": "adc7e7fc93f50033157ee449600cef771dc1966fdbe78fbf89b3dac7c5d5378f"
+    },
+    {
+      "path": "tools/master-fire-v3.py",
+      "sha256": "0b561db05172557ca3e73806d85dadfd660aa8158054040cb712c545f69f23cd",
+      "sourceSha256": "0b561db05172557ca3e73806d85dadfd660aa8158054040cb712c545f69f23cd"
+    },
+    {
+      "path": "tools/master-hype-audio.py",
+      "sha256": "7f2367d871de3dd68ae876bdf53f1296b90d16da084195c538dadd5ed6c75294",
+      "sourceSha256": "7f2367d871de3dd68ae876bdf53f1296b90d16da084195c538dadd5ed6c75294"
+    },
+    {
+      "path": "tools/master-kung-fu-uppercut.py",
+      "sha256": "0b3f7d087f3d28a225dc02fbafdeb0d17fc75f9842d0454f1dc277a5b6e2f129",
+      "sourceSha256": "0b3f7d087f3d28a225dc02fbafdeb0d17fc75f9842d0454f1dc277a5b6e2f129"
+    },
+    {
+      "path": "tools/master-uppercut-feedback.py",
+      "sha256": "504a2c7b9e460972909c8f735a548ba36893919663a8bf210f71211c1078811e",
+      "sourceSha256": "504a2c7b9e460972909c8f735a548ba36893919663a8bf210f71211c1078811e"
+    },
+    {
+      "path": "tools/measure-tendai-transitions.py",
+      "sha256": "dbb9cd9390c8b5e6faa8c3145ec9a112e13a6d4c8a663ecbad96f4f2c3f4687c",
+      "sourceSha256": "dbb9cd9390c8b5e6faa8c3145ec9a112e13a6d4c8a663ecbad96f4f2c3f4687c"
+    },
+    {
+      "path": "tools/pack-adult-tendai.py",
+      "sha256": "ac3d53b370ec9d868f9f0e58932b485ff65b646954112e81e38304e3a30fa6cc",
+      "sourceSha256": "ac3d53b370ec9d868f9f0e58932b485ff65b646954112e81e38304e3a30fa6cc"
+    },
+    {
+      "path": "tools/pack-arcade-hud.ps1",
+      "sha256": "0342e87c18646339586222426ed144223c4f31c7c236982a9e7b1e0773b22b72",
+      "sourceSha256": "0342e87c18646339586222426ed144223c4f31c7c236982a9e7b1e0773b22b72"
+    },
+    {
+      "path": "tools/pack-cast-attack-inbetweens.py",
+      "sha256": "f583b951a4e75e3aa6f4fc703c834fdb762e536a9f068e8b6b4053b419ba2602",
+      "sourceSha256": "f583b951a4e75e3aa6f4fc703c834fdb762e536a9f068e8b6b4053b419ba2602"
+    },
+    {
+      "path": "tools/pack-cast-previews.py",
+      "sha256": "70a3b6264c97934810f6880e81fe46d2b6c85001124066d84175fd4cd9b12b4f",
+      "sourceSha256": "70a3b6264c97934810f6880e81fe46d2b6c85001124066d84175fd4cd9b12b4f"
+    },
+    {
+      "path": "tools/pack-cast-reactions.py",
+      "sha256": "70398ed805f6d07c1914d62e3e382d4aca841b7877b4b893e13c3b7e5e559077",
+      "sourceSha256": "70398ed805f6d07c1914d62e3e382d4aca841b7877b4b893e13c3b7e5e559077"
+    },
+    {
+      "path": "tools/pack-cast-throws.py",
+      "sha256": "c555adf6d42ceabe70e398b6b5962f5d9553eaee34ac37fb450c117efac3aa81",
+      "sourceSha256": "c555adf6d42ceabe70e398b6b5962f5d9553eaee34ac37fb450c117efac3aa81"
+    },
+    {
+      "path": "tools/pack-chrono-detail.py",
+      "sha256": "91c43c475ce42197b328254dff47b8b7b58ee65ae224c946ab10ddead414015c",
+      "sourceSha256": "91c43c475ce42197b328254dff47b8b7b58ee65ae224c946ab10ddead414015c"
+    },
+    {
+      "path": "tools/pack-chrono-fx.py",
+      "sha256": "6e718a84f31e9bb95442b12cdc19c62574018b03d4e1c4d6f83ad6d6f958420f",
+      "sourceSha256": "6e718a84f31e9bb95442b12cdc19c62574018b03d4e1c4d6f83ad6d6f958420f"
+    },
+    {
+      "path": "tools/pack-chrono.py",
+      "sha256": "584c5d01402b49e87edeb4db634e8b5804085c71dc39a90d98fa627b2e4a9cd6",
+      "sourceSha256": "584c5d01402b49e87edeb4db634e8b5804085c71dc39a90d98fa627b2e4a9cd6"
+    },
+    {
+      "path": "tools/pack-counterweight-fight.py",
+      "sha256": "2a96f3a1b486eebf40ea5e243cb3bfa566834653eab06387f921395b1a22ebf9",
+      "sourceSha256": "2a96f3a1b486eebf40ea5e243cb3bfa566834653eab06387f921395b1a22ebf9"
+    },
+    {
+      "path": "tools/pack-crouch-punch.py",
+      "sha256": "d4eaa51d9ea78c2b733e4b72953645a2f1fb2e3f5bbe58dc8a7815fd83b82fa4",
+      "sourceSha256": "d4eaa51d9ea78c2b733e4b72953645a2f1fb2e3f5bbe58dc8a7815fd83b82fa4"
+    },
+    {
+      "path": "tools/pack-dwarf-aerial.py",
+      "sha256": "9e9240ec89c2916a85a4c93304d73255f16c5db931f98ddab73474f5b66b3f7c",
+      "sourceSha256": "9e9240ec89c2916a85a4c93304d73255f16c5db931f98ddab73474f5b66b3f7c"
+    },
+    {
+      "path": "tools/pack-dwarf-defense.py",
+      "sha256": "a5f3ef96ab86216120af952cbebd69c2a51b0199e177918b482cd5e840d37e48",
+      "sourceSha256": "a5f3ef96ab86216120af952cbebd69c2a51b0199e177918b482cd5e840d37e48"
+    },
+    {
+      "path": "tools/pack-dwarf-fire.py",
+      "sha256": "824c50334aafd1c81fb557cc4658d8cc7f03046a45690d7bbd500ebfa08620cb",
+      "sourceSha256": "824c50334aafd1c81fb557cc4658d8cc7f03046a45690d7bbd500ebfa08620cb"
+    },
+    {
+      "path": "tools/pack-dwarf-front-slam.py",
+      "sha256": "03f003d1e85d0e55c45067d36593287513412b49e91d83cd195d0c7458c98c22",
+      "sourceSha256": "03f003d1e85d0e55c45067d36593287513412b49e91d83cd195d0c7458c98c22"
+    },
+    {
+      "path": "tools/pack-dwarf-grapple.py",
+      "sha256": "8c04c2ea2a48085e0502374fba43049943efb3ab0b48b9525ddc546708ae9902",
+      "sourceSha256": "8c04c2ea2a48085e0502374fba43049943efb3ab0b48b9525ddc546708ae9902"
+    },
+    {
+      "path": "tools/pack-dwarf-molotov.py",
+      "sha256": "4addd733894b273b688e17b44347746fc5047c89dfa426c6efd98cf81823e7da",
+      "sourceSha256": "4addd733894b273b688e17b44347746fc5047c89dfa426c6efd98cf81823e7da"
+    },
+    {
+      "path": "tools/pack-dwarf-specials.py",
+      "sha256": "224b419b707f1dc2ed23fd056f5b21e2ed4d0b2f5b8e797ef4d96863d5d80b5a",
+      "sourceSha256": "224b419b707f1dc2ed23fd056f5b21e2ed4d0b2f5b8e797ef4d96863d5d80b5a"
+    },
+    {
+      "path": "tools/pack-ember-dwarf.py",
+      "sha256": "4f995dcf663197fc47e7c8ff988a8357ac56c4ad86ce1c2ba064e1905daf8d3a",
+      "sourceSha256": "4f995dcf663197fc47e7c8ff988a8357ac56c4ad86ce1c2ba064e1905daf8d3a"
+    },
+    {
+      "path": "tools/pack-empress-chain.py",
+      "sha256": "08e1b0cde8a704f6495cbf709070a6fe941822475477623361b54f300f3076f2",
+      "sourceSha256": "08e1b0cde8a704f6495cbf709070a6fe941822475477623361b54f300f3076f2"
+    },
+    {
+      "path": "tools/pack-empress-disposal.py",
+      "sha256": "f810e86765f96a2adf39e175760f6fb6fd995244bff29b751d559d1b254dcb60",
+      "sourceSha256": "f810e86765f96a2adf39e175760f6fb6fd995244bff29b751d559d1b254dcb60"
+    },
+    {
+      "path": "tools/pack-empress-movement.py",
+      "sha256": "660d37731e5f7c50f962d82f49eeaf49a773ebcb5fdb548e33267d62623e709b",
+      "sourceSha256": "3dbc5e8ab86884e062bf39751e2e784c93ca70b53e5acdafa3ee9e2dc8e033e7"
+    },
+    {
+      "path": "tools/pack-empress-normals.py",
+      "sha256": "f3de08cf31643c41298fe42f77848b1c52c1900d4a8660cc1278ad8f9daab501",
+      "sourceSha256": "f3de08cf31643c41298fe42f77848b1c52c1900d4a8660cc1278ad8f9daab501"
+    },
+    {
+      "path": "tools/pack-empress-royalty.py",
+      "sha256": "48d28144914725dcf9de973e33d3ffba47566255b42fded4089fb277d191e343",
+      "sourceSha256": "48d28144914725dcf9de973e33d3ffba47566255b42fded4089fb277d191e343"
+    },
+    {
+      "path": "tools/pack-empress-specials.py",
+      "sha256": "1fbebe695fe2473aec0fdc16f1590c20b5c670a7a7eb0ce8c80fba61dad623dc",
+      "sourceSha256": "1fbebe695fe2473aec0fdc16f1590c20b5c670a7a7eb0ce8c80fba61dad623dc"
+    },
+    {
+      "path": "tools/pack-entrance-lettering.ts",
+      "sha256": "e62ebb2fab71b5c4161cd42aa4110d6c2d1714341d416062be1d5dc5c2a84d99",
+      "sourceSha256": "2786f1e3bba33e2c8b67a6c2650a6204161779f42727b7da42ceb0a8fab51a1e"
+    },
+    {
+      "path": "tools/pack-fight-countdown.py",
+      "sha256": "984fccd22c00f988537732cc9f9ae4110ae2e9905ab45cc8028146ebcf96a036",
+      "sourceSha256": "984fccd22c00f988537732cc9f9ae4110ae2e9905ab45cc8028146ebcf96a036"
+    },
+    {
+      "path": "tools/pack-fight-music.py",
+      "sha256": "c0c6dede7840ad9b560dbdb51cbc3acabaa951c6a7927c34e1764fca43e977b6",
+      "sourceSha256": "c0c6dede7840ad9b560dbdb51cbc3acabaa951c6a7927c34e1764fca43e977b6"
+    },
+    {
+      "path": "tools/pack-fighter-select.py",
+      "sha256": "b8aa582ad524848c09cb7531d4f4b9088eab186964f5e758ab02e1c26c3d3ec0",
+      "sourceSha256": "b8aa582ad524848c09cb7531d4f4b9088eab186964f5e758ab02e1c26c3d3ec0"
+    },
+    {
+      "path": "tools/pack-ganana-views.py",
+      "sha256": "378af867fdd8f0a75dd1e669829ff767945ec4bd94d0a52e2b23d76fedeefb4e",
+      "sourceSha256": "378af867fdd8f0a75dd1e669829ff767945ec4bd94d0a52e2b23d76fedeefb4e"
+    },
+    {
+      "path": "tools/pack-grapple-strikes.py",
+      "sha256": "f12e72ab1ef7fe7c0fa6464e9a4dd4af6b380de1a1ebb52f34e8e7fdd9910a17",
+      "sourceSha256": "61dce79e8929009e1b71745dd59dee0edb95755e67418a9a70fcc8f23776aeb1"
+    },
+    {
+      "path": "tools/pack-idle-blend.py",
+      "sha256": "1ec800ff67427ea95d68c2ffccea829624bfe7740b29d69a46e36af6f3b6d72e",
+      "sourceSha256": "1ec800ff67427ea95d68c2ffccea829624bfe7740b29d69a46e36af6f3b6d72e"
+    },
+    {
+      "path": "tools/pack-marionette-fight.py",
+      "sha256": "db455cf8667a415724a5c7de85b14082e6b706e332f94d9834261d989cb1b6e5",
+      "sourceSha256": "ababb0b85df5f89d85a1e577c5fe907ae2830f7bbd43203f6043506e2616f1dc"
+    },
+    {
+      "path": "tools/pack-marionette-sprites-v2.py",
+      "sha256": "ea85ab9319086d5098c0daae4cb50cb9f7640a0d4e3a9661e5af0f0e390c446c",
+      "sourceSha256": "ea85ab9319086d5098c0daae4cb50cb9f7640a0d4e3a9661e5af0f0e390c446c"
+    },
+    {
+      "path": "tools/pack-marionette-sprites.py",
+      "sha256": "db4878ab30e790f49d0f58a2f5d95afae07fd43b353dbbbe0b55b0d3d60a22ae",
+      "sourceSha256": "db4878ab30e790f49d0f58a2f5d95afae07fd43b353dbbbe0b55b0d3d60a22ae"
+    },
+    {
+      "path": "tools/pack-normal-inbetweens.py",
+      "sha256": "6d94aca4da901dd0783f073259c888906d3d0872398a588fc4c1185ec99670df",
+      "sourceSha256": "6d94aca4da901dd0783f073259c888906d3d0872398a588fc4c1185ec99670df"
+    },
+    {
+      "path": "tools/pack-ontherise-chain.py",
+      "sha256": "1eb515a1a8c4faa2131ae1353cee0b78da01417d1ae1ce95394502c43c1a7d30",
+      "sourceSha256": "ba46123f1f407b0fc89ae31bbb2ceb7b9244290e459364db30355363e42b01ae"
+    },
+    {
+      "path": "tools/pack-ontherise-double-trouble.py",
+      "sha256": "744eca5c7f61c9c48e275afa4ea0c99c6c39f9da3895db03fb499d6ed2464332",
+      "sourceSha256": "744eca5c7f61c9c48e275afa4ea0c99c6c39f9da3895db03fb499d6ed2464332"
+    },
+    {
+      "path": "tools/pack-ontherise-grapple.py",
+      "sha256": "54bdbfae43a264ab29ca990fe84aafe8771e85bddcd1f16360085fb7f5ee365e",
+      "sourceSha256": "d31e795c7e2b981f8500114a78ad4a55eefd5c21c764a1f31b7f4deba4258322"
+    },
+    {
+      "path": "tools/pack-ontherise-hypnosis.py",
+      "sha256": "0c118cb906dd11b8b3ffbb7f16d780175483cde0756e6a0dae7ed5ea2f50dd2b",
+      "sourceSha256": "0c118cb906dd11b8b3ffbb7f16d780175483cde0756e6a0dae7ed5ea2f50dd2b"
+    },
+    {
+      "path": "tools/pack-ontherise-motion.py",
+      "sha256": "c6c388be4b9afb3a5b7db251a21ec14ed882654b8424e405e386e3096af3325d",
+      "sourceSha256": "c6c388be4b9afb3a5b7db251a21ec14ed882654b8424e405e386e3096af3325d"
+    },
+    {
+      "path": "tools/pack-ontherise-normals.py",
+      "sha256": "53055c7c8f75c9106721bddfd277ce44c34ad6bdf47a528d81949b14f2845383",
+      "sourceSha256": "3847ac6fc7d8685bc78d360285abcabf48631bbc2f5b7c0081a4b5e66f8b3b3d"
+    },
+    {
+      "path": "tools/pack-ontherise-rush.py",
+      "sha256": "00373ec52ac556605897774d93ad7176fc1814738bfd526dab80bba76eedba39",
+      "sourceSha256": "00373ec52ac556605897774d93ad7176fc1814738bfd526dab80bba76eedba39"
+    },
+    {
+      "path": "tools/pack-ontherise-spin.py",
+      "sha256": "abcff7e222838663571929574900263f1d7ee9545bba94cd125cb0ab4fb9ed71",
+      "sourceSha256": "abcff7e222838663571929574900263f1d7ee9545bba94cd125cb0ab4fb9ed71"
+    },
+    {
+      "path": "tools/pack-paired-throws.py",
+      "sha256": "1b78129e34ed32ca50ff335092bfd89355da2075edf66f9fefdc7a9bbd3a2c60",
+      "sourceSha256": "944bbd803440a076a73af7350f57861f77d95911eff587e7b3db93966d30a0ac"
+    },
+    {
+      "path": "tools/pack-phoenix.py",
+      "sha256": "8a305f127912957bf40919f03153237bd7407718ed0870d7087bc5a7a20a4588",
+      "sourceSha256": "8a305f127912957bf40919f03153237bd7407718ed0870d7087bc5a7a20a4588"
+    },
+    {
+      "path": "tools/pack-pocket-furnace.py",
+      "sha256": "c6f702a16454cbe5132824cc4bd7c6f50c7417b99444e494ca061c3971e1ee6f",
+      "sourceSha256": "c6f702a16454cbe5132824cc4bd7c6f50c7417b99444e494ca061c3971e1ee6f"
+    },
+    {
+      "path": "tools/pack-retreat-atlas.py",
+      "sha256": "01b6115317bc09333dc6e6b4bbef284333e10d4ae7507dc6cdb6c93ea3bd0e17",
+      "sourceSha256": "67c164417c2fb49f01fb3ebb27a39dd681f28148a582df4ff4037ddaba3684e3"
+    },
+    {
+      "path": "tools/pack-roster-detail.py",
+      "sha256": "390af927aa299b7dc185e7d7ec167e30dff83a074543f5854d9845cab7dbaf03",
+      "sourceSha256": "f7e18dd3edd219a74cdef7ab3b1b257fe2f41e991c613addcc3828e1ab14b85c"
+    },
+    {
+      "path": "tools/pack-sacrifice-throw.py",
+      "sha256": "9c8319bc03bb1acf0ea27ed8f3114174aaea7534ee794e71b65e6ab4c7550844",
+      "sourceSha256": "a5d95f46691413f765495f61700c55517f3d7f64a2cb6e9013c881e6dffd79cd"
+    },
+    {
+      "path": "tools/pack-show-allowlist.mjs",
+      "sha256": "f5be9aae1dd59134e77be49a8d6a3fcf10b5d7716ec75339f54445425a025a6f",
+      "sourceSha256": "f5be9aae1dd59134e77be49a8d6a3fcf10b5d7716ec75339f54445425a025a6f"
+    },
+    {
+      "path": "tools/pack-show-art.ts",
+      "sha256": "090a75a81b8b868a56f13289e84e713d84474610bda148297264b793553ca6c7",
+      "sourceSha256": "090a75a81b8b868a56f13289e84e713d84474610bda148297264b793553ca6c7"
+    },
+    {
+      "path": "tools/pack-tendai-descent.py",
+      "sha256": "294e5462833d9b168180eac3471ab6a456771f1fe0c0f81ce42a35bd8c6594b5",
+      "sourceSha256": "294e5462833d9b168180eac3471ab6a456771f1fe0c0f81ce42a35bd8c6594b5"
+    },
+    {
+      "path": "tools/pack-tendai-head-kicks.py",
+      "sha256": "9d5ba4066175dbfca76f0a60865619dd5526aaea6049a92ace632ec12602a8bd",
+      "sourceSha256": "300ab7397fdea235035d0f8d75cb92c24570ee9f2c9825c53db422984040442c"
+    },
+    {
+      "path": "tools/pack-tendai-identity-v2.py",
+      "sha256": "d5dd6a8b733412beb275c5a332bf44ae83092c36db9078d9e44620dec15a6857",
+      "sourceSha256": "d5dd6a8b733412beb275c5a332bf44ae83092c36db9078d9e44620dec15a6857"
+    },
+    {
+      "path": "tools/pack-tendai-locomotion.py",
+      "sha256": "a5c02bea73eeaa975548305d95390680bc3662e25c6f1c3f15d354667ad29ec7",
+      "sourceSha256": "a5c02bea73eeaa975548305d95390680bc3662e25c6f1c3f15d354667ad29ec7"
+    },
+    {
+      "path": "tools/pack-tendai-response.py",
+      "sha256": "faf133ef6f9d5baa5ba1caf95606f032e546878bf6fb0911097956c1e112efbc",
+      "sourceSha256": "faf133ef6f9d5baa5ba1caf95606f032e546878bf6fb0911097956c1e112efbc"
+    },
+    {
+      "path": "tools/pack-tendai-unified.py",
+      "sha256": "ebd811b7925c795dc9832c6d246936ba25216c57dcda31c6cba4dff711647601",
+      "sourceSha256": "5779372b49d423ae8ef6fbcc4c1073c12a5ca4a5496bed44bfb7d17d1c868b06"
+    },
+    {
+      "path": "tools/pack-tendai-uppercut.py",
+      "sha256": "09bead15a4f91ac9fca2126f48a554106320b50ac88fc882a62507a2f8a7642d",
+      "sourceSha256": "09bead15a4f91ac9fca2126f48a554106320b50ac88fc882a62507a2f8a7642d"
+    },
+    {
+      "path": "tools/pack-theater-textures.py",
+      "sha256": "a1797968dd93fa3712a8ee794aa553b016be6467d598c41965a5b909f632dedf",
+      "sourceSha256": "a1797968dd93fa3712a8ee794aa553b016be6467d598c41965a5b909f632dedf"
+    },
+    {
+      "path": "tools/pack-theater.ts",
+      "sha256": "d19be18add4f842782abb00dd0568e648e85ac7018123394b3f8ae1185ef88cf",
+      "sourceSha256": "2c1978dfb1f2a7e3960200fccd9f11ffacd9bd700f26d97075829fd73ca6257a"
+    },
+    {
+      "path": "tools/pack-uppercut-impact-pass.py",
+      "sha256": "faebdd5302002b6c1cd46c63e6cfb7659943ee98b6a10b08e8dbc6dbc56904a7",
+      "sourceSha256": "faebdd5302002b6c1cd46c63e6cfb7659943ee98b6a10b08e8dbc6dbc56904a7"
+    },
+    {
+      "path": "tools/player-journey-policy.ts",
+      "sha256": "d5a01e36ec62575bf2c91ce48831b862cc4b14abb3006aba5252822325c65101",
+      "sourceSha256": "0ff884e0904298d4ebe791fdda89267d79c60c63892c8d523e1948fab0ecff2d"
+    },
+    {
+      "path": "tools/prepare-cast-materials.py",
+      "sha256": "0649a28ee5c7d4df52723daf31be693486e32989c430b29d5537ec0dff547eec",
+      "sourceSha256": "0649a28ee5c7d4df52723daf31be693486e32989c430b29d5537ec0dff547eec"
+    },
+    {
+      "path": "tools/prepare-film-hit-audition.py",
+      "sha256": "4942eb1d693194abc41f4ebdfc11733c95aa53810908aecd1fd25bd7dc26970f",
+      "sourceSha256": "4942eb1d693194abc41f4ebdfc11733c95aa53810908aecd1fd25bd7dc26970f"
+    },
+    {
+      "path": "tools/preview-uppercut-feedback.py",
+      "sha256": "f3d6831fc0f67b20bb6c1d33908574b7b9da2b18922ad50660008dccb8108c1c",
+      "sourceSha256": "f3d6831fc0f67b20bb6c1d33908574b7b9da2b18922ad50660008dccb8108c1c"
+    },
+    {
+      "path": "tools/probe-chrono-run.ts",
+      "sha256": "aee7e4e58282d27ecb7f0188f3c595a8ba8eb173de4d668627c5d7afbf7ab55b",
+      "sourceSha256": "aee7e4e58282d27ecb7f0188f3c595a8ba8eb173de4d668627c5d7afbf7ab55b"
+    },
+    {
+      "path": "tools/probe-duel.ts",
+      "sha256": "b7c26b7f39d3e6aa3e9e4ec5b42734a7c82db65369b91067dc51c050071d0333",
+      "sourceSha256": "b7c26b7f39d3e6aa3e9e4ec5b42734a7c82db65369b91067dc51c050071d0333"
+    },
+    {
+      "path": "tools/probe-dwarf-run.ts",
+      "sha256": "70ed0305beb0a1175579e3ef8f2aea16f30926cb4f73901265442226508352e5",
+      "sourceSha256": "70ed0305beb0a1175579e3ef8f2aea16f30926cb4f73901265442226508352e5"
+    },
+    {
+      "path": "tools/probe-enemy-styles.ts",
+      "sha256": "676bc455372dceac418d8ce888c9ac01b9ec2036dd7d306ca8d244bb4ac4563a",
+      "sourceSha256": "431870d467fb3200b21f7f7193064116cd7f5a81a7044910e46c88115c31e30a"
+    },
+    {
+      "path": "tools/probe-fireball-responses.ts",
+      "sha256": "26d2bf08efea110304a28faabaa0101bd37602147dbf852152c99eb21ad60ad6",
+      "sourceSha256": "90a015e0c2cf952cf21916b2b61f5680be82df01b9b7c465a6ae831ca470c24f"
+    },
+    {
+      "path": "tools/probe-hype.ts",
+      "sha256": "8cc368da28ea225ea769b02188e277569f0c1425b339a3ca3b25d3333ec5249a",
+      "sourceSha256": "8cc368da28ea225ea769b02188e277569f0c1425b339a3ca3b25d3333ec5249a"
+    },
+    {
+      "path": "tools/probe-marionette-run.ts",
+      "sha256": "259661344088bbab66e4c4ff35c4b244493e6f03861f0d1a82625fef5a88610e",
+      "sourceSha256": "2a6ceba179ec6595e9f4309b92dfeb22b73dc72029a672fa0b5b36c21d5a91c1"
+    },
+    {
+      "path": "tools/probe-ontherise-throne.ts",
+      "sha256": "0b0e1b1acaadeacfe3c1d5e8cf49d62dfe4e6226154cd4777b6432a7cbe4d0bb",
+      "sourceSha256": "0b0e1b1acaadeacfe3c1d5e8cf49d62dfe4e6226154cd4777b6432a7cbe4d0bb"
+    },
+    {
+      "path": "tools/probe-player-journey.ts",
+      "sha256": "4768973e285a0ce66624b908f6b21d676c20d8530954f171a8d3418fcec52c0f",
+      "sourceSha256": "7e73ab5ab0b199cfeda74412d257e66a66da00eadcf1b2c48af09fc3406bf531"
+    },
+    {
+      "path": "tools/probe-rigger-kit.ts",
+      "sha256": "ad5e4e457e1f17f66c16c47690306fbab0def109cbcbe1084b7d72e2c0e77b34",
+      "sourceSha256": "f65131405fa9b37018de619323f188dd2fa130b9a1e19d3e818caada5a8d7a58"
+    },
+    {
+      "path": "tools/probe-two-riggers.ts",
+      "sha256": "022c3bca84f2e7cb6c27405f69e091e92bb75187ce2952d2ade58ab36b1eb793",
+      "sourceSha256": "2411f5508c66325747bc7f26fad9bc672ffe11fadadecad801c4e72043aa14ad"
+    },
+    {
+      "path": "tools/probe-uppercut-feedback.ts",
+      "sha256": "bbd6cd9124731b9928ebf256643bcc8c7864d7b7fcc7db5bdebb0ef3fdf7f5cb",
+      "sourceSha256": "bbd6cd9124731b9928ebf256643bcc8c7864d7b7fcc7db5bdebb0ef3fdf7f5cb"
+    },
+    {
+      "path": "tools/refine-film-hit-audition.py",
+      "sha256": "341418fa2d317c7144df98127422852714bad187803b5205e7d45285c29dceb7",
+      "sourceSha256": "341418fa2d317c7144df98127422852714bad187803b5205e7d45285c29dceb7"
+    },
+    {
+      "path": "tools/render-cast-transitions.py",
+      "sha256": "2dddc317324d7356c50457659b6cef16e3821fe5c51c6b67ec2a38e12b88db1f",
+      "sourceSha256": "2dddc317324d7356c50457659b6cef16e3821fe5c51c6b67ec2a38e12b88db1f"
+    },
+    {
+      "path": "tools/render-cast.py",
+      "sha256": "85b956a7de83e528ce4eb50440e23d9230b52b8adb8ac4844a85715a0aa4efe3",
+      "sourceSha256": "85b956a7de83e528ce4eb50440e23d9230b52b8adb8ac4844a85715a0aa4efe3"
+    },
+    {
+      "path": "tools/render-dwarf-pairs.py",
+      "sha256": "8d3ba7210e9785f022aeef2e1d2e39b7f8a3c8381a58dbe5b59d3e2abfac335c",
+      "sourceSha256": "8d3ba7210e9785f022aeef2e1d2e39b7f8a3c8381a58dbe5b59d3e2abfac335c"
+    },
+    {
+      "path": "tools/render-tendai-flow.py",
+      "sha256": "650fdd6ba8f670127fcbc459f115b428d42c4a262c1ef509bb39f70cc045a247",
+      "sourceSha256": "650fdd6ba8f670127fcbc459f115b428d42c4a262c1ef509bb39f70cc045a247"
+    },
+    {
+      "path": "tools/render-uppercut-review.mjs",
+      "sha256": "6e2cbab56c4ff51d4f13e6b5113e9fb9675db032de4adef9f07e665c33bb334d",
+      "sourceSha256": "38fa091d29bd3bc848e8b5c595efe58da2aaf6942ea77fd82fca56ab502d837b"
+    },
+    {
+      "path": "tools/review-arcade-hud.mjs",
+      "sha256": "82c0594478cfcc289af9ac5c17ffc043167c771b9771ecc2e525f57274c89a0f",
+      "sourceSha256": "6c90dd9f41f65e434edece554d2fb7cdadabe538e9c1ba597f829da9b282b104"
+    },
+    {
+      "path": "tools/review-dwarf-pairs.ts",
+      "sha256": "d6d113ee5093e32c367e9acede75d5d7e2f6676c740cd9f973cf3d9a93815a42",
+      "sourceSha256": "d6d113ee5093e32c367e9acede75d5d7e2f6676c740cd9f973cf3d9a93815a42"
+    },
+    {
+      "path": "tools/review-empress.mjs",
+      "sha256": "35a853268c569492cb211d65662f46bde487adc63b1f21b7a8d99c2fec31d6b2",
+      "sourceSha256": "35a853268c569492cb211d65662f46bde487adc63b1f21b7a8d99c2fec31d6b2"
+    },
+    {
+      "path": "tools/review-idle-relief.py",
+      "sha256": "7ef12756c4717cf0e6cfc7be40a05ad0815b7bd237e98c2b8ee6ff023b4690ff",
+      "sourceSha256": "7ef12756c4717cf0e6cfc7be40a05ad0815b7bd237e98c2b8ee6ff023b4690ff"
+    },
+    {
+      "path": "tools/review-marionette-sprites-v2.py",
+      "sha256": "9cf7d8bbc1070d0cf2cccc84a6c1f5a29596f6316ce8a33b4e59d27bb244786a",
+      "sourceSha256": "9cf7d8bbc1070d0cf2cccc84a6c1f5a29596f6316ce8a33b4e59d27bb244786a"
+    },
+    {
+      "path": "tools/review-rush-contacts.py",
+      "sha256": "1530c3c75363c15947fe336dad76d5edb72c8ff6fdc9291484bbdf8d048f56d3",
+      "sourceSha256": "1530c3c75363c15947fe336dad76d5edb72c8ff6fdc9291484bbdf8d048f56d3"
+    },
+    {
+      "path": "tools/review-tendai-response.mjs",
+      "sha256": "0cf0fdb3e645a0560461d2df6aeb50dacc8376ba964a23643ee31acede7b079f",
+      "sourceSha256": "0cf0fdb3e645a0560461d2df6aeb50dacc8376ba964a23643ee31acede7b079f"
+    },
+    {
+      "path": "tools/review-theater.mjs",
+      "sha256": "4cf127d4da67615bd7861a9346cc8cdcbe023904146076aff458dcb83c9dff45",
+      "sourceSha256": "45ebe8abf2cbcec88c4d55c7190493bcb03cf581c14ec7fd4e27e6dfd8dc9f05"
+    },
+    {
+      "path": "tools/review-unified-browser.mjs",
+      "sha256": "5abb4791032d24b9b66582d4a32f1ce5e4f38f58b419b8a3b2627405c4791dfa",
+      "sourceSha256": "5abb4791032d24b9b66582d4a32f1ce5e4f38f58b419b8a3b2627405c4791dfa"
+    },
+    {
+      "path": "tools/save-selected-arcade-voices.py",
+      "sha256": "a0ba97452c5e1b6d0d48d64ffe277dcd3d80c633236b3837cbe596daaa9b91c6",
+      "sourceSha256": "a0ba97452c5e1b6d0d48d64ffe277dcd3d80c633236b3837cbe596daaa9b91c6"
+    },
+    {
+      "path": "tools/sync-dwarf-throne.py",
+      "sha256": "c3871655f8f942c8d233848c16c509fc181833108d1dfcd465984ec4e248fd12",
+      "sourceSha256": "ab0ddc285c795c9200f2fcb672b059b1e79fc3944de52957c4163e43acce36db"
+    },
+    {
+      "path": "tools/sync-empress-throne.py",
+      "sha256": "ab1f06fa05262575f282cd9bbcc149f5cfc7c504dbb55df51ef997c5e7d9a84f",
+      "sourceSha256": "24c1f831079b7718dd29d126d082cca0ac0e1fcbb59067d00dbd531456dd0d46"
+    },
+    {
+      "path": "tools/sync-ontherise-throne.py",
+      "sha256": "74895eb13780f58ad64a782d25aca4cf19fde338f78f43a9a50ec7079ee1d3e6",
+      "sourceSha256": "74895eb13780f58ad64a782d25aca4cf19fde338f78f43a9a50ec7079ee1d3e6"
+    },
+    {
+      "path": "tools/theater-entrance.ts",
+      "sha256": "5917e651702722ec9888d4f189d80d0894f33ccf0738111e311da06d866189be",
+      "sourceSha256": "75ffa186c2a31f763fc8604b1b7a8dc54b4ddf8fbb508164c72ae76ac59be614"
+    },
+    {
+      "path": "tools/theater-props.ts",
+      "sha256": "3fd020ed1bb967e416ce3726c6013fb25f2d68729ba75c302fc1d3c24ed3f186",
+      "sourceSha256": "03b504d84df1e5183f5f47fed99e69125645cf28f6629818d80466d3cf9899bb"
+    },
+    {
+      "path": "tools/trace-detail-build.py",
+      "sha256": "2b74ce805734d38f8db06e3be01c503de5be37f3f485dca22aeecf32191bdd97",
+      "sourceSha256": "f108e1f7c7e5fe3dc74046132d33f1d2d09e71209f8d362e9b67ad30066a4388"
+    },
+    {
+      "path": "tools/use-workspace-toolchain.cjs",
+      "sha256": "9942f5ae46ff08efc9cccc9f8749615b381913641884cc74211c9d6ffcefe20b",
+      "sourceSha256": "9942f5ae46ff08efc9cccc9f8749615b381913641884cc74211c9d6ffcefe20b"
+    },
+    {
+      "path": "tools/validate-uppercut-art.py",
+      "sha256": "2bcdf2b6b29233d3aa21313118d512b2adfe27ddb9b4ad94dbee93e7d2d64ab8",
+      "sourceSha256": "045b71c3db18c07f86fe5271dca7f2d2a070e9c8b3db58753f1686c14f022620"
+    },
+    {
+      "path": "tools/verify-cast.py",
+      "sha256": "c9aa86f99b043d43098d0c185ee3486a80527cd6db598e7b2bd501dc64bbf750",
+      "sourceSha256": "c9aa86f99b043d43098d0c185ee3486a80527cd6db598e7b2bd501dc64bbf750"
+    },
+    {
+      "path": "tools/verify-marionette-sprites-v2.py",
+      "sha256": "e5cd1f361b83ed96b2e4c416f95a74176ff58e4993601e5e5db5b009e7ab6d47",
+      "sourceSha256": "e5cd1f361b83ed96b2e4c416f95a74176ff58e4993601e5e5db5b009e7ab6d47"
+    },
+    {
+      "path": "tools/verify-marionette-sprites.py",
+      "sha256": "bc1f4164b6c558860c0c5beb933afac6081f0f9ef9036f0c601ebb90c7dd5d31",
+      "sourceSha256": "bc1f4164b6c558860c0c5beb933afac6081f0f9ef9036f0c601ebb90c7dd5d31"
+    },
+    {
+      "path": "tools/verify-world-content.mjs",
+      "sha256": "8c77bebbd378514d9608698212c0779d9c942babf1205ef096bd3289c05ca7d1",
+      "sourceSha256": "8c77bebbd378514d9608698212c0779d9c942babf1205ef096bd3289c05ca7d1"
+    },
+    {
+      "path": "tsconfig.json",
+      "sha256": "98984a04dad5c5ab6caacd50d39790f5e85d486d58ab6cc4265dc78a3a3f9018",
+      "sourceSha256": "98984a04dad5c5ab6caacd50d39790f5e85d486d58ab6cc4265dc78a3a3f9018"
+    },
+    {
+      "path": "uppercut.html",
+      "sha256": "0c53ac8142b515f57242d38a9bab23c6da50e7988ef6121a48c1adfbefcdd468",
+      "sourceSha256": "455ff62f251706f6d5022c8453076b3e5fe2a759d86daad480cc9806eb121a59"
+    },
+    {
+      "path": "vendor/ruwa/LICENSE",
+      "sha256": "afe7f078d5043643153172b47388ed895a3ba88a2f4531e1a0ad2e99896e9ffb",
+      "sourceSha256": "afe7f078d5043643153172b47388ed895a3ba88a2f4531e1a0ad2e99896e9ffb"
+    },
+    {
+      "path": "vendor/ruwa/THIRD_PARTY_NOTICES.md",
+      "sha256": "01b62cba904774556c2f35fe9c0a34741740d0cb219854316afbe74087b11d52",
+      "sourceSha256": "5d4a31d445b86878a3ace5b818d7fb13c3240359bfb3d5663eeb26fb22c55626"
+    },
+    {
+      "path": "vendor/ruwa/data/empress-air-contacts.json",
+      "sha256": "d9a3198c68445a87efd2bf1ba0e5e04fb94504e280484eec91ebc761ff6b7062",
+      "sourceSha256": "e442b036aadd749c1ecc24a8def526aed482a514f577ea2e15ce5ebe9008e1f8"
+    },
+    {
+      "path": "vendor/ruwa/data/empress-chain-contacts.json",
+      "sha256": "c8757bc71795d4ea2b87f9ee532f04185736e2b12b0fa71f870b5714c0c08c08",
+      "sourceSha256": "91b2d428bf8b65ac63372cc90dbafb4ac0a2d95023b5e7c5756dc06a612fa749"
+    },
+    {
+      "path": "vendor/ruwa/data/empress-normal-contacts.json",
+      "sha256": "760c4ecb801bdac92b851aa9f24fe7df5fdbfe34797c3f410b4d6fa631138089",
+      "sourceSha256": "7f3a2f7b9fa19987ad9b4b44f9e632be8d637634b269614fbda704f5df02d349"
+    },
+    {
+      "path": "vendor/ruwa/data/empress-special-contacts.json",
+      "sha256": "fc4d9b023e8a96bb9a66fba63f5be3b5709a3f060286a76f2f43de209d13ed84",
+      "sourceSha256": "7105e8926fdb8d707acdc07b758569bf2f6eb85daf7772273bb1e2db68e34e26"
+    },
+    {
+      "path": "vendor/ruwa/data/hero-aligned-punch-contacts-v4.json",
+      "sha256": "1aa10551bf6e8661b51181ae89bb6d3c0fd4c33f684c247127f14366c5395681",
+      "sourceSha256": "1aa10551bf6e8661b51181ae89bb6d3c0fd4c33f684c247127f14366c5395681"
+    },
+    {
+      "path": "vendor/ruwa/data/tendai-adult-contacts-v1.json",
+      "sha256": "5e27737e01825ae382283012efdbcfb58978d8f050831a906cf20bde608db9f2",
+      "sourceSha256": "dbd4b66902121e61eec8de874323a9c7e6ff1ba94c3ab20f53766265caca066b"
+    },
+    {
+      "path": "vendor/ruwa/data/tendai-adult-specials-v1.json",
+      "sha256": "348401fe60b3e70c3d173651585347f351e73e8637e2275a7b03dbc2db13b2d3",
+      "sourceSha256": "df2f9e0ef15d2c0335409eaecb17c6c6bf9f4cef300efa98ed23edaa872da4b0"
+    },
+    {
+      "path": "vendor/ruwa/data/tendai-phoenix-v1.json",
+      "sha256": "db98cf46b17a5b9829e3f6c48564b4b90040361e8bb01cc75ce15d9b9891661d",
+      "sourceSha256": "299d38eb4c8eb90d6ea974879039bd4969e126510ffaa225f9f75b3c9b8fc896"
+    },
+    {
+      "path": "vendor/ruwa/data/tendai-specials-runtime.json",
+      "sha256": "6e2e156a71a76db08d521914c5ce56d4249e6cbbf16eb964e3bd1c40725e429b",
+      "sourceSha256": "6e2e156a71a76db08d521914c5ce56d4249e6cbbf16eb964e3bd1c40725e429b"
+    },
+    {
+      "path": "vendor/ruwa/data/tendai-unified-contacts-v1.json",
+      "sha256": "bfac91e47653944a37959491254ec23c060ec1e90ca626393da88998a584e0b0",
+      "sourceSha256": "bfac91e47653944a37959491254ec23c060ec1e90ca626393da88998a584e0b0"
+    },
+    {
+      "path": "vendor/ruwa/src/combat/black-heart.ts",
+      "sha256": "43a2ceabdeca17fc395b5a56ef14dfbefa18e569124b6a06a19dd522f4db9a8f",
+      "sourceSha256": "43a2ceabdeca17fc395b5a56ef14dfbefa18e569124b6a06a19dd522f4db9a8f"
+    },
+    {
+      "path": "vendor/ruwa/src/combat/chrono-kit.ts",
+      "sha256": "9174d768ccaffc808d5dd8919775e46eb4c27db8afbfce7e0f586d41c55bb274",
+      "sourceSha256": "9174d768ccaffc808d5dd8919775e46eb4c27db8afbfce7e0f586d41c55bb274"
+    },
+    {
+      "path": "vendor/ruwa/src/combat/clinch.ts",
+      "sha256": "db9a2e991ec840c074c96ea279e1b35e8a5bb02b781f14ac471267def6191972",
+      "sourceSha256": "dd5957ad4da1b47c0d29bf4d34f3388f37196c23e2eff498d140e34ee8ce4f68"
+    },
+    {
+      "path": "vendor/ruwa/src/combat/descent.ts",
+      "sha256": "c40e81d9b3a8a07b2768444b8a547ab91984086b298a0d95442c436dbf58bdfb",
+      "sourceSha256": "484befd04fb0355fbd7eb02548735e14c3dc411c60b02bf64968f5d95384b05a"
+    },
+    {
+      "path": "vendor/ruwa/src/combat/double-trouble.ts",
+      "sha256": "f40acf5d2bebbfc9fc7355ee2e85c30e3a739d8320ed82fa792f5572b6524714",
+      "sourceSha256": "f40acf5d2bebbfc9fc7355ee2e85c30e3a739d8320ed82fa792f5572b6524714"
+    },
+    {
+      "path": "vendor/ruwa/src/combat/dwarf-aerial.ts",
+      "sha256": "20b757f707b11430377b4496d4139d86566975dc107e36d3b449f164776d6df5",
+      "sourceSha256": "5cda3a34756498c646e8396969f2cb88f03db2686b20fca935dbb3758537bf81"
+    },
+    {
+      "path": "vendor/ruwa/src/combat/dwarf-chain.ts",
+      "sha256": "951d0684bdee06db47f3010c21f1f0df2f9f3558d63de55df60c08921d612656",
+      "sourceSha256": "951d0684bdee06db47f3010c21f1f0df2f9f3558d63de55df60c08921d612656"
+    },
+    {
+      "path": "vendor/ruwa/src/combat/dwarf-kit.ts",
+      "sha256": "c19a14b14fa7220bc8027c7c858a26e8daefedf88736bc165170a1ef482883fb",
+      "sourceSha256": "ea338d0b4d6a8d168e30476eaed4f468f7da928256534d4b11e965adc27759ad"
+    },
+    {
+      "path": "vendor/ruwa/src/combat/empress-kit.ts",
+      "sha256": "4e52014c9ba96470a10a409b6040af3f9b09766b3204369416c7cb2f5c16cc5a",
+      "sourceSha256": "4e52014c9ba96470a10a409b6040af3f9b09766b3204369416c7cb2f5c16cc5a"
+    },
+    {
+      "path": "vendor/ruwa/src/combat/empress-specials.ts",
+      "sha256": "c531531219fda672afc037cda630735bd86be122e33d529c50dd70d700d631f7",
+      "sourceSha256": "c531531219fda672afc037cda630735bd86be122e33d529c50dd70d700d631f7"
+    },
+    {
+      "path": "vendor/ruwa/src/combat/hypnosis.ts",
+      "sha256": "7825631d1a40d86f9cf8c5f61196dec333185fdd0cc344e3ba49087f9fd66b65",
+      "sourceSha256": "7825631d1a40d86f9cf8c5f61196dec333185fdd0cc344e3ba49087f9fd66b65"
+    },
+    {
+      "path": "vendor/ruwa/src/combat/impact-feel.ts",
+      "sha256": "41ff7bc9f512d87035be24b52328f79d0620f0e437464c9040f0069525d9cf0a",
+      "sourceSha256": "a28110e394d2267119a98a80cabf7c799328cf05b132f0fe89168d43a9cb9c25"
+    },
+    {
+      "path": "vendor/ruwa/src/combat/ontherise-grapple.ts",
+      "sha256": "16c095eb257f925a0395f718b22d015ba2faa6e2dce04a9e0542561296273732",
+      "sourceSha256": "16c095eb257f925a0395f718b22d015ba2faa6e2dce04a9e0542561296273732"
+    },
+    {
+      "path": "vendor/ruwa/src/combat/ontherise-kit.ts",
+      "sha256": "e79adeed562e1c08557dde4483c9bdc1cecf370fe4781ea7b003e15ce936bfe6",
+      "sourceSha256": "1783193623c4009e67171e5b1a8059a9eefa009442e680dbc151498f1ab05d26"
+    },
+    {
+      "path": "vendor/ruwa/src/combat/pocket-furnace.ts",
+      "sha256": "4d386e62ad6e4824387f8e27fae638bff13472d673ecc20355ddf03a4b195f27",
+      "sourceSha256": "acd4ab55bf12d8ef39e346c2a76686aa6f29d1b8c034082906e08415aa16d4ff"
+    },
+    {
+      "path": "vendor/ruwa/src/combat/prism-rush.ts",
+      "sha256": "16ea4040ceaad466975c25b1f04aa2734a5a3238f329b3e7339a5a7b3ff1bf15",
+      "sourceSha256": "16ea4040ceaad466975c25b1f04aa2734a5a3238f329b3e7339a5a7b3ff1bf15"
+    },
+    {
+      "path": "vendor/ruwa/src/combat/raccoon-royalty.ts",
+      "sha256": "686b0cc1fac759336f8191fa7ec2c647d4c820cf9e39cbe917f882c591f1d87c",
+      "sourceSha256": "686b0cc1fac759336f8191fa7ec2c647d4c820cf9e39cbe917f882c591f1d87c"
+    },
+    {
+      "path": "vendor/ruwa/src/combat/royal-disposal.ts",
+      "sha256": "44131f9ceb846484373621e288518ab639e589d7e56895d871de41567696a54a",
+      "sourceSha256": "44131f9ceb846484373621e288518ab639e589d7e56895d871de41567696a54a"
+    },
+    {
+      "path": "vendor/ruwa/src/combat/runtime.ts",
+      "sha256": "af393207bbe300d78b44bf97ba1829f14d57043a1a62f4d304da7377f051e1ef",
+      "sourceSha256": "98f27a5de373f605e718fec7880db15949f79283a86b829b4bd179a66270113b"
+    },
+    {
+      "path": "vendor/ruwa/src/combat/twin-tempest.ts",
+      "sha256": "f10fe05f808dcf81f4d94ecb22ec9c4afa71b7b8e5c72654a993a16e2df15dc7",
+      "sourceSha256": "b64d88f540c093076d394ac087959c582d0900428a252f63a0ccaabd90cc8dd0"
+    },
+    {
+      "path": "vendor/ruwa/src/combat/unified-tendai-contact.ts",
+      "sha256": "c9a8d469c7628293eb3c2c30d950d763e5564d6415309aa0e418b6b6c045d82c",
+      "sourceSha256": "c9a8d469c7628293eb3c2c30d950d763e5564d6415309aa0e418b6b6c045d82c"
+    },
+    {
+      "path": "vendor/ruwa/src/pilot/input.ts",
+      "sha256": "aa82206d31d0ab173f7658eec661b8340112d5c52c405762695678cdb9f34b6b",
+      "sourceSha256": "aa82206d31d0ab173f7658eec661b8340112d5c52c405762695678cdb9f34b6b"
+    },
+    {
+      "path": "vendor/ruwa/src/pilot/sim.ts",
+      "sha256": "318f3a05820d0936b8e8b62d59e21b3a727f2630943e0a7774b197e417f441c8",
+      "sourceSha256": "908c9afa0286fb5353acbb82b9bd258c2afa78503a6b930a6bb33ba35b8df73f"
+    },
+    {
+      "path": "vendor/ruwa/src/pilot/special-motion.ts",
+      "sha256": "6624899740efb66dc052fb0428c7ff61a9b503a2b4c19afbdabc89fc480faa06",
+      "sourceSha256": "aca77a092366649e88724d1b5395d6cc680c0f53c7287ab19481006db1ad0f51"
+    },
+    {
+      "path": "vendor/ruwa/src/pilot/sprite-timing.ts",
+      "sha256": "9aad91c5fe87d7b401d17e16c85ae4da11aac44b1643d2c1f820bb517bc6dea5",
+      "sourceSha256": "777065b0c08183a77d9c21f6ca04213f6f3f64113fcb502033e7f8ed82673dc1"
+    },
+    {
+      "path": "vendor/ruwa/src/pilot/throw-grip.ts",
+      "sha256": "16dbf396e04bcc995de577e360c6ca14a5c9c8168448020a071a9598d5ca9af4",
+      "sourceSha256": "16dbf396e04bcc995de577e360c6ca14a5c9c8168448020a071a9598d5ca9af4"
+    },
+    {
+      "path": "vendor/ruwa/tests/combat-runtime.test.ts",
+      "sha256": "2c11cf2fd21c10cc833e2aafe405c980bbcf5f9e85d870e9d509a6824b3e131a",
+      "sourceSha256": "a6ec410bdfe1fe751f83213784d14d5a01e7e760b8f5df3d53d968080f698e1c"
+    },
+    {
+      "path": "vendor/ruwa/tests/pilot.test.ts",
+      "sha256": "b3ac05132f0654cf69ac4f87fd170f0f4ec04f6a257f03b75ff0c00b7f464392",
+      "sourceSha256": "b3ac05132f0654cf69ac4f87fd170f0f4ec04f6a257f03b75ff0c00b7f464392"
+    },
+    {
+      "path": "vite.config.ts",
+      "sha256": "a089a5eff113828910102e56cc9d1c5ad107d16d09fd78bf388b54c4013e8874",
+      "sourceSha256": "a089a5eff113828910102e56cc9d1c5ad107d16d09fd78bf388b54c4013e8874"
+    }
+  ],
+  "excluded": "Private history, media, story documents, casting/contact data, references, review captures and local tooling state."
+}

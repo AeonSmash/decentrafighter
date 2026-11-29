@@ -1,0 +1,1 @@
+{"extends":"@dcl/sdk/types/tsconfig.ecs7.json","compilerOptions":{"strict":true,"target":"ES2022","lib":["ES2022"],"resolveJsonModule":true,"skipLibCheck":true,"noEmit":true},"include":["src/**/*.ts"]}

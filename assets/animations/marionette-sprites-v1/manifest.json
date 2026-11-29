@@ -1,0 +1,971 @@
+{
+  "cell": 192,
+  "atlasSize": 1024,
+  "origin": [
+    96,
+    168
+  ],
+  "fps": 60,
+  "characters": {
+    "curtain-rigger": {
+      "poses": 29,
+      "animations": {
+        "Idle": {
+          "loop": true,
+          "duration": 72,
+          "frames": [
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 0,
+              "ticks": 12
+            },
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 192,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 1,
+              "ticks": 12
+            },
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 384,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 2,
+              "ticks": 12
+            },
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 576,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 3,
+              "ticks": 12
+            },
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 384,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 2,
+              "ticks": 12
+            },
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 192,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 1,
+              "ticks": 12
+            }
+          ]
+        },
+        "Guard": {
+          "loop": true,
+          "duration": 60,
+          "frames": [
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 768,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 4,
+              "ticks": 60
+            }
+          ]
+        },
+        "Guard_Low": {
+          "loop": true,
+          "duration": 60,
+          "frames": [
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 0,
+              "y": 192,
+              "w": 192,
+              "h": 192,
+              "pose": 5,
+              "ticks": 60
+            }
+          ]
+        },
+        "Walk": {
+          "loop": true,
+          "duration": 36,
+          "frames": [
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 192,
+              "y": 192,
+              "w": 192,
+              "h": 192,
+              "pose": 6,
+              "ticks": 9
+            },
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 384,
+              "y": 192,
+              "w": 192,
+              "h": 192,
+              "pose": 7,
+              "ticks": 9
+            },
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 576,
+              "y": 192,
+              "w": 192,
+              "h": 192,
+              "pose": 8,
+              "ticks": 9
+            },
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 768,
+              "y": 192,
+              "w": 192,
+              "h": 192,
+              "pose": 9,
+              "ticks": 9
+            }
+          ]
+        },
+        "Walk_Back": {
+          "loop": true,
+          "duration": 36,
+          "frames": [
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 768,
+              "y": 192,
+              "w": 192,
+              "h": 192,
+              "pose": 9,
+              "ticks": 9
+            },
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 576,
+              "y": 192,
+              "w": 192,
+              "h": 192,
+              "pose": 8,
+              "ticks": 9
+            },
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 384,
+              "y": 192,
+              "w": 192,
+              "h": 192,
+              "pose": 7,
+              "ticks": 9
+            },
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 192,
+              "y": 192,
+              "w": 192,
+              "h": 192,
+              "pose": 6,
+              "ticks": 9
+            }
+          ]
+        },
+        "Tell_Jab": {
+          "loop": false,
+          "duration": 22,
+          "frames": [
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 0,
+              "y": 384,
+              "w": 192,
+              "h": 192,
+              "pose": 10,
+              "ticks": 11
+            },
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 192,
+              "y": 384,
+              "w": 192,
+              "h": 192,
+              "pose": 11,
+              "ticks": 11
+            }
+          ]
+        },
+        "Tell_Sweep": {
+          "loop": false,
+          "duration": 36,
+          "frames": [
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 0,
+              "y": 384,
+              "w": 192,
+              "h": 192,
+              "pose": 10,
+              "ticks": 18
+            },
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 384,
+              "y": 384,
+              "w": 192,
+              "h": 192,
+              "pose": 12,
+              "ticks": 18
+            }
+          ]
+        },
+        "Tell_Lunge": {
+          "loop": false,
+          "duration": 48,
+          "frames": [
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 576,
+              "y": 384,
+              "w": 192,
+              "h": 192,
+              "pose": 13,
+              "ticks": 24
+            },
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 768,
+              "y": 384,
+              "w": 192,
+              "h": 192,
+              "pose": 14,
+              "ticks": 24
+            }
+          ]
+        },
+        "Jab": {
+          "loop": false,
+          "duration": 18,
+          "frames": [
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 192,
+              "y": 384,
+              "w": 192,
+              "h": 192,
+              "pose": 11,
+              "ticks": 4
+            },
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 0,
+              "y": 576,
+              "w": 192,
+              "h": 192,
+              "pose": 15,
+              "ticks": 3
+            },
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 192,
+              "y": 576,
+              "w": 192,
+              "h": 192,
+              "pose": 16,
+              "ticks": 5
+            },
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 0,
+              "y": 384,
+              "w": 192,
+              "h": 192,
+              "pose": 10,
+              "ticks": 6
+            }
+          ]
+        },
+        "Sweep": {
+          "loop": false,
+          "duration": 46,
+          "frames": [
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 384,
+              "y": 384,
+              "w": 192,
+              "h": 192,
+              "pose": 12,
+              "ticks": 12
+            },
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 384,
+              "y": 576,
+              "w": 192,
+              "h": 192,
+              "pose": 17,
+              "ticks": 5
+            },
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 576,
+              "y": 576,
+              "w": 192,
+              "h": 192,
+              "pose": 18,
+              "ticks": 14
+            },
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 0,
+              "y": 384,
+              "w": 192,
+              "h": 192,
+              "pose": 10,
+              "ticks": 15
+            }
+          ]
+        },
+        "Lunge": {
+          "loop": false,
+          "duration": 48,
+          "frames": [
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 768,
+              "y": 384,
+              "w": 192,
+              "h": 192,
+              "pose": 14,
+              "ticks": 11
+            },
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 768,
+              "y": 576,
+              "w": 192,
+              "h": 192,
+              "pose": 19,
+              "ticks": 8
+            },
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 0,
+              "y": 768,
+              "w": 192,
+              "h": 192,
+              "pose": 20,
+              "ticks": 15
+            },
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 0,
+              "y": 384,
+              "w": 192,
+              "h": 192,
+              "pose": 10,
+              "ticks": 14
+            }
+          ]
+        },
+        "Hit": {
+          "loop": false,
+          "duration": 24,
+          "frames": [
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 192,
+              "y": 768,
+              "w": 192,
+              "h": 192,
+              "pose": 21,
+              "ticks": 8
+            },
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 384,
+              "y": 768,
+              "w": 192,
+              "h": 192,
+              "pose": 22,
+              "ticks": 8
+            },
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 0,
+              "y": 384,
+              "w": 192,
+              "h": 192,
+              "pose": 10,
+              "ticks": 8
+            }
+          ]
+        },
+        "Block": {
+          "loop": false,
+          "duration": 18,
+          "frames": [
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 768,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 4,
+              "ticks": 18
+            }
+          ]
+        },
+        "Defeat": {
+          "loop": false,
+          "duration": 72,
+          "frames": [
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 576,
+              "y": 768,
+              "w": 192,
+              "h": 192,
+              "pose": 23,
+              "ticks": 12
+            },
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 768,
+              "y": 768,
+              "w": 192,
+              "h": 192,
+              "pose": 24,
+              "ticks": 15
+            },
+            {
+              "sheet": "curtain-rigger-1.png",
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 25,
+              "ticks": 18
+            },
+            {
+              "sheet": "curtain-rigger-1.png",
+              "x": 192,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 26,
+              "ticks": 27
+            }
+          ]
+        },
+        "Get_Up": {
+          "loop": false,
+          "duration": 60,
+          "frames": [
+            {
+              "sheet": "curtain-rigger-1.png",
+              "x": 192,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 26,
+              "ticks": 15
+            },
+            {
+              "sheet": "curtain-rigger-1.png",
+              "x": 384,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 27,
+              "ticks": 15
+            },
+            {
+              "sheet": "curtain-rigger-1.png",
+              "x": 576,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 28,
+              "ticks": 15
+            },
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 0,
+              "y": 384,
+              "w": 192,
+              "h": 192,
+              "pose": 10,
+              "ticks": 15
+            }
+          ]
+        },
+        "Taunt": {
+          "loop": false,
+          "duration": 120,
+          "frames": [
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 0,
+              "ticks": 20
+            },
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 192,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 1,
+              "ticks": 20
+            },
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 384,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 2,
+              "ticks": 20
+            },
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 576,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 3,
+              "ticks": 20
+            },
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 384,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 2,
+              "ticks": 20
+            },
+            {
+              "sheet": "curtain-rigger-0.png",
+              "x": 192,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 1,
+              "ticks": 20
+            }
+          ]
+        }
+      }
+    },
+    "counterweight-rigger": {
+      "poses": 14,
+      "animations": {
+        "Idle": {
+          "loop": true,
+          "duration": 96,
+          "frames": [
+            {
+              "sheet": "counterweight-rigger-0.png",
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 0,
+              "ticks": 16
+            },
+            {
+              "sheet": "counterweight-rigger-0.png",
+              "x": 192,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 1,
+              "ticks": 16
+            },
+            {
+              "sheet": "counterweight-rigger-0.png",
+              "x": 384,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 2,
+              "ticks": 16
+            },
+            {
+              "sheet": "counterweight-rigger-0.png",
+              "x": 576,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 3,
+              "ticks": 16
+            },
+            {
+              "sheet": "counterweight-rigger-0.png",
+              "x": 384,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 2,
+              "ticks": 16
+            },
+            {
+              "sheet": "counterweight-rigger-0.png",
+              "x": 192,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 1,
+              "ticks": 16
+            }
+          ]
+        },
+        "Hammerfist": {
+          "loop": false,
+          "duration": 72,
+          "frames": [
+            {
+              "sheet": "counterweight-rigger-0.png",
+              "x": 768,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 4,
+              "ticks": 20
+            },
+            {
+              "sheet": "counterweight-rigger-0.png",
+              "x": 0,
+              "y": 192,
+              "w": 192,
+              "h": 192,
+              "pose": 5,
+              "ticks": 16
+            },
+            {
+              "sheet": "counterweight-rigger-0.png",
+              "x": 192,
+              "y": 192,
+              "w": 192,
+              "h": 192,
+              "pose": 6,
+              "ticks": 10
+            },
+            {
+              "sheet": "counterweight-rigger-0.png",
+              "x": 576,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 3,
+              "ticks": 26
+            }
+          ]
+        },
+        "Weight_Slam": {
+          "loop": false,
+          "duration": 90,
+          "frames": [
+            {
+              "sheet": "counterweight-rigger-0.png",
+              "x": 384,
+              "y": 192,
+              "w": 192,
+              "h": 192,
+              "pose": 7,
+              "ticks": 18
+            },
+            {
+              "sheet": "counterweight-rigger-0.png",
+              "x": 576,
+              "y": 192,
+              "w": 192,
+              "h": 192,
+              "pose": 8,
+              "ticks": 18
+            },
+            {
+              "sheet": "counterweight-rigger-0.png",
+              "x": 768,
+              "y": 192,
+              "w": 192,
+              "h": 192,
+              "pose": 9,
+              "ticks": 12
+            },
+            {
+              "sheet": "counterweight-rigger-0.png",
+              "x": 0,
+              "y": 384,
+              "w": 192,
+              "h": 192,
+              "pose": 10,
+              "ticks": 24
+            },
+            {
+              "sheet": "counterweight-rigger-0.png",
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 0,
+              "ticks": 18
+            }
+          ]
+        },
+        "Stomp": {
+          "loop": false,
+          "duration": 72,
+          "frames": [
+            {
+              "sheet": "counterweight-rigger-0.png",
+              "x": 192,
+              "y": 384,
+              "w": 192,
+              "h": 192,
+              "pose": 11,
+              "ticks": 18
+            },
+            {
+              "sheet": "counterweight-rigger-0.png",
+              "x": 384,
+              "y": 384,
+              "w": 192,
+              "h": 192,
+              "pose": 12,
+              "ticks": 22
+            },
+            {
+              "sheet": "counterweight-rigger-0.png",
+              "x": 576,
+              "y": 384,
+              "w": 192,
+              "h": 192,
+              "pose": 13,
+              "ticks": 10
+            },
+            {
+              "sheet": "counterweight-rigger-0.png",
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 0,
+              "ticks": 22
+            }
+          ]
+        }
+      }
+    },
+    "midnight-marionette": {
+      "poses": 16,
+      "animations": {
+        "Idle_Hover": {
+          "loop": true,
+          "duration": 120,
+          "frames": [
+            {
+              "sheet": "midnight-marionette-0.png",
+              "x": 0,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 0,
+              "ticks": 20
+            },
+            {
+              "sheet": "midnight-marionette-0.png",
+              "x": 192,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 1,
+              "ticks": 20
+            },
+            {
+              "sheet": "midnight-marionette-0.png",
+              "x": 384,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 2,
+              "ticks": 20
+            },
+            {
+              "sheet": "midnight-marionette-0.png",
+              "x": 576,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 3,
+              "ticks": 20
+            },
+            {
+              "sheet": "midnight-marionette-0.png",
+              "x": 384,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 2,
+              "ticks": 20
+            },
+            {
+              "sheet": "midnight-marionette-0.png",
+              "x": 192,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 1,
+              "ticks": 20
+            }
+          ]
+        },
+        "Conduct_Sweep": {
+          "loop": false,
+          "duration": 90,
+          "frames": [
+            {
+              "sheet": "midnight-marionette-0.png",
+              "x": 768,
+              "y": 0,
+              "w": 192,
+              "h": 192,
+              "pose": 4,
+              "ticks": 24
+            },
+            {
+              "sheet": "midnight-marionette-0.png",
+              "x": 0,
+              "y": 192,
+              "w": 192,
+              "h": 192,
+              "pose": 5,
+              "ticks": 18
+            },
+            {
+              "sheet": "midnight-marionette-0.png",
+              "x": 192,
+              "y": 192,
+              "w": 192,
+              "h": 192,
+              "pose": 6,
+              "ticks": 18
+            },
+            {
+              "sheet": "midnight-marionette-0.png",
+              "x": 384,
+              "y": 192,
+              "w": 192,
+              "h": 192,
+              "pose": 7,
+              "ticks": 30
+            }
+          ]
+        },
+        "String_Pull": {
+          "loop": false,
+          "duration": 90,
+          "frames": [
+            {
+              "sheet": "midnight-marionette-0.png",
+              "x": 576,
+              "y": 192,
+              "w": 192,
+              "h": 192,
+              "pose": 8,
+              "ticks": 24
+            },
+            {
+              "sheet": "midnight-marionette-0.png",
+              "x": 768,
+              "y": 192,
+              "w": 192,
+              "h": 192,
+              "pose": 9,
+              "ticks": 18
+            },
+            {
+              "sheet": "midnight-marionette-0.png",
+              "x": 0,
+              "y": 384,
+              "w": 192,
+              "h": 192,
+              "pose": 10,
+              "ticks": 18
+            },
+            {
+              "sheet": "midnight-marionette-0.png",
+              "x": 192,
+              "y": 384,
+              "w": 192,
+              "h": 192,
+              "pose": 11,
+              "ticks": 30
+            }
+          ]
+        },
+        "Control_Break": {
+          "loop": false,
+          "duration": 72,
+          "frames": [
+            {
+              "sheet": "midnight-marionette-0.png",
+              "x": 384,
+              "y": 384,
+              "w": 192,
+              "h": 192,
+              "pose": 12,
+              "ticks": 12
+            },
+            {
+              "sheet": "midnight-marionette-0.png",
+              "x": 576,
+              "y": 384,
+              "w": 192,
+              "h": 192,
+              "pose": 13,
+              "ticks": 12
+            },
+            {
+              "sheet": "midnight-marionette-0.png",
+              "x": 768,
+              "y": 384,
+              "w": 192,
+              "h": 192,
+              "pose": 14,
+              "ticks": 24
+            },
+            {
+              "sheet": "midnight-marionette-0.png",
+              "x": 0,
+              "y": 576,
+              "w": 192,
+              "h": 192,
+              "pose": 15,
+              "ticks": 24
+            }
+          ]
+        }
+      }
+    }
+  }
+}

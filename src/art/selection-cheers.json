@@ -1,0 +1,38 @@
+{
+  "tendai": [
+    {
+      "file": "tendai-01.ogg",
+      "line": "Yeah! Let's go!"
+    },
+    {
+      "file": "tendai-02.ogg",
+      "line": "Bring the heat!"
+    },
+    {
+      "file": "tendai-03.ogg",
+      "line": "My turn!"
+    },
+    {
+      "file": "tendai-04.ogg",
+      "line": "Let's do this!"
+    }
+  ],
+  "ember-dwarf": [
+    {
+      "file": "ember-dwarf-01.ogg",
+      "line": "Aye! Let's brawl!"
+    },
+    {
+      "file": "ember-dwarf-02.ogg",
+      "line": "Come get some!"
+    },
+    {
+      "file": "ember-dwarf-03.ogg",
+      "line": "Light 'em up!"
+    },
+    {
+      "file": "ember-dwarf-04.ogg",
+      "line": "Ha! My kind of fight!"
+    }
+  ]
+}

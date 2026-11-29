@@ -1,0 +1,245 @@
+{
+  "cell": 192,
+  "root": [
+    96,
+    168
+  ],
+  "bodyHeight": 113,
+  "clips": {
+    "rainbow-riot": [
+      {
+        "sheet": "specials.png",
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 0
+      },
+      {
+        "sheet": "specials.png",
+        "x": 192,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 1
+      },
+      {
+        "sheet": "specials.png",
+        "x": 384,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 2
+      },
+      {
+        "sheet": "specials.png",
+        "x": 576,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 3
+      },
+      {
+        "sheet": "specials.png",
+        "x": 768,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 4
+      },
+      {
+        "sheet": "specials.png",
+        "x": 0,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 5
+      },
+      {
+        "sheet": "specials.png",
+        "x": 192,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 6
+      },
+      {
+        "sheet": "specials.png",
+        "x": 384,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 7
+      },
+      {
+        "sheet": "specials.png",
+        "x": 576,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 8
+      },
+      {
+        "sheet": "specials.png",
+        "x": 768,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 9
+      }
+    ],
+    "glitch-queen": [
+      {
+        "sheet": "specials.png",
+        "x": 0,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 0
+      },
+      {
+        "sheet": "specials.png",
+        "x": 192,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 1
+      },
+      {
+        "sheet": "specials.png",
+        "x": 384,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 2
+      },
+      {
+        "sheet": "specials.png",
+        "x": 576,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 3
+      },
+      {
+        "sheet": "specials.png",
+        "x": 768,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 4
+      },
+      {
+        "sheet": "specials.png",
+        "x": 0,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 5
+      },
+      {
+        "sheet": "specials.png",
+        "x": 192,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 6
+      },
+      {
+        "sheet": "specials.png",
+        "x": 384,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 7
+      },
+      {
+        "sheet": "specials.png",
+        "x": 576,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 8
+      },
+      {
+        "sheet": "specials.png",
+        "x": 768,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 9
+      }
+    ]
+  },
+  "sheets": [
+    "specials.png"
+  ],
+  "impact": [
+    {
+      "sheet": "specials.png",
+      "x": 960,
+      "y": 0,
+      "w": 64,
+      "h": 64,
+      "pose": 0
+    },
+    {
+      "sheet": "specials.png",
+      "x": 960,
+      "y": 64,
+      "w": 64,
+      "h": 64,
+      "pose": 1
+    },
+    {
+      "sheet": "specials.png",
+      "x": 960,
+      "y": 128,
+      "w": 64,
+      "h": 64,
+      "pose": 2
+    },
+    {
+      "sheet": "specials.png",
+      "x": 960,
+      "y": 192,
+      "w": 64,
+      "h": 64,
+      "pose": 3
+    },
+    {
+      "sheet": "specials.png",
+      "x": 960,
+      "y": 256,
+      "w": 64,
+      "h": 64,
+      "pose": 4
+    },
+    {
+      "sheet": "specials.png",
+      "x": 960,
+      "y": 320,
+      "w": 64,
+      "h": 64,
+      "pose": 5
+    },
+    {
+      "sheet": "specials.png",
+      "x": 960,
+      "y": 384,
+      "w": 64,
+      "h": 64,
+      "pose": 6
+    },
+    {
+      "sheet": "specials.png",
+      "x": 960,
+      "y": 448,
+      "w": 64,
+      "h": 64,
+      "pose": 7
+    }
+  ],
+  "pngBytes": 392173,
+  "decodedBytesBeforeMips": 3145728
+}

@@ -1,0 +1,2 @@
+import {defineConfig} from 'vite'
+export default defineConfig({cacheDir:'.cache/vite',server:{host:'127.0.0.1',port:8040,strictPort:true},build:{target:'es2022',rollupOptions:{input:{fight:'index.html',blockout:'blockout.html',cast:'cast.html',sprites:'sprites.html',tendaiFlow:'tendai-flow.html',uppercut:'uppercut.html',throws:'throws.html',descent:'descent.html',tendaiUnified:'tendai-unified.html',emberDwarf:'ember-dwarf.html',fireSpecials:'fire-specials.html',ontherise:'ontherise.html',chrono:'chrono-t.html',empress:'empress-trash.html'}}}})

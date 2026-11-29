@@ -1,0 +1,358 @@
+{
+  "source": "assets\\animations\\grapple-strikes-v1\\source\\grapples.png",
+  "sourceSha256": "fdb6ed4c9104aa00cf6199a55488eab36fbd0a1358d16c1bd41ad38320f80bdf",
+  "characters": {
+    "tendai": {
+      "frames": [
+        {
+          "sheet": "tendai-grapple-v1.png",
+          "x": 0,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 0,
+          "ticks": 4,
+          "durationMs": 66.66666666666667
+        },
+        {
+          "sheet": "tendai-grapple-v1.png",
+          "x": 192,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 1,
+          "ticks": 4,
+          "durationMs": 66.66666666666667
+        },
+        {
+          "sheet": "tendai-grapple-v1.png",
+          "x": 384,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 2,
+          "ticks": 4,
+          "durationMs": 66.66666666666667
+        },
+        {
+          "sheet": "tendai-grapple-v1.png",
+          "x": 576,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 3,
+          "ticks": 4,
+          "durationMs": 66.66666666666667
+        },
+        {
+          "sheet": "tendai-grapple-v1.png",
+          "x": 768,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 4,
+          "ticks": 4,
+          "durationMs": 66.66666666666667
+        },
+        {
+          "sheet": "tendai-grapple-v1.png",
+          "x": 0,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 5,
+          "ticks": 4,
+          "durationMs": 66.66666666666667
+        },
+        {
+          "sheet": "tendai-grapple-v1.png",
+          "x": 192,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 6,
+          "ticks": 4,
+          "durationMs": 66.66666666666667
+        },
+        {
+          "sheet": "tendai-grapple-v1.png",
+          "x": 384,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 7,
+          "ticks": 4,
+          "durationMs": 66.66666666666667
+        }
+      ],
+      "scale": 0.6054054054054054,
+      "sole": 213,
+      "sourceCellOriginX": 111.0,
+      "sha256": "454b1f0307c1ca940020e7274fe598d7b42abdce4b4c100e895890eba12f5b33"
+    },
+    "curtain-rigger": {
+      "frames": [
+        {
+          "sheet": "curtain-rigger-grapple-v1.png",
+          "x": 0,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 0,
+          "ticks": 4,
+          "durationMs": 66.66666666666667
+        },
+        {
+          "sheet": "curtain-rigger-grapple-v1.png",
+          "x": 192,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 1,
+          "ticks": 4,
+          "durationMs": 66.66666666666667
+        },
+        {
+          "sheet": "curtain-rigger-grapple-v1.png",
+          "x": 384,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 2,
+          "ticks": 4,
+          "durationMs": 66.66666666666667
+        },
+        {
+          "sheet": "curtain-rigger-grapple-v1.png",
+          "x": 576,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 3,
+          "ticks": 4,
+          "durationMs": 66.66666666666667
+        },
+        {
+          "sheet": "curtain-rigger-grapple-v1.png",
+          "x": 768,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 4,
+          "ticks": 4,
+          "durationMs": 66.66666666666667
+        },
+        {
+          "sheet": "curtain-rigger-grapple-v1.png",
+          "x": 0,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 5,
+          "ticks": 4,
+          "durationMs": 66.66666666666667
+        },
+        {
+          "sheet": "curtain-rigger-grapple-v1.png",
+          "x": 192,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 6,
+          "ticks": 4,
+          "durationMs": 66.66666666666667
+        },
+        {
+          "sheet": "curtain-rigger-grapple-v1.png",
+          "x": 384,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 7,
+          "ticks": 4,
+          "durationMs": 66.66666666666667
+        }
+      ],
+      "scale": 0.6243386243386243,
+      "sole": 212,
+      "sourceCellOriginX": 111.0,
+      "sha256": "ab31b46d3905ec21a0fc38a86bc6c10369cf7d4ba56419c44ef2bcd31dcbb893"
+    },
+    "counterweight-rigger": {
+      "frames": [
+        {
+          "sheet": "counterweight-rigger-grapple-v1.png",
+          "x": 0,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 0,
+          "ticks": 4,
+          "durationMs": 66.66666666666667
+        },
+        {
+          "sheet": "counterweight-rigger-grapple-v1.png",
+          "x": 192,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 1,
+          "ticks": 4,
+          "durationMs": 66.66666666666667
+        },
+        {
+          "sheet": "counterweight-rigger-grapple-v1.png",
+          "x": 384,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 2,
+          "ticks": 4,
+          "durationMs": 66.66666666666667
+        },
+        {
+          "sheet": "counterweight-rigger-grapple-v1.png",
+          "x": 576,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 3,
+          "ticks": 4,
+          "durationMs": 66.66666666666667
+        },
+        {
+          "sheet": "counterweight-rigger-grapple-v1.png",
+          "x": 768,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 4,
+          "ticks": 4,
+          "durationMs": 66.66666666666667
+        },
+        {
+          "sheet": "counterweight-rigger-grapple-v1.png",
+          "x": 0,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 5,
+          "ticks": 4,
+          "durationMs": 66.66666666666667
+        },
+        {
+          "sheet": "counterweight-rigger-grapple-v1.png",
+          "x": 192,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 6,
+          "ticks": 4,
+          "durationMs": 66.66666666666667
+        },
+        {
+          "sheet": "counterweight-rigger-grapple-v1.png",
+          "x": 384,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 7,
+          "ticks": 4,
+          "durationMs": 66.66666666666667
+        }
+      ],
+      "scale": 0.64,
+      "sole": 206,
+      "sourceCellOriginX": 111.0,
+      "sha256": "d27608fa4d052f2601ef27124e85523e48ddc47f8ffb91afc5f19571a4ee5336"
+    },
+    "midnight-marionette": {
+      "frames": [
+        {
+          "sheet": "midnight-marionette-grapple-v1.png",
+          "x": 0,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 0,
+          "ticks": 4,
+          "durationMs": 66.66666666666667
+        },
+        {
+          "sheet": "midnight-marionette-grapple-v1.png",
+          "x": 192,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 1,
+          "ticks": 4,
+          "durationMs": 66.66666666666667
+        },
+        {
+          "sheet": "midnight-marionette-grapple-v1.png",
+          "x": 384,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 2,
+          "ticks": 4,
+          "durationMs": 66.66666666666667
+        },
+        {
+          "sheet": "midnight-marionette-grapple-v1.png",
+          "x": 576,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 3,
+          "ticks": 4,
+          "durationMs": 66.66666666666667
+        },
+        {
+          "sheet": "midnight-marionette-grapple-v1.png",
+          "x": 768,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 4,
+          "ticks": 4,
+          "durationMs": 66.66666666666667
+        },
+        {
+          "sheet": "midnight-marionette-grapple-v1.png",
+          "x": 0,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 5,
+          "ticks": 4,
+          "durationMs": 66.66666666666667
+        },
+        {
+          "sheet": "midnight-marionette-grapple-v1.png",
+          "x": 192,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 6,
+          "ticks": 4,
+          "durationMs": 66.66666666666667
+        },
+        {
+          "sheet": "midnight-marionette-grapple-v1.png",
+          "x": 384,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 7,
+          "ticks": 4,
+          "durationMs": 66.66666666666667
+        }
+      ],
+      "scale": 0.6413043478260869,
+      "sole": 209,
+      "sourceCellOriginX": 111.0,
+      "sha256": "acf11658b7b771c99c5a33ebb573dd6026500fd502a5fa0a59860d53964dc524"
+    }
+  }
+}

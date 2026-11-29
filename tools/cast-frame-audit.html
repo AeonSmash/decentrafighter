@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cast frame audit — v0.32.1</title>
+<style>
+body{background:#18151f;color:#f7f1e5;font:17px/1.5 system-ui;max-width:1200px;margin:24px auto;padding:16px}h1,h2{color:#f7d968}a{color:#b6dcff}select,button,input{font:inherit;padding:7px;max-width:100%;margin:4px}canvas{background:#262130;width:min(100%,768px);image-rendering:pixelated;display:block}article{padding:16px;background:#262130;margin:12px 0;border-left:4px solid #f7d968}table{border-collapse:collapse}td,th{padding:8px;border:1px solid #665777;text-align:left}.wide{max-width:100%;height:auto}#meta{font:14px/1.5 monospace;overflow-wrap:anywhere}
+</style>
+<h1>Character sprite audit</h1>
+<p id="summary">Loading embedded audit data…</p>
+<p><strong>Artwork review only.</strong> No game assets, timing or texture sizes were changed. Playback below is a cell inspection aid; paired throws and grabs use their own simulation clocks in the game.</p>
+<p><a href="findings.json">Detailed findings and limitations</a> · <a href="inventory.json">Every frame, hash and atlas</a> · <a href="clips.json">Clip counts</a></p>
+<h2>Frame viewer</h2>
+<label>Character <select id="character"></select></label><label>Clip <select id="clip"></select></label><br>
+<button id="previous">Previous frame</button><button id="next">Next frame</button><button id="play">Play cells</button>
+<label><input id="flip" type="checkbox">Mirror both</label><label>Frame <input id="frame" type="range" min="0" value="0" step="1"></label>
+<p>Left: ordinary idle reference. Right: selected cell. Fixed whole-cell scale; no per-frame normalization. Gold line is cell y=168, not a claim that every airborne pose should touch it.</p>
+<canvas id="view" width="768" height="384"></canvas><p id="meta"></p>
+<h2>Identity comparison</h2><img class="wide" src="identity-comparison.png" alt="Four characters compared across ordinary moves and dedicated throws or grabs at identical cell scale">
+<h2>Findings</h2><div id="findings"></div><h2>Complete visual coverage</h2><p id="pages"></p>
+<script type="module">
+/* AUDIT_DATA */
+const $=s=>document.querySelector(s),frames=data.frames,ctx=$('#view').getContext('2d');ctx.imageSmoothingEnabled=false;
+$('#summary').textContent=`${data.frameReferences} references / ${data.uniqueCharacterCells} distinct images across 20 inspected pages. ${report.verdict}`;
+const chars=[...new Set(frames.map(f=>f.character))];let fs=[],running=false,elapsed=0,last=0;const images=new Map();
+function option(value,label=value){const o=document.createElement('option');o.value=value;o.textContent=label;return o}
+chars.forEach(c=>$('#character').append(option(c)));$('#character').value='tendai';
+function key(f){return f.manifest+' | '+(f.path.includes('/frames/')?f.path.split('/frames/')[0]:'frames')}
+function selectCharacter(){const choices=[...new Set(frames.filter(f=>f.character===$('#character').value).map(key))];$('#clip').replaceChildren(...choices.map(k=>option(k)));selectClip()}
+function selectClip(){fs=frames.filter(f=>f.character===$('#character').value&&key(f)===$('#clip').value);$('#frame').max=fs.length-1;$('#frame').value=0;elapsed=0;running=false;$('#play').textContent='Play cells';draw()}
+function sprite(f,x){let image=images.get(f.sheet);if(!image){image=new Image();image.src='../../'+data.sheets[f.sheet].path;image.onload=draw;images.set(f.sheet,image)}if(!image.complete||!image.naturalWidth)return;ctx.save();ctx.translate(x,0);if($('#flip').checked){ctx.translate(384,0);ctx.scale(-1,1)}ctx.drawImage(image,...f.rect,0,0,384,384);ctx.restore()}
+function draw(){if(!fs.length)return;const f=fs[Number($('#frame').value)],c=f.character;
+ const idle=frames.find(f=>f.character===c&&(c==='tendai'?f.manifest==='tendai'&&f.path==='animations/idle/frames/0':c==='curtain-rigger'?f.manifest==='marionette-sprites'&&f.path.endsWith('/animations/Idle/frames/0'):f.manifest===(c==='counterweight-rigger'?'counterweight-fight':'marionette-fight')&&f.path==='animations/Idle/frames/0'));
+ ctx.clearRect(0,0,768,384);sprite(idle,0);sprite(f,384);ctx.strokeStyle='#b39761';ctx.beginPath();ctx.moveTo(0,336);ctx.lineTo(768,336);ctx.stroke();
+ $('#meta').textContent=`${f.character} · ${f.manifest} · ${f.path} · cell ${Number($('#frame').value)+1}/${fs.length} · ${f.sheet} · bounds ${f.alphaBounds.join(',')} · ${f.durationMs??(f.ticks??1)*1000/60} ms (manifest exposure)`;
+}
+function step(d){$('#frame').value=(Number($('#frame').value)+d+fs.length)%fs.length;elapsed=0;draw()}
+$('#character').onchange=selectCharacter;$('#clip').onchange=selectClip;$('#frame').oninput=()=>{elapsed=0;draw()};$('#flip').onchange=draw;$('#previous').onclick=()=>step(-1);$('#next').onclick=()=>step(1);$('#play').onclick=()=>{running=!running;$('#play').textContent=running?'Pause':'Play cells';elapsed=0};
+function tick(now){if(running&&fs.length){elapsed+=Math.min(100,now-last);let f=fs[Number($('#frame').value)],duration=Math.max(16.67,f.durationMs??(f.ticks??1)*1000/60);if(elapsed>=duration)step(1)}last=now;requestAnimationFrame(tick)}
+for(const item of report.findings){const a=document.createElement('article'),h=document.createElement('h3'),p=document.createElement('p'),action=document.createElement('p'),ref=document.createElement('p');h.textContent=`${item.id} · Priority ${item.priority} · ${item.character}`;p.textContent=item.observation;action.textContent='Recommended correction: '+item.action;ref.textContent='Frames: '+item.frames;a.append(h,p,action,ref);for(const file of item.evidence){const link=document.createElement('a');link.href=file;link.textContent=file+' ';a.append(link)}$('#findings').append(a)}
+for(const page of data.pages){const a=document.createElement('a');a.href=page;a.textContent=page+' ';$('#pages').append(a)}
+selectCharacter();requestAnimationFrame(tick);
+</script></html>

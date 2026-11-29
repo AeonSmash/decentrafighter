@@ -1,0 +1,90 @@
+{
+  "jab": {
+    "source": [
+      285,
+      157
+    ],
+    "point": [
+      36.63,
+      87.0
+    ],
+    "radius": 7
+  },
+  "cross": {
+    "source": [
+      315,
+      157
+    ],
+    "point": [
+      41.52,
+      86.74
+    ],
+    "radius": 7
+  },
+  "front-kick": {
+    "source": [
+      299,
+      247
+    ],
+    "point": [
+      39.31,
+      60.35
+    ],
+    "radius": 8
+  },
+  "roundhouse": {
+    "source": [
+      337,
+      183
+    ],
+    "point": [
+      63.3,
+      78.17
+    ],
+    "radius": 8
+  },
+  "crouch-jab": {
+    "source": [
+      284,
+      163
+    ],
+    "point": [
+      39.11,
+      65.17
+    ],
+    "radius": 7
+  },
+  "crouch-cross": {
+    "source": [
+      303,
+      207
+    ],
+    "point": [
+      32.36,
+      59.6
+    ],
+    "radius": 7
+  },
+  "crouch-kick": {
+    "source": [
+      314,
+      351
+    ],
+    "point": [
+      41.99,
+      20.02
+    ],
+    "radius": 8
+  },
+  "crouch-heel": {
+    "source": [
+      255,
+      244
+    ],
+    "point": [
+      58.69,
+      22.07
+    ],
+    "radius": 8
+  }
+}

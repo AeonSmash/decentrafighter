@@ -1,0 +1,2602 @@
+{
+  "character": "ember-dwarf",
+  "status": "playable-throne-base-kit",
+  "origin": {
+    "x": 96,
+    "y": 168
+  },
+  "animations": {
+    "idle": {
+      "frames": [
+        {
+          "sheet": "ember-dwarf-0.png",
+          "x": 0,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 0
+        },
+        {
+          "sheet": "ember-dwarf-0.png",
+          "x": 192,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 1
+        },
+        {
+          "sheet": "ember-dwarf-0.png",
+          "x": 384,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 2
+        },
+        {
+          "sheet": "ember-dwarf-0.png",
+          "x": 576,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 3
+        },
+        {
+          "sheet": "ember-dwarf-0.png",
+          "x": 768,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 4
+        },
+        {
+          "sheet": "ember-dwarf-0.png",
+          "x": 0,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 5
+        },
+        {
+          "sheet": "ember-dwarf-0.png",
+          "x": 192,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 6
+        },
+        {
+          "sheet": "ember-dwarf-0.png",
+          "x": 384,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 7
+        },
+        {
+          "sheet": "ember-dwarf-0.png",
+          "x": 576,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 8
+        },
+        {
+          "sheet": "ember-dwarf-0.png",
+          "x": 768,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 9
+        }
+      ],
+      "loop": true,
+      "contactFrame": null
+    },
+    "walk": {
+      "frames": [
+        {
+          "sheet": "ember-dwarf-0.png",
+          "x": 0,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 0
+        },
+        {
+          "sheet": "ember-dwarf-0.png",
+          "x": 192,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 1
+        },
+        {
+          "sheet": "ember-dwarf-0.png",
+          "x": 384,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 2
+        },
+        {
+          "sheet": "ember-dwarf-0.png",
+          "x": 576,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 3
+        },
+        {
+          "sheet": "ember-dwarf-0.png",
+          "x": 768,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 4
+        },
+        {
+          "sheet": "ember-dwarf-0.png",
+          "x": 0,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 5
+        },
+        {
+          "sheet": "ember-dwarf-0.png",
+          "x": 192,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 6
+        },
+        {
+          "sheet": "ember-dwarf-0.png",
+          "x": 384,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 7
+        },
+        {
+          "sheet": "ember-dwarf-0.png",
+          "x": 576,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 8
+        },
+        {
+          "sheet": "ember-dwarf-0.png",
+          "x": 768,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 9
+        }
+      ],
+      "loop": true,
+      "contactFrame": null
+    },
+    "walk-back": {
+      "frames": [
+        {
+          "sheet": "ember-dwarf-0.png",
+          "x": 0,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 0
+        },
+        {
+          "sheet": "ember-dwarf-0.png",
+          "x": 192,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 1
+        },
+        {
+          "sheet": "ember-dwarf-0.png",
+          "x": 384,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 2
+        },
+        {
+          "sheet": "ember-dwarf-0.png",
+          "x": 576,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 3
+        },
+        {
+          "sheet": "ember-dwarf-0.png",
+          "x": 768,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 4
+        },
+        {
+          "sheet": "ember-dwarf-1.png",
+          "x": 0,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 5
+        },
+        {
+          "sheet": "ember-dwarf-1.png",
+          "x": 192,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 6
+        },
+        {
+          "sheet": "ember-dwarf-1.png",
+          "x": 384,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 7
+        },
+        {
+          "sheet": "ember-dwarf-1.png",
+          "x": 576,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 8
+        },
+        {
+          "sheet": "ember-dwarf-1.png",
+          "x": 768,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 9
+        }
+      ],
+      "loop": true,
+      "contactFrame": null
+    },
+    "jab": {
+      "frames": [
+        {
+          "sheet": "ember-dwarf-1.png",
+          "x": 0,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 0
+        },
+        {
+          "sheet": "ember-dwarf-1.png",
+          "x": 192,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 1
+        },
+        {
+          "sheet": "ember-dwarf-1.png",
+          "x": 384,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 2
+        },
+        {
+          "sheet": "ember-dwarf-1.png",
+          "x": 576,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 3
+        },
+        {
+          "sheet": "ember-dwarf-1.png",
+          "x": 768,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 4
+        },
+        {
+          "sheet": "ember-dwarf-1.png",
+          "x": 0,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 5
+        },
+        {
+          "sheet": "ember-dwarf-1.png",
+          "x": 192,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 6
+        },
+        {
+          "sheet": "ember-dwarf-1.png",
+          "x": 384,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 7
+        },
+        {
+          "sheet": "ember-dwarf-1.png",
+          "x": 576,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 8
+        },
+        {
+          "sheet": "ember-dwarf-1.png",
+          "x": 768,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 9
+        }
+      ],
+      "loop": false,
+      "contactFrame": 4,
+      "contact": {
+        "x": 57.46,
+        "height": 62.37
+      }
+    },
+    "hook": {
+      "frames": [
+        {
+          "sheet": "ember-dwarf-1.png",
+          "x": 0,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 0
+        },
+        {
+          "sheet": "ember-dwarf-1.png",
+          "x": 192,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 1
+        },
+        {
+          "sheet": "ember-dwarf-1.png",
+          "x": 384,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 2
+        },
+        {
+          "sheet": "ember-dwarf-1.png",
+          "x": 576,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 3
+        },
+        {
+          "sheet": "ember-dwarf-1.png",
+          "x": 768,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 4
+        },
+        {
+          "sheet": "ember-dwarf-1.png",
+          "x": 0,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 5
+        },
+        {
+          "sheet": "ember-dwarf-1.png",
+          "x": 192,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 6
+        },
+        {
+          "sheet": "ember-dwarf-1.png",
+          "x": 384,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 7
+        },
+        {
+          "sheet": "ember-dwarf-1.png",
+          "x": 576,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 8
+        },
+        {
+          "sheet": "ember-dwarf-1.png",
+          "x": 768,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 9
+        }
+      ],
+      "loop": false,
+      "contactFrame": 4,
+      "contact": {
+        "x": 27.3,
+        "height": 42.92
+      }
+    },
+    "light-kick": {
+      "frames": [
+        {
+          "sheet": "ember-dwarf-2.png",
+          "x": 0,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 0
+        },
+        {
+          "sheet": "ember-dwarf-2.png",
+          "x": 192,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 1
+        },
+        {
+          "sheet": "ember-dwarf-2.png",
+          "x": 384,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 2
+        },
+        {
+          "sheet": "ember-dwarf-2.png",
+          "x": 576,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 3
+        },
+        {
+          "sheet": "ember-dwarf-2.png",
+          "x": 768,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 4
+        },
+        {
+          "sheet": "ember-dwarf-2.png",
+          "x": 0,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 5
+        },
+        {
+          "sheet": "ember-dwarf-2.png",
+          "x": 192,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 6
+        },
+        {
+          "sheet": "ember-dwarf-2.png",
+          "x": 384,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 7
+        },
+        {
+          "sheet": "ember-dwarf-2.png",
+          "x": 576,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 8
+        },
+        {
+          "sheet": "ember-dwarf-2.png",
+          "x": 768,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 9
+        }
+      ],
+      "loop": false,
+      "contactFrame": 4,
+      "contact": {
+        "x": 46.65,
+        "height": 21.46
+      }
+    },
+    "heavy-kick": {
+      "frames": [
+        {
+          "sheet": "ember-dwarf-2.png",
+          "x": 0,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 0
+        },
+        {
+          "sheet": "ember-dwarf-2.png",
+          "x": 192,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 1
+        },
+        {
+          "sheet": "ember-dwarf-2.png",
+          "x": 384,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 2
+        },
+        {
+          "sheet": "ember-dwarf-2.png",
+          "x": 576,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 3
+        },
+        {
+          "sheet": "ember-dwarf-2.png",
+          "x": 768,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 4
+        },
+        {
+          "sheet": "ember-dwarf-2.png",
+          "x": 0,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 5
+        },
+        {
+          "sheet": "ember-dwarf-2.png",
+          "x": 192,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 6
+        },
+        {
+          "sheet": "ember-dwarf-2.png",
+          "x": 384,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 7
+        },
+        {
+          "sheet": "ember-dwarf-2.png",
+          "x": 576,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 8
+        },
+        {
+          "sheet": "ember-dwarf-2.png",
+          "x": 768,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 9
+        }
+      ],
+      "loop": false,
+      "contactFrame": 4,
+      "contact": {
+        "x": 89.99,
+        "height": 42.96
+      }
+    },
+    "smoke": {
+      "frames": [
+        {
+          "sheet": "ember-dwarf-2.png",
+          "x": 0,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 0
+        },
+        {
+          "sheet": "ember-dwarf-2.png",
+          "x": 192,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 1
+        },
+        {
+          "sheet": "ember-dwarf-2.png",
+          "x": 384,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 2
+        },
+        {
+          "sheet": "ember-dwarf-2.png",
+          "x": 576,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 3
+        },
+        {
+          "sheet": "ember-dwarf-2.png",
+          "x": 768,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 4
+        },
+        {
+          "sheet": "ember-dwarf-3.png",
+          "x": 0,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 5
+        },
+        {
+          "sheet": "ember-dwarf-3.png",
+          "x": 192,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 6
+        },
+        {
+          "sheet": "ember-dwarf-3.png",
+          "x": 384,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 7
+        },
+        {
+          "sheet": "ember-dwarf-3.png",
+          "x": 576,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 8
+        },
+        {
+          "sheet": "ember-dwarf-3.png",
+          "x": 768,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 9
+        }
+      ],
+      "loop": false,
+      "contactFrame": 4,
+      "contact": {
+        "x": 21.56,
+        "height": 72.46
+      }
+    },
+    "molotov": {
+      "frames": [
+        {
+          "sheet": "ember-dwarf-3.png",
+          "x": 192,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 0
+        },
+        {
+          "sheet": "ember-dwarf-3.png",
+          "x": 384,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 1
+        },
+        {
+          "sheet": "ember-dwarf-3.png",
+          "x": 576,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 2
+        },
+        {
+          "sheet": "ember-dwarf-3.png",
+          "x": 768,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 3
+        },
+        {
+          "sheet": "ember-dwarf-3.png",
+          "x": 0,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 4
+        },
+        {
+          "sheet": "ember-dwarf-3.png",
+          "x": 192,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 5
+        },
+        {
+          "sheet": "ember-dwarf-3.png",
+          "x": 384,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 6
+        },
+        {
+          "sheet": "ember-dwarf-3.png",
+          "x": 576,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 7
+        },
+        {
+          "sheet": "ember-dwarf-3.png",
+          "x": 768,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 8
+        },
+        {
+          "sheet": "ember-dwarf-3.png",
+          "x": 0,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 9
+        }
+      ],
+      "loop": false,
+      "contactFrame": null,
+      "igniteFrame": 2,
+      "releaseFrame": 6,
+      "release": {
+        "x": 45.74,
+        "height": 90.27
+      },
+      "contact": {
+        "x": 45.74,
+        "height": 90.27
+      }
+    },
+    "crouch": {
+      "frames": [
+        {
+          "sheet": "ember-dwarf-4.png",
+          "x": 0,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 0
+        },
+        {
+          "sheet": "ember-dwarf-4.png",
+          "x": 192,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 1
+        },
+        {
+          "sheet": "ember-dwarf-4.png",
+          "x": 384,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 2
+        },
+        {
+          "sheet": "ember-dwarf-4.png",
+          "x": 576,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 3
+        },
+        {
+          "sheet": "ember-dwarf-4.png",
+          "x": 768,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 4
+        },
+        {
+          "sheet": "ember-dwarf-4.png",
+          "x": 0,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 5
+        },
+        {
+          "sheet": "ember-dwarf-4.png",
+          "x": 192,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 6
+        },
+        {
+          "sheet": "ember-dwarf-4.png",
+          "x": 384,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 7
+        },
+        {
+          "sheet": "ember-dwarf-4.png",
+          "x": 576,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 8
+        },
+        {
+          "sheet": "ember-dwarf-4.png",
+          "x": 768,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 9
+        }
+      ],
+      "loop": false,
+      "contactFrame": null
+    },
+    "block-high": {
+      "frames": [
+        {
+          "sheet": "ember-dwarf-4.png",
+          "x": 0,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 0
+        },
+        {
+          "sheet": "ember-dwarf-4.png",
+          "x": 192,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 1
+        },
+        {
+          "sheet": "ember-dwarf-4.png",
+          "x": 384,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 2
+        },
+        {
+          "sheet": "ember-dwarf-4.png",
+          "x": 576,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 3
+        },
+        {
+          "sheet": "ember-dwarf-4.png",
+          "x": 768,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 4
+        },
+        {
+          "sheet": "ember-dwarf-4.png",
+          "x": 0,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 5
+        },
+        {
+          "sheet": "ember-dwarf-4.png",
+          "x": 192,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 6
+        },
+        {
+          "sheet": "ember-dwarf-4.png",
+          "x": 384,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 7
+        },
+        {
+          "sheet": "ember-dwarf-4.png",
+          "x": 576,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 8
+        },
+        {
+          "sheet": "ember-dwarf-4.png",
+          "x": 768,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 9
+        }
+      ],
+      "loop": false,
+      "contactFrame": 3
+    },
+    "block-low": {
+      "frames": [
+        {
+          "sheet": "ember-dwarf-4.png",
+          "x": 0,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 0
+        },
+        {
+          "sheet": "ember-dwarf-4.png",
+          "x": 192,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 1
+        },
+        {
+          "sheet": "ember-dwarf-4.png",
+          "x": 384,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 2
+        },
+        {
+          "sheet": "ember-dwarf-4.png",
+          "x": 576,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 3
+        },
+        {
+          "sheet": "ember-dwarf-4.png",
+          "x": 768,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 4
+        },
+        {
+          "sheet": "ember-dwarf-5.png",
+          "x": 0,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 5
+        },
+        {
+          "sheet": "ember-dwarf-5.png",
+          "x": 192,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 6
+        },
+        {
+          "sheet": "ember-dwarf-5.png",
+          "x": 384,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 7
+        },
+        {
+          "sheet": "ember-dwarf-5.png",
+          "x": 576,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 8
+        },
+        {
+          "sheet": "ember-dwarf-5.png",
+          "x": 768,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 9
+        }
+      ],
+      "loop": false,
+      "contactFrame": 3
+    },
+    "jump": {
+      "frames": [
+        {
+          "sheet": "ember-dwarf-5.png",
+          "x": 0,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 0
+        },
+        {
+          "sheet": "ember-dwarf-5.png",
+          "x": 192,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 1
+        },
+        {
+          "sheet": "ember-dwarf-5.png",
+          "x": 384,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 2
+        },
+        {
+          "sheet": "ember-dwarf-5.png",
+          "x": 576,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 3
+        },
+        {
+          "sheet": "ember-dwarf-5.png",
+          "x": 768,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 4
+        },
+        {
+          "sheet": "ember-dwarf-5.png",
+          "x": 0,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 5
+        },
+        {
+          "sheet": "ember-dwarf-5.png",
+          "x": 192,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 6
+        },
+        {
+          "sheet": "ember-dwarf-5.png",
+          "x": 384,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 7
+        },
+        {
+          "sheet": "ember-dwarf-5.png",
+          "x": 576,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 8
+        },
+        {
+          "sheet": "ember-dwarf-5.png",
+          "x": 768,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 9
+        }
+      ],
+      "loop": false,
+      "contactFrame": null
+    },
+    "hit-body": {
+      "frames": [
+        {
+          "sheet": "ember-dwarf-5.png",
+          "x": 0,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 0
+        },
+        {
+          "sheet": "ember-dwarf-5.png",
+          "x": 192,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 1
+        },
+        {
+          "sheet": "ember-dwarf-5.png",
+          "x": 384,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 2
+        },
+        {
+          "sheet": "ember-dwarf-5.png",
+          "x": 576,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 3
+        },
+        {
+          "sheet": "ember-dwarf-5.png",
+          "x": 768,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 4
+        },
+        {
+          "sheet": "ember-dwarf-5.png",
+          "x": 0,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 5
+        },
+        {
+          "sheet": "ember-dwarf-5.png",
+          "x": 192,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 6
+        },
+        {
+          "sheet": "ember-dwarf-5.png",
+          "x": 384,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 7
+        },
+        {
+          "sheet": "ember-dwarf-5.png",
+          "x": 576,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 8
+        },
+        {
+          "sheet": "ember-dwarf-5.png",
+          "x": 768,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 9
+        }
+      ],
+      "loop": false,
+      "contactFrame": 0
+    },
+    "hit-head": {
+      "frames": [
+        {
+          "sheet": "ember-dwarf-6.png",
+          "x": 0,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 0
+        },
+        {
+          "sheet": "ember-dwarf-6.png",
+          "x": 192,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 1
+        },
+        {
+          "sheet": "ember-dwarf-6.png",
+          "x": 384,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 2
+        },
+        {
+          "sheet": "ember-dwarf-6.png",
+          "x": 576,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 3
+        },
+        {
+          "sheet": "ember-dwarf-6.png",
+          "x": 768,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 4
+        },
+        {
+          "sheet": "ember-dwarf-6.png",
+          "x": 0,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 5
+        },
+        {
+          "sheet": "ember-dwarf-6.png",
+          "x": 192,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 6
+        },
+        {
+          "sheet": "ember-dwarf-6.png",
+          "x": 384,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 7
+        },
+        {
+          "sheet": "ember-dwarf-6.png",
+          "x": 576,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 8
+        },
+        {
+          "sheet": "ember-dwarf-6.png",
+          "x": 768,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 9
+        }
+      ],
+      "loop": false,
+      "contactFrame": 0
+    },
+    "knockdown": {
+      "frames": [
+        {
+          "sheet": "ember-dwarf-6.png",
+          "x": 0,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 0
+        },
+        {
+          "sheet": "ember-dwarf-6.png",
+          "x": 192,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 1
+        },
+        {
+          "sheet": "ember-dwarf-6.png",
+          "x": 384,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 2
+        },
+        {
+          "sheet": "ember-dwarf-6.png",
+          "x": 576,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 3
+        },
+        {
+          "sheet": "ember-dwarf-6.png",
+          "x": 768,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 4
+        },
+        {
+          "sheet": "ember-dwarf-6.png",
+          "x": 0,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 5
+        },
+        {
+          "sheet": "ember-dwarf-6.png",
+          "x": 192,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 6
+        },
+        {
+          "sheet": "ember-dwarf-6.png",
+          "x": 384,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 7
+        },
+        {
+          "sheet": "ember-dwarf-6.png",
+          "x": 576,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 8
+        },
+        {
+          "sheet": "ember-dwarf-6.png",
+          "x": 768,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 9
+        }
+      ],
+      "loop": false,
+      "contactFrame": 0
+    },
+    "get-up": {
+      "frames": [
+        {
+          "sheet": "ember-dwarf-6.png",
+          "x": 0,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 0
+        },
+        {
+          "sheet": "ember-dwarf-6.png",
+          "x": 192,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 1
+        },
+        {
+          "sheet": "ember-dwarf-6.png",
+          "x": 384,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 2
+        },
+        {
+          "sheet": "ember-dwarf-6.png",
+          "x": 576,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 3
+        },
+        {
+          "sheet": "ember-dwarf-6.png",
+          "x": 768,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 4
+        },
+        {
+          "sheet": "ember-dwarf-7.png",
+          "x": 0,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 5
+        },
+        {
+          "sheet": "ember-dwarf-7.png",
+          "x": 192,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 6
+        },
+        {
+          "sheet": "ember-dwarf-7.png",
+          "x": 384,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 7
+        },
+        {
+          "sheet": "ember-dwarf-7.png",
+          "x": 576,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 8
+        },
+        {
+          "sheet": "ember-dwarf-7.png",
+          "x": 768,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 9
+        }
+      ],
+      "loop": false,
+      "contactFrame": null
+    },
+    "grab": {
+      "frames": [
+        {
+          "sheet": "ember-dwarf-7.png",
+          "x": 0,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 0,
+          "mirror": 1
+        },
+        {
+          "sheet": "ember-dwarf-7.png",
+          "x": 192,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 1,
+          "mirror": 1
+        },
+        {
+          "sheet": "ember-dwarf-7.png",
+          "x": 384,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 2,
+          "mirror": 1
+        },
+        {
+          "sheet": "ember-dwarf-7.png",
+          "x": 576,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 3,
+          "mirror": 1
+        },
+        {
+          "sheet": "ember-dwarf-7.png",
+          "x": 768,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 4,
+          "mirror": 1
+        },
+        {
+          "sheet": "ember-dwarf-7.png",
+          "x": 0,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 5,
+          "mirror": 1
+        },
+        {
+          "sheet": "ember-dwarf-7.png",
+          "x": 192,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 6,
+          "mirror": 1
+        },
+        {
+          "sheet": "ember-dwarf-7.png",
+          "x": 384,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 7,
+          "mirror": 1
+        },
+        {
+          "sheet": "ember-dwarf-7.png",
+          "x": 576,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 8,
+          "mirror": 1
+        },
+        {
+          "sheet": "ember-dwarf-7.png",
+          "x": 768,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 9,
+          "mirror": 1
+        }
+      ],
+      "loop": false,
+      "grips": [
+        {
+          "x": 29.73,
+          "height": 57.978
+        },
+        {
+          "x": 35.663,
+          "height": 64.719
+        },
+        {
+          "x": 39.438,
+          "height": 64.719
+        },
+        {
+          "x": 42.753,
+          "height": 67.416
+        },
+        {
+          "x": 38.865,
+          "height": 62.831
+        },
+        {
+          "x": 33.315,
+          "height": 57.708
+        },
+        {
+          "x": 30.157,
+          "height": 55.82
+        },
+        {
+          "x": 31.472,
+          "height": 54.899
+        },
+        {
+          "x": 32.742,
+          "height": 53.899
+        },
+        {
+          "x": 31.933,
+          "height": 53.169
+        }
+      ],
+      "contactFrame": 4
+    },
+    "throw": {
+      "frames": [
+        {
+          "sheet": "ember-dwarf-7.png",
+          "x": 0,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 0,
+          "mirror": 1
+        },
+        {
+          "sheet": "ember-dwarf-7.png",
+          "x": 192,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 1,
+          "mirror": 1
+        },
+        {
+          "sheet": "ember-dwarf-7.png",
+          "x": 384,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 2,
+          "mirror": 1
+        },
+        {
+          "sheet": "ember-dwarf-7.png",
+          "x": 576,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 3,
+          "mirror": 1
+        },
+        {
+          "sheet": "ember-dwarf-7.png",
+          "x": 768,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 4,
+          "mirror": 1
+        },
+        {
+          "sheet": "ember-dwarf-7.png",
+          "x": 0,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 5,
+          "mirror": 1
+        },
+        {
+          "sheet": "ember-dwarf-7.png",
+          "x": 192,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 6,
+          "mirror": 1
+        },
+        {
+          "sheet": "ember-dwarf-7.png",
+          "x": 384,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 7,
+          "mirror": 1
+        },
+        {
+          "sheet": "ember-dwarf-7.png",
+          "x": 576,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 8,
+          "mirror": 1
+        },
+        {
+          "sheet": "ember-dwarf-7.png",
+          "x": 768,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 9,
+          "mirror": -1
+        }
+      ],
+      "loop": false,
+      "grips": [
+        {
+          "x": 31.933,
+          "height": 53.169
+        },
+        {
+          "x": 36.753,
+          "height": 52.011
+        },
+        {
+          "x": 26.764,
+          "height": 81.742
+        },
+        {
+          "x": -7.596,
+          "height": 92.528
+        },
+        {
+          "x": -23.663,
+          "height": 86.36
+        },
+        {
+          "x": -44.213,
+          "height": 45.888
+        },
+        {
+          "x": -42.787,
+          "height": 30.483
+        },
+        {
+          "x": -39.213,
+          "height": 51.584
+        },
+        {
+          "x": -38.371,
+          "height": 56.472
+        },
+        {
+          "x": -36.135,
+          "height": 56.742
+        }
+      ],
+      "contactFrame": null
+    },
+    "pocket-furnace": {
+      "frames": [
+        {
+          "sheet": "ember-dwarf-8.png",
+          "x": 0,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 0
+        },
+        {
+          "sheet": "ember-dwarf-8.png",
+          "x": 192,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 1
+        },
+        {
+          "sheet": "ember-dwarf-8.png",
+          "x": 384,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 2
+        },
+        {
+          "sheet": "ember-dwarf-8.png",
+          "x": 576,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 3
+        },
+        {
+          "sheet": "ember-dwarf-8.png",
+          "x": 768,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 4
+        },
+        {
+          "sheet": "ember-dwarf-8.png",
+          "x": 0,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 5
+        },
+        {
+          "sheet": "ember-dwarf-8.png",
+          "x": 192,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 6
+        },
+        {
+          "sheet": "ember-dwarf-8.png",
+          "x": 384,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 7
+        },
+        {
+          "sheet": "ember-dwarf-8.png",
+          "x": 576,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 8
+        },
+        {
+          "sheet": "ember-dwarf-8.png",
+          "x": 768,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 9
+        }
+      ],
+      "loop": false,
+      "contactFrame": 5
+    },
+    "brawlers-call": {
+      "frames": [
+        {
+          "sheet": "ember-dwarf-8.png",
+          "x": 0,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 0
+        },
+        {
+          "sheet": "ember-dwarf-8.png",
+          "x": 192,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 1
+        },
+        {
+          "sheet": "ember-dwarf-8.png",
+          "x": 384,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 2
+        },
+        {
+          "sheet": "ember-dwarf-8.png",
+          "x": 576,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 3
+        },
+        {
+          "sheet": "ember-dwarf-8.png",
+          "x": 768,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 4
+        },
+        {
+          "sheet": "ember-dwarf-8.png",
+          "x": 0,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 5
+        },
+        {
+          "sheet": "ember-dwarf-8.png",
+          "x": 192,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 6
+        },
+        {
+          "sheet": "ember-dwarf-8.png",
+          "x": 384,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 7
+        },
+        {
+          "sheet": "ember-dwarf-8.png",
+          "x": 576,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 8
+        },
+        {
+          "sheet": "ember-dwarf-8.png",
+          "x": 768,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 9
+        }
+      ],
+      "loop": false,
+      "contactFrame": 4
+    },
+    "cinder-ram": {
+      "frames": [
+        {
+          "sheet": "ember-dwarf-8.png",
+          "x": 0,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 0
+        },
+        {
+          "sheet": "ember-dwarf-8.png",
+          "x": 192,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 1
+        },
+        {
+          "sheet": "ember-dwarf-8.png",
+          "x": 384,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 2
+        },
+        {
+          "sheet": "ember-dwarf-8.png",
+          "x": 576,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 3
+        },
+        {
+          "sheet": "ember-dwarf-8.png",
+          "x": 768,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 4
+        },
+        {
+          "sheet": "ember-dwarf-9.png",
+          "x": 0,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 5
+        },
+        {
+          "sheet": "ember-dwarf-9.png",
+          "x": 192,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 6
+        },
+        {
+          "sheet": "ember-dwarf-9.png",
+          "x": 384,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 7
+        },
+        {
+          "sheet": "ember-dwarf-9.png",
+          "x": 576,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 8
+        },
+        {
+          "sheet": "ember-dwarf-9.png",
+          "x": 768,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 9
+        }
+      ],
+      "loop": false,
+      "contactFrame": 4
+    },
+    "backdraft": {
+      "frames": [
+        {
+          "sheet": "ember-dwarf-9.png",
+          "x": 0,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 0
+        },
+        {
+          "sheet": "ember-dwarf-9.png",
+          "x": 192,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 1
+        },
+        {
+          "sheet": "ember-dwarf-9.png",
+          "x": 384,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 2
+        },
+        {
+          "sheet": "ember-dwarf-9.png",
+          "x": 576,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 3
+        },
+        {
+          "sheet": "ember-dwarf-9.png",
+          "x": 768,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 4
+        },
+        {
+          "sheet": "ember-dwarf-9.png",
+          "x": 0,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 5
+        },
+        {
+          "sheet": "ember-dwarf-9.png",
+          "x": 192,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 6
+        },
+        {
+          "sheet": "ember-dwarf-9.png",
+          "x": 384,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 7
+        },
+        {
+          "sheet": "ember-dwarf-9.png",
+          "x": 576,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 8
+        },
+        {
+          "sheet": "ember-dwarf-9.png",
+          "x": 768,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 9
+        }
+      ],
+      "loop": false,
+      "contactFrame": 4
+    },
+    "skybreaker": {
+      "frames": [
+        {
+          "sheet": "ember-dwarf-9.png",
+          "x": 0,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 0
+        },
+        {
+          "sheet": "ember-dwarf-9.png",
+          "x": 192,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 1
+        },
+        {
+          "sheet": "ember-dwarf-9.png",
+          "x": 384,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 2
+        },
+        {
+          "sheet": "ember-dwarf-9.png",
+          "x": 576,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 3
+        },
+        {
+          "sheet": "ember-dwarf-9.png",
+          "x": 768,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 4
+        },
+        {
+          "sheet": "ember-dwarf-9.png",
+          "x": 0,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 5
+        },
+        {
+          "sheet": "ember-dwarf-9.png",
+          "x": 192,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 6
+        },
+        {
+          "sheet": "ember-dwarf-9.png",
+          "x": 384,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 7
+        },
+        {
+          "sheet": "ember-dwarf-9.png",
+          "x": 576,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 8
+        },
+        {
+          "sheet": "ember-dwarf-9.png",
+          "x": 768,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 9
+        }
+      ],
+      "loop": false,
+      "contactFrame": 4
+    },
+    "air-punch": {
+      "frames": [
+        {
+          "sheet": "ember-dwarf-10.png",
+          "x": 0,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 0
+        },
+        {
+          "sheet": "ember-dwarf-10.png",
+          "x": 192,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 1
+        },
+        {
+          "sheet": "ember-dwarf-10.png",
+          "x": 384,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 2
+        },
+        {
+          "sheet": "ember-dwarf-10.png",
+          "x": 576,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 3
+        },
+        {
+          "sheet": "ember-dwarf-10.png",
+          "x": 768,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 4
+        },
+        {
+          "sheet": "ember-dwarf-10.png",
+          "x": 0,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 5
+        },
+        {
+          "sheet": "ember-dwarf-10.png",
+          "x": 192,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 6
+        },
+        {
+          "sheet": "ember-dwarf-10.png",
+          "x": 384,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 7
+        },
+        {
+          "sheet": "ember-dwarf-10.png",
+          "x": 576,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 8
+        },
+        {
+          "sheet": "ember-dwarf-10.png",
+          "x": 768,
+          "y": 192,
+          "w": 192,
+          "h": 192,
+          "pose": 9
+        }
+      ],
+      "loop": false,
+      "contactFrame": 4
+    },
+    "ground-finish": {
+      "frames": [
+        {
+          "sheet": "ember-dwarf-10.png",
+          "x": 0,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 0
+        },
+        {
+          "sheet": "ember-dwarf-10.png",
+          "x": 192,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 1
+        },
+        {
+          "sheet": "ember-dwarf-10.png",
+          "x": 384,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 2
+        },
+        {
+          "sheet": "ember-dwarf-10.png",
+          "x": 576,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 3
+        },
+        {
+          "sheet": "ember-dwarf-10.png",
+          "x": 768,
+          "y": 384,
+          "w": 192,
+          "h": 192,
+          "pose": 4
+        },
+        {
+          "sheet": "ember-dwarf-10.png",
+          "x": 0,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 5
+        },
+        {
+          "sheet": "ember-dwarf-10.png",
+          "x": 192,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 6
+        },
+        {
+          "sheet": "ember-dwarf-10.png",
+          "x": 384,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 7
+        },
+        {
+          "sheet": "ember-dwarf-10.png",
+          "x": 576,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 8
+        },
+        {
+          "sheet": "ember-dwarf-10.png",
+          "x": 768,
+          "y": 576,
+          "w": 192,
+          "h": 192,
+          "pose": 9
+        }
+      ],
+      "loop": false,
+      "contactFrame": 4
+    },
+    "front-slam": {
+      "frames": [
+        {
+          "sheet": "ember-dwarf-10.png",
+          "x": 0,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 0
+        },
+        {
+          "sheet": "ember-dwarf-10.png",
+          "x": 192,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 1
+        },
+        {
+          "sheet": "ember-dwarf-10.png",
+          "x": 384,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 2
+        },
+        {
+          "sheet": "ember-dwarf-10.png",
+          "x": 576,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 3
+        },
+        {
+          "sheet": "ember-dwarf-10.png",
+          "x": 768,
+          "y": 768,
+          "w": 192,
+          "h": 192,
+          "pose": 4
+        },
+        {
+          "sheet": "ember-dwarf-11.png",
+          "x": 0,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 5
+        },
+        {
+          "sheet": "ember-dwarf-11.png",
+          "x": 192,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 6
+        },
+        {
+          "sheet": "ember-dwarf-11.png",
+          "x": 384,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 7
+        },
+        {
+          "sheet": "ember-dwarf-11.png",
+          "x": 576,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 8
+        },
+        {
+          "sheet": "ember-dwarf-11.png",
+          "x": 768,
+          "y": 0,
+          "w": 192,
+          "h": 192,
+          "pose": 9
+        }
+      ],
+      "loop": false,
+      "contactFrame": 8
+    }
+  },
+  "smokeParticle": {
+    "sheet": "ember-dwarf-3.png",
+    "x": 0,
+    "y": 192,
+    "w": 192,
+    "h": 192
+  },
+  "counts": {
+    "characterFrames": 270,
+    "clips": 27,
+    "atlases": 12,
+    "runtimeBytes": 4609280,
+    "rgbaBytesNoMips": 50331648,
+    "cellSize": 192,
+    "loadedInBossRun": true
+  },
+  "molotovBottle": {
+    "sheet": "ember-dwarf-3.png",
+    "x": 192,
+    "y": 576,
+    "w": 192,
+    "h": 192,
+    "origin": {
+      "x": 96,
+      "y": 96
+    },
+    "height": 30
+  },
+  "molotovBurst": [
+    {
+      "sheet": "ember-dwarf-3.png",
+      "x": 384,
+      "y": 576,
+      "w": 192,
+      "h": 192,
+      "origin": {
+        "x": 96,
+        "y": 96
+      }
+    },
+    {
+      "sheet": "ember-dwarf-3.png",
+      "x": 576,
+      "y": 576,
+      "w": 192,
+      "h": 192,
+      "origin": {
+        "x": 96,
+        "y": 96
+      }
+    },
+    {
+      "sheet": "ember-dwarf-3.png",
+      "x": 768,
+      "y": 576,
+      "w": 192,
+      "h": 192,
+      "origin": {
+        "x": 96,
+        "y": 96
+      }
+    },
+    {
+      "sheet": "ember-dwarf-3.png",
+      "x": 0,
+      "y": 768,
+      "w": 192,
+      "h": 192,
+      "origin": {
+        "x": 96,
+        "y": 96
+      }
+    },
+    {
+      "sheet": "ember-dwarf-3.png",
+      "x": 192,
+      "y": 768,
+      "w": 192,
+      "h": 192,
+      "origin": {
+        "x": 96,
+        "y": 96
+      }
+    },
+    {
+      "sheet": "ember-dwarf-3.png",
+      "x": 384,
+      "y": 768,
+      "w": 192,
+      "h": 192,
+      "origin": {
+        "x": 96,
+        "y": 96
+      }
+    }
+  ],
+  "bodyFlame": [
+    {
+      "sheet": "ember-dwarf-3.png",
+      "x": 576,
+      "y": 768,
+      "w": 192,
+      "h": 192,
+      "origin": {
+        "x": 96,
+        "y": 119
+      }
+    },
+    {
+      "sheet": "ember-dwarf-3.png",
+      "x": 768,
+      "y": 768,
+      "w": 192,
+      "h": 192,
+      "origin": {
+        "x": 96,
+        "y": 119
+      }
+    }
+  ],
+  "effectRevision": "round-burn-v2",
+  "defenseRevision": "defense-v1",
+  "grappleRevision": "grapple-v1",
+  "integration": {
+    "version": "0.44.1",
+    "selection": "Tendai or Ember Dwarf; preserved through Retry and all three encounters",
+    "core": "vendor/ruwa/src/combat/runtime.ts",
+    "airAttacks": false,
+    "aerialChain": true,
+    "hypeVariants": false,
+    "pocketFurnace": true
+  },
+  "pocketFurnaceRevision": "v1-side-tuck",
+  "specialChainRevision": "v2",
+  "aerialRevision": "v1",
+  "frontSlamRevision": "v1"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "decentra-fighter-ii-scene",
+  "version": "0.70.0",
+  "private": true,
+  "scripts": {
+    "build": "node tools/sdk.cjs build --production --skip-install",
+    "start": "node tools/sdk.cjs start --skip-build --skip-install --no-watch --port 8041"
+  },
+  "devDependencies": {
+    "@dcl/js-runtime": "7.35.0",
+    "@dcl/sdk": "7.35.0"
+  },
+  "license": "SEE LICENSE IN ../LICENSE"
+}

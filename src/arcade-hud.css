@@ -1,0 +1,17 @@
+.arcade-badge{display:block;aspect-ratio:2/1;background-repeat:no-repeat;background-size:200% 400%;pointer-events:none;flex-shrink:0}
+.arcade-badge[hidden]{display:none}
+#viewport #fight-ending{width:min(440px,64%);left:50%;transform:translateX(-50%);top:2%;padding:0;background:none;border:0;line-height:1.3;filter:drop-shadow(0 4px 5px #080611b0)}
+#viewport #fight-ending .arcade-badge{width:100%}
+#viewport #fight-ending .announcement-detail{display:block;font-size:clamp(12px,1.4vw,18px);padding:8px 14px;color:#fff4d8;background:url('/art/fighter-select-v1/panel.png') center/100% 100%;text-shadow:0 2px 2px #000}
+#throne-fight-panel button,.theater-wayfinding{border:0;border-radius:0;background:transparent url('/art/fighter-select-v1/button.png') center/100% 100%;color:#fff4d8}
+#throne-fight-panel #start-throne-fight{background-image:url('/art/fighter-select-v1/button-active.png');color:#201429;font-weight:800}
+#throne-fight-panel button:focus-visible{outline:3px solid #7cfff0;outline-offset:2px}
+#throne-fight-panel button:disabled{opacity:.45;cursor:wait}
+#throne-fight-panel button:not(:disabled):hover{filter:brightness(1.2)}
+#duel-hype{background:transparent url('/art/fighter-select-v1/panel.png') center/100% 100%!important;border:0!important;padding:12px!important}
+#duel-hype .arcade-badge{width:min(210px,100%);margin:0 auto}
+#duel-countdown{background:url('/art/fighter-select-v1/key.png') center/100% 100%;text-align:center;padding:12px 6px}
+#full-move-guide{background:url('/art/fighter-select-v1/panel.png') center/100% 100%;border:0;padding:12px}
+#dwarf-chain-cue kbd,#grapple-escape kbd{background:transparent url('/art/fighter-select-v1/key.png') center/100% 100%!important;border:0!important;border-radius:0!important;color:#fff8e9!important;box-shadow:none!important;min-height:48px}
+#grapple-escape .arcade-badge{width:min(330px,65%)}
+@media(max-width:800px){#viewport #fight-ending{width:min(330px,64%)}#viewport #fight-ending .announcement-detail{font-size:12px;padding:6px}}

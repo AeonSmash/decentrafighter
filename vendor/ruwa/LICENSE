@@ -1,0 +1,37 @@
+Bounded Decentra Fighter distribution — 29 November 2026
+
+The owner licenses the software code actually distributed in this folder's
+src/, data/ and tests/ under ../../LICENSE-CODE (MIT), excluding creative
+content as described in ../../LICENSE and ../../LICENSE-CONTENT. This grant
+does not apply to the upstream Ruwa repository or its other material.
+
+Original artwork, audio, narrative, character and Aeonic Framework content
+remain reserved. Third-party licenses remain unchanged.
+
+The original upstream notice is retained below for provenance. Its prohibition
+on use of code is superseded ONLY for the bounded software copy licensed above.
+
+--- Original upstream notice ---
+Copyright (c) 2026 AeonSmash. All rights reserved.
+
+Ruwa '94 is proprietary software. Except as expressly permitted by applicable
+law or by a separate written agreement with AeonSmash, no permission is granted
+to use, copy, modify, distribute, sublicense, sell, or create derivative works
+from this repository's original source code or creative content.
+
+Creative content includes original game design documents, story, dialogue,
+characters, artwork, animations, sound recordings, music, names, logos, and
+branding, to the extent rights in that content are owned by AeonSmash.
+
+Players may access and play a version made available by AeonSmash through its
+authorized website, subject to any applicable player terms. This permission
+does not grant a license to redistribute the game or its assets.
+
+Third-party software and content remain governed by their respective licenses
+and terms. This notice does not restrict rights granted by those licenses.
+See THIRD_PARTY_NOTICES.md and the licenses distributed with dependencies.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. TO THE EXTENT PERMITTED BY LAW,
+AEONSMASH IS NOT LIABLE FOR CLAIMS OR DAMAGES ARISING FROM USE OF THE SOFTWARE.

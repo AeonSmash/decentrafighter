@@ -1,0 +1,3219 @@
+{
+  "revision": "chrono-unified-v3",
+  "cell": 192,
+  "root": [
+    96,
+    168
+  ],
+  "pixelDensity": 2,
+  "worldScale": 0.8432835820895522,
+  "referenceHeight": 113,
+  "clips": {
+    "idle": [
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 0,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 464,
+        "y": 708,
+        "w": 156,
+        "h": 236,
+        "pose": 1,
+        "rootX": 77.616622,
+        "rootY": 230.605898
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 0,
+        "y": 237,
+        "w": 157,
+        "h": 237,
+        "pose": 2,
+        "rootX": 78.22252,
+        "rootY": 231.817694
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 306,
+        "y": 708,
+        "w": 158,
+        "h": 236,
+        "pose": 3,
+        "rootX": 78.828418,
+        "rootY": 230.605898
+      },
+      {
+        "sheet": "chrono-unified-4.png",
+        "x": 161,
+        "y": 468,
+        "w": 156,
+        "h": 234,
+        "pose": 4,
+        "rootX": 78.525469,
+        "rootY": 228.788204
+      },
+      {
+        "sheet": "chrono-unified-3.png",
+        "x": 321,
+        "y": 470,
+        "w": 155,
+        "h": 235,
+        "pose": 5,
+        "rootX": 77.919571,
+        "rootY": 230.605898
+      },
+      {
+        "sheet": "chrono-unified-3.png",
+        "x": 168,
+        "y": 235,
+        "w": 156,
+        "h": 235,
+        "pose": 6,
+        "rootX": 77.919571,
+        "rootY": 230.0
+      },
+      {
+        "sheet": "chrono-unified-3.png",
+        "x": 164,
+        "y": 470,
+        "w": 157,
+        "h": 235,
+        "pose": 7,
+        "rootX": 78.22252,
+        "rootY": 230.0
+      },
+      {
+        "sheet": "chrono-unified-3.png",
+        "x": 0,
+        "y": 705,
+        "w": 158,
+        "h": 235,
+        "pose": 8,
+        "rootX": 78.828418,
+        "rootY": 230.0
+      },
+      {
+        "sheet": "chrono-unified-3.png",
+        "x": 158,
+        "y": 705,
+        "w": 158,
+        "h": 235,
+        "pose": 9,
+        "rootX": 79.131367,
+        "rootY": 230.0
+      }
+    ],
+    "advance": [
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 0,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 154,
+        "y": 711,
+        "w": 152,
+        "h": 237,
+        "pose": 1,
+        "rootX": 75.881402,
+        "rootY": 231.827493
+      },
+      {
+        "sheet": "chrono-unified-0.png",
+        "x": 712,
+        "y": 238,
+        "w": 181,
+        "h": 237,
+        "pose": 2,
+        "rootX": 71.617251,
+        "rootY": 231.827493
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 284,
+        "y": 236,
+        "w": 170,
+        "h": 236,
+        "pose": 3,
+        "rootX": 81.059299,
+        "rootY": 231.218329
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 338,
+        "y": 0,
+        "w": 169,
+        "h": 236,
+        "pose": 4,
+        "rootX": 85.628032,
+        "rootY": 230.609164
+      },
+      {
+        "sheet": "chrono-unified-3.png",
+        "x": 169,
+        "y": 0,
+        "w": 156,
+        "h": 235,
+        "pose": 5,
+        "rootX": 80.450135,
+        "rootY": 230.609164
+      },
+      {
+        "sheet": "chrono-unified-2.png",
+        "x": 142,
+        "y": 708,
+        "w": 139,
+        "h": 236,
+        "pose": 6,
+        "rootX": 106.03504,
+        "rootY": 231.218329
+      },
+      {
+        "sheet": "chrono-unified-2.png",
+        "x": 148,
+        "y": 472,
+        "w": 130,
+        "h": 236,
+        "pose": 7,
+        "rootX": 64.307278,
+        "rootY": 231.218329
+      },
+      {
+        "sheet": "chrono-unified-0.png",
+        "x": 721,
+        "y": 0,
+        "w": 151,
+        "h": 238,
+        "pose": 8,
+        "rootX": 75.881402,
+        "rootY": 232.436658
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 9,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      }
+    ],
+    "retreat": [
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 0,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      },
+      {
+        "sheet": "chrono-unified-4.png",
+        "x": 204,
+        "y": 0,
+        "w": 153,
+        "h": 234,
+        "pose": 1,
+        "rootX": 77.345646,
+        "rootY": 228.807388
+      },
+      {
+        "sheet": "chrono-unified-5.png",
+        "x": 282,
+        "y": 0,
+        "w": 155,
+        "h": 232,
+        "pose": 2,
+        "rootX": 125.348285,
+        "rootY": 227.01847
+      },
+      {
+        "sheet": "chrono-unified-5.png",
+        "x": 437,
+        "y": 0,
+        "w": 155,
+        "h": 232,
+        "pose": 3,
+        "rootX": 78.538259,
+        "rootY": 227.01847
+      },
+      {
+        "sheet": "chrono-unified-2.png",
+        "x": 0,
+        "y": 708,
+        "w": 142,
+        "h": 236,
+        "pose": 4,
+        "rootX": 72.277045,
+        "rootY": 231.192612
+      },
+      {
+        "sheet": "chrono-unified-0.png",
+        "x": 438,
+        "y": 715,
+        "w": 143,
+        "h": 238,
+        "pose": 5,
+        "rootX": 74.065963,
+        "rootY": 232.385224
+      },
+      {
+        "sheet": "chrono-unified-2.png",
+        "x": 410,
+        "y": 236,
+        "w": 122,
+        "h": 236,
+        "pose": 6,
+        "rootX": 28.448549,
+        "rootY": 230.596306
+      },
+      {
+        "sheet": "chrono-unified-2.png",
+        "x": 286,
+        "y": 236,
+        "w": 124,
+        "h": 236,
+        "pose": 7,
+        "rootX": 64.823219,
+        "rootY": 230.596306
+      },
+      {
+        "sheet": "chrono-unified-3.png",
+        "x": 775,
+        "y": 0,
+        "w": 146,
+        "h": 235,
+        "pose": 8,
+        "rootX": 76.74934,
+        "rootY": 230.0
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 9,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      }
+    ],
+    "crouch": [
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 0,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      },
+      {
+        "sheet": "chrono-unified-2.png",
+        "x": 409,
+        "y": 708,
+        "w": 120,
+        "h": 236,
+        "pose": 1,
+        "rootX": 62.105943,
+        "rootY": 231.167959
+      },
+      {
+        "sheet": "chrono-unified-6.png",
+        "x": 0,
+        "y": 678,
+        "w": 121,
+        "h": 227,
+        "pose": 2,
+        "rootX": 61.813953,
+        "rootY": 221.824289
+      },
+      {
+        "sheet": "chrono-unified-6.png",
+        "x": 848,
+        "y": 663,
+        "w": 123,
+        "h": 217,
+        "pose": 3,
+        "rootX": 61.521964,
+        "rootY": 211.896641
+      },
+      {
+        "sheet": "chrono-unified-7.png",
+        "x": 153,
+        "y": 476,
+        "w": 129,
+        "h": 207,
+        "pose": 4,
+        "rootX": 59.770026,
+        "rootY": 201.968992
+      },
+      {
+        "sheet": "chrono-unified-7.png",
+        "x": 289,
+        "y": 475,
+        "w": 129,
+        "h": 208,
+        "pose": 5,
+        "rootX": 62.397933,
+        "rootY": 203.136951
+      },
+      {
+        "sheet": "chrono-unified-7.png",
+        "x": 720,
+        "y": 425,
+        "w": 132,
+        "h": 200,
+        "pose": 6,
+        "rootX": 62.689922,
+        "rootY": 194.377261
+      },
+      {
+        "sheet": "chrono-unified-8.png",
+        "x": 0,
+        "y": 755,
+        "w": 132,
+        "h": 190,
+        "pose": 7,
+        "rootX": 63.273902,
+        "rootY": 184.449612
+      },
+      {
+        "sheet": "chrono-unified-8.png",
+        "x": 314,
+        "y": 331,
+        "w": 133,
+        "h": 180,
+        "pose": 8,
+        "rootX": 61.813953,
+        "rootY": 175.105943
+      },
+      {
+        "sheet": "chrono-unified-9.png",
+        "x": 288,
+        "y": 688,
+        "w": 135,
+        "h": 170,
+        "pose": 9,
+        "rootX": 62.105943,
+        "rootY": 165.178295
+      }
+    ],
+    "block-high": [
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 0,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 155,
+        "y": 474,
+        "w": 148,
+        "h": 237,
+        "pose": 1,
+        "rootX": 74.127371,
+        "rootY": 231.837398
+      },
+      {
+        "sheet": "chrono-unified-4.png",
+        "x": 357,
+        "y": 0,
+        "w": 149,
+        "h": 234,
+        "pose": 2,
+        "rootX": 75.352304,
+        "rootY": 228.775068
+      },
+      {
+        "sheet": "chrono-unified-6.png",
+        "x": 121,
+        "y": 678,
+        "w": 151,
+        "h": 226,
+        "pose": 3,
+        "rootX": 75.96477,
+        "rootY": 220.813008
+      },
+      {
+        "sheet": "chrono-unified-7.png",
+        "x": 0,
+        "y": 219,
+        "w": 153,
+        "h": 214,
+        "pose": 4,
+        "rootX": 76.883469,
+        "rootY": 208.563686
+      },
+      {
+        "sheet": "chrono-unified-6.png",
+        "x": 484,
+        "y": 225,
+        "w": 151,
+        "h": 224,
+        "pose": 5,
+        "rootX": 76.271003,
+        "rootY": 218.97561
+      },
+      {
+        "sheet": "chrono-unified-5.png",
+        "x": 0,
+        "y": 0,
+        "w": 152,
+        "h": 233,
+        "pose": 6,
+        "rootX": 77.495935,
+        "rootY": 228.775068
+      },
+      {
+        "sheet": "chrono-unified-3.png",
+        "x": 316,
+        "y": 705,
+        "w": 156,
+        "h": 235,
+        "pose": 7,
+        "rootX": 80.252033,
+        "rootY": 230.0
+      },
+      {
+        "sheet": "chrono-unified-4.png",
+        "x": 164,
+        "y": 234,
+        "w": 156,
+        "h": 234,
+        "pose": 8,
+        "rootX": 79.639566,
+        "rootY": 229.387534
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 9,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      }
+    ],
+    "block-low": [
+      {
+        "sheet": "chrono-unified-9.png",
+        "x": 288,
+        "y": 688,
+        "w": 135,
+        "h": 170,
+        "pose": 0,
+        "rootX": 62.105943,
+        "rootY": 165.178295
+      },
+      {
+        "sheet": "chrono-unified-8.png",
+        "x": 0,
+        "y": 565,
+        "w": 151,
+        "h": 190,
+        "pose": 1,
+        "rootX": 75.661351,
+        "rootY": 184.711233
+      },
+      {
+        "sheet": "chrono-unified-8.png",
+        "x": 151,
+        "y": 565,
+        "w": 151,
+        "h": 187,
+        "pose": 2,
+        "rootX": 75.421681,
+        "rootY": 181.835192
+      },
+      {
+        "sheet": "chrono-unified-8.png",
+        "x": 278,
+        "y": 752,
+        "w": 151,
+        "h": 183,
+        "pose": 3,
+        "rootX": 75.421681,
+        "rootY": 178.479811
+      },
+      {
+        "sheet": "chrono-unified-8.png",
+        "x": 454,
+        "y": 0,
+        "w": 153,
+        "h": 177,
+        "pose": 4,
+        "rootX": 76.140691,
+        "rootY": 172.24839
+      },
+      {
+        "sheet": "chrono-unified-8.png",
+        "x": 302,
+        "y": 555,
+        "w": 151,
+        "h": 182,
+        "pose": 5,
+        "rootX": 75.661351,
+        "rootY": 177.041791
+      },
+      {
+        "sheet": "chrono-unified-8.png",
+        "x": 303,
+        "y": 147,
+        "w": 151,
+        "h": 184,
+        "pose": 6,
+        "rootX": 75.661351,
+        "rootY": 179.438492
+      },
+      {
+        "sheet": "chrono-unified-8.png",
+        "x": 164,
+        "y": 368,
+        "w": 150,
+        "h": 187,
+        "pose": 7,
+        "rootX": 75.182011,
+        "rootY": 182.314533
+      },
+      {
+        "sheet": "chrono-unified-8.png",
+        "x": 152,
+        "y": 177,
+        "w": 151,
+        "h": 191,
+        "pose": 8,
+        "rootX": 75.661351,
+        "rootY": 185.669914
+      },
+      {
+        "sheet": "chrono-unified-9.png",
+        "x": 288,
+        "y": 688,
+        "w": 135,
+        "h": 170,
+        "pose": 9,
+        "rootX": 62.105943,
+        "rootY": 165.178295
+      }
+    ],
+    "jump": [
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 0,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      },
+      {
+        "sheet": "chrono-unified-7.png",
+        "x": 404,
+        "y": 0,
+        "w": 134,
+        "h": 216,
+        "pose": 1,
+        "rootX": 65.693593,
+        "rootY": 211.114206
+      },
+      {
+        "sheet": "chrono-unified-5.png",
+        "x": 885,
+        "y": 230,
+        "w": 124,
+        "h": 229,
+        "pose": 2,
+        "rootX": 55.935933,
+        "rootY": 223.704735
+      },
+      {
+        "sheet": "chrono-unified-6.png",
+        "x": 672,
+        "y": 447,
+        "w": 114,
+        "h": 209,
+        "pose": 3,
+        "rootX": 57.194986,
+        "rootY": 231.259053
+      },
+      {
+        "sheet": "chrono-unified-8.png",
+        "x": 447,
+        "y": 331,
+        "w": 113,
+        "h": 180,
+        "pose": 4,
+        "rootX": 56.56546,
+        "rootY": 231.259053
+      },
+      {
+        "sheet": "chrono-unified-2.png",
+        "x": 912,
+        "y": 235,
+        "w": 110,
+        "h": 214,
+        "pose": 5,
+        "rootX": 54.991643,
+        "rootY": 231.259053
+      },
+      {
+        "sheet": "chrono-unified-5.png",
+        "x": 271,
+        "y": 466,
+        "w": 110,
+        "h": 233,
+        "pose": 6,
+        "rootX": 54.991643,
+        "rootY": 231.259053
+      },
+      {
+        "sheet": "chrono-unified-5.png",
+        "x": 595,
+        "y": 232,
+        "w": 116,
+        "h": 231,
+        "pose": 7,
+        "rootX": 63.490251,
+        "rootY": 225.593315
+      },
+      {
+        "sheet": "chrono-unified-6.png",
+        "x": 401,
+        "y": 674,
+        "w": 117,
+        "h": 224,
+        "pose": 8,
+        "rootX": 59.398329,
+        "rootY": 218.668524
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 9,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      }
+    ],
+    "hit-body": [
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 0,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      },
+      {
+        "sheet": "chrono-unified-4.png",
+        "x": 819,
+        "y": 699,
+        "w": 154,
+        "h": 233,
+        "pose": 1,
+        "rootX": 77.206989,
+        "rootY": 227.569892
+      },
+      {
+        "sheet": "chrono-unified-6.png",
+        "x": 635,
+        "y": 224,
+        "w": 154,
+        "h": 223,
+        "pose": 2,
+        "rootX": 77.206989,
+        "rootY": 217.849462
+      },
+      {
+        "sheet": "chrono-unified-7.png",
+        "x": 0,
+        "y": 433,
+        "w": 153,
+        "h": 209,
+        "pose": 3,
+        "rootX": 76.295699,
+        "rootY": 203.876344
+      },
+      {
+        "sheet": "chrono-unified-8.png",
+        "x": 0,
+        "y": 177,
+        "w": 152,
+        "h": 195,
+        "pose": 4,
+        "rootX": 75.991935,
+        "rootY": 189.903226
+      },
+      {
+        "sheet": "chrono-unified-7.png",
+        "x": 660,
+        "y": 213,
+        "w": 153,
+        "h": 212,
+        "pose": 5,
+        "rootX": 76.903226,
+        "rootY": 206.913978
+      },
+      {
+        "sheet": "chrono-unified-6.png",
+        "x": 816,
+        "y": 222,
+        "w": 154,
+        "h": 221,
+        "pose": 6,
+        "rootX": 77.206989,
+        "rootY": 216.634409
+      },
+      {
+        "sheet": "chrono-unified-5.png",
+        "x": 870,
+        "y": 462,
+        "w": 154,
+        "h": 229,
+        "pose": 7,
+        "rootX": 77.510753,
+        "rootY": 223.924731
+      },
+      {
+        "sheet": "chrono-unified-4.png",
+        "x": 317,
+        "y": 468,
+        "w": 155,
+        "h": 234,
+        "pose": 8,
+        "rootX": 77.510753,
+        "rootY": 228.784946
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 9,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      }
+    ],
+    "hit-head": [
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 0,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      },
+      {
+        "sheet": "chrono-unified-3.png",
+        "x": 324,
+        "y": 235,
+        "w": 153,
+        "h": 235,
+        "pose": 1,
+        "rootX": 76.381081,
+        "rootY": 230.610811
+      },
+      {
+        "sheet": "chrono-unified-5.png",
+        "x": 381,
+        "y": 465,
+        "w": 152,
+        "h": 232,
+        "pose": 2,
+        "rootX": 75.77027,
+        "rootY": 227.556757
+      },
+      {
+        "sheet": "chrono-unified-5.png",
+        "x": 0,
+        "y": 233,
+        "w": 152,
+        "h": 233,
+        "pose": 3,
+        "rootX": 76.381081,
+        "rootY": 228.167568
+      },
+      {
+        "sheet": "chrono-unified-5.png",
+        "x": 443,
+        "y": 232,
+        "w": 152,
+        "h": 232,
+        "pose": 4,
+        "rootX": 75.464865,
+        "rootY": 226.945946
+      },
+      {
+        "sheet": "chrono-unified-5.png",
+        "x": 0,
+        "y": 466,
+        "w": 152,
+        "h": 233,
+        "pose": 5,
+        "rootX": 76.075676,
+        "rootY": 227.556757
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 620,
+        "y": 708,
+        "w": 152,
+        "h": 236,
+        "pose": 6,
+        "rootX": 76.075676,
+        "rootY": 230.610811
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 670,
+        "y": 0,
+        "w": 154,
+        "h": 236,
+        "pose": 7,
+        "rootX": 77.297297,
+        "rootY": 231.221622
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 0,
+        "y": 711,
+        "w": 154,
+        "h": 237,
+        "pose": 8,
+        "rootX": 76.686486,
+        "rootY": 231.832432
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 9,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      }
+    ],
+    "knockdown": [
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 0,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      },
+      {
+        "sheet": "chrono-unified-5.png",
+        "x": 592,
+        "y": 0,
+        "w": 138,
+        "h": 232,
+        "pose": 1,
+        "rootX": 68.939241,
+        "rootY": 227.139241
+      },
+      {
+        "sheet": "chrono-unified-6.png",
+        "x": 518,
+        "y": 672,
+        "w": 137,
+        "h": 220,
+        "pose": 2,
+        "rootX": 68.367089,
+        "rootY": 215.124051
+      },
+      {
+        "sheet": "chrono-unified-7.png",
+        "x": 459,
+        "y": 402,
+        "w": 166,
+        "h": 208,
+        "pose": 3,
+        "rootX": 83.529114,
+        "rootY": 203.108861
+      },
+      {
+        "sheet": "chrono-unified-7.png",
+        "x": 538,
+        "y": 0,
+        "w": 215,
+        "h": 189,
+        "pose": 4,
+        "rootX": 107.273418,
+        "rootY": 184.8
+      },
+      {
+        "sheet": "chrono-unified-7.png",
+        "x": 187,
+        "y": 0,
+        "w": 217,
+        "h": 167,
+        "pose": 5,
+        "rootX": 108.417722,
+        "rootY": 161.913924
+      },
+      {
+        "sheet": "chrono-unified-6.png",
+        "x": 518,
+        "y": 892,
+        "w": 209,
+        "h": 128,
+        "pose": 6,
+        "rootX": 104.412658,
+        "rootY": 123.007595
+      },
+      {
+        "sheet": "chrono-unified-6.png",
+        "x": 0,
+        "y": 905,
+        "w": 212,
+        "h": 106,
+        "pose": 7,
+        "rootX": 105.843038,
+        "rootY": 101.265823
+      },
+      {
+        "sheet": "chrono-unified-7.png",
+        "x": 187,
+        "y": 167,
+        "w": 216,
+        "h": 97,
+        "pose": 8,
+        "rootX": 108.131646,
+        "rootY": 92.111392
+      },
+      {
+        "sheet": "chrono-unified-0.png",
+        "x": 159,
+        "y": 927,
+        "w": 236,
+        "h": 96,
+        "pose": 9,
+        "rootX": 117.858228,
+        "rootY": 90.394937
+      }
+    ],
+    "get-up": [
+      {
+        "sheet": "chrono-unified-0.png",
+        "x": 159,
+        "y": 927,
+        "w": 236,
+        "h": 96,
+        "pose": 0,
+        "rootX": 117.858228,
+        "rootY": 90.394937
+      },
+      {
+        "sheet": "chrono-unified-7.png",
+        "x": 0,
+        "y": 835,
+        "w": 204,
+        "h": 126,
+        "pose": 1,
+        "rootX": 102.138958,
+        "rootY": 121.205955
+      },
+      {
+        "sheet": "chrono-unified-6.png",
+        "x": 727,
+        "y": 891,
+        "w": 203,
+        "h": 130,
+        "pose": 2,
+        "rootX": 101.578164,
+        "rootY": 124.57072
+      },
+      {
+        "sheet": "chrono-unified-8.png",
+        "x": 197,
+        "y": 0,
+        "w": 187,
+        "h": 147,
+        "pose": 3,
+        "rootX": 93.44665,
+        "rootY": 141.394541
+      },
+      {
+        "sheet": "chrono-unified-7.png",
+        "x": 0,
+        "y": 683,
+        "w": 206,
+        "h": 152,
+        "pose": 4,
+        "rootX": 102.980149,
+        "rootY": 147.002481
+      },
+      {
+        "sheet": "chrono-unified-8.png",
+        "x": 0,
+        "y": 0,
+        "w": 197,
+        "h": 177,
+        "pose": 5,
+        "rootX": 98.493797,
+        "rootY": 171.677419
+      },
+      {
+        "sheet": "chrono-unified-7.png",
+        "x": 526,
+        "y": 610,
+        "w": 162,
+        "h": 202,
+        "pose": 6,
+        "rootX": 80.828784,
+        "rootY": 196.913151
+      },
+      {
+        "sheet": "chrono-unified-6.png",
+        "x": 335,
+        "y": 225,
+        "w": 149,
+        "h": 225,
+        "pose": 7,
+        "rootX": 74.099256,
+        "rootY": 220.466501
+      },
+      {
+        "sheet": "chrono-unified-5.png",
+        "x": 690,
+        "y": 693,
+        "w": 157,
+        "h": 230,
+        "pose": 8,
+        "rootX": 78.585608,
+        "rootY": 224.952854
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 9,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      }
+    ],
+    "jab": [
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 0,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      },
+      {
+        "sheet": "chrono-unified-3.png",
+        "x": 476,
+        "y": 470,
+        "w": 149,
+        "h": 235,
+        "pose": 1,
+        "rootX": 82.125694,
+        "rootY": 230.62259
+      },
+      {
+        "sheet": "chrono-unified-4.png",
+        "x": 320,
+        "y": 234,
+        "w": 150,
+        "h": 234,
+        "pose": 2,
+        "rootX": 83.059578,
+        "rootY": 229.37741
+      },
+      {
+        "sheet": "chrono-unified-4.png",
+        "x": 0,
+        "y": 468,
+        "w": 161,
+        "h": 234,
+        "pose": 3,
+        "rootX": 83.370873,
+        "rootY": 229.37741
+      },
+      {
+        "sheet": "chrono-unified-2.png",
+        "x": 533,
+        "y": 0,
+        "w": 194,
+        "h": 235,
+        "pose": 4,
+        "rootX": 83.370873,
+        "rootY": 230.0
+      },
+      {
+        "sheet": "chrono-unified-0.png",
+        "x": 791,
+        "y": 712,
+        "w": 169,
+        "h": 237,
+        "pose": 5,
+        "rootX": 82.748283,
+        "rootY": 231.867769
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 775,
+        "y": 472,
+        "w": 150,
+        "h": 236,
+        "pose": 6,
+        "rootX": 83.059578,
+        "rootY": 231.245179
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 624,
+        "y": 472,
+        "w": 151,
+        "h": 236,
+        "pose": 7,
+        "rootX": 83.682168,
+        "rootY": 231.245179
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 771,
+        "y": 236,
+        "w": 151,
+        "h": 236,
+        "pose": 8,
+        "rootX": 84.304757,
+        "rootY": 231.245179
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 9,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      }
+    ],
+    "cross": [
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 0,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      },
+      {
+        "sheet": "chrono-unified-2.png",
+        "x": 0,
+        "y": 236,
+        "w": 148,
+        "h": 236,
+        "pose": 1,
+        "rootX": 81.686367,
+        "rootY": 231.215054
+      },
+      {
+        "sheet": "chrono-unified-4.png",
+        "x": 0,
+        "y": 702,
+        "w": 159,
+        "h": 234,
+        "pose": 2,
+        "rootX": 91.71056,
+        "rootY": 229.392473
+      },
+      {
+        "sheet": "chrono-unified-4.png",
+        "x": 0,
+        "y": 234,
+        "w": 164,
+        "h": 234,
+        "pose": 3,
+        "rootX": 95.963248,
+        "rootY": 229.392473
+      },
+      {
+        "sheet": "chrono-unified-4.png",
+        "x": 0,
+        "y": 0,
+        "w": 204,
+        "h": 234,
+        "pose": 4,
+        "rootX": 102.038517,
+        "rootY": 229.392473
+      },
+      {
+        "sheet": "chrono-unified-3.png",
+        "x": 0,
+        "y": 0,
+        "w": 169,
+        "h": 235,
+        "pose": 5,
+        "rootX": 100.5197,
+        "rootY": 229.392473
+      },
+      {
+        "sheet": "chrono-unified-4.png",
+        "x": 159,
+        "y": 702,
+        "w": 159,
+        "h": 234,
+        "pose": 6,
+        "rootX": 92.62185,
+        "rootY": 228.784946
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 0,
+        "y": 474,
+        "w": 155,
+        "h": 237,
+        "pose": 7,
+        "rootX": 87.761635,
+        "rootY": 231.822581
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 468,
+        "y": 472,
+        "w": 156,
+        "h": 236,
+        "pose": 8,
+        "rootX": 88.976689,
+        "rootY": 231.215054
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 9,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      }
+    ],
+    "front-kick": [
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 0,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      },
+      {
+        "sheet": "chrono-unified-3.png",
+        "x": 774,
+        "y": 470,
+        "w": 123,
+        "h": 235,
+        "pose": 1,
+        "rootX": 57.574932,
+        "rootY": 230.615804
+      },
+      {
+        "sheet": "chrono-unified-5.png",
+        "x": 152,
+        "y": 466,
+        "w": 119,
+        "h": 233,
+        "pose": 2,
+        "rootX": 52.083249,
+        "rootY": 228.768392
+      },
+      {
+        "sheet": "chrono-unified-4.png",
+        "x": 699,
+        "y": 700,
+        "w": 114,
+        "h": 233,
+        "pose": 3,
+        "rootX": 70.865265,
+        "rootY": 227.536785
+      },
+      {
+        "sheet": "chrono-unified-4.png",
+        "x": 796,
+        "y": 0,
+        "w": 171,
+        "h": 233,
+        "pose": 4,
+        "rootX": 77.331205,
+        "rootY": 227.536785
+      },
+      {
+        "sheet": "chrono-unified-3.png",
+        "x": 477,
+        "y": 235,
+        "w": 149,
+        "h": 235,
+        "pose": 5,
+        "rootX": 73.32848,
+        "rootY": 229.384196
+      },
+      {
+        "sheet": "chrono-unified-4.png",
+        "x": 470,
+        "y": 234,
+        "w": 117,
+        "h": 234,
+        "pose": 6,
+        "rootX": 70.865265,
+        "rootY": 228.768392
+      },
+      {
+        "sheet": "chrono-unified-2.png",
+        "x": 529,
+        "y": 708,
+        "w": 115,
+        "h": 236,
+        "pose": 7,
+        "rootX": 47.46472,
+        "rootY": 231.231608
+      },
+      {
+        "sheet": "chrono-unified-2.png",
+        "x": 149,
+        "y": 0,
+        "w": 137,
+        "h": 236,
+        "pose": 8,
+        "rootX": 68.659401,
+        "rootY": 230.615804
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 9,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      }
+    ],
+    "roundhouse": [
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 0,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      },
+      {
+        "sheet": "chrono-unified-5.png",
+        "x": 270,
+        "y": 699,
+        "w": 114,
+        "h": 233,
+        "pose": 1,
+        "rootX": 54.942623,
+        "rootY": 228.765027
+      },
+      {
+        "sheet": "chrono-unified-4.png",
+        "x": 506,
+        "y": 0,
+        "w": 115,
+        "h": 234,
+        "pose": 2,
+        "rootX": 74.992497,
+        "rootY": 228.765027
+      },
+      {
+        "sheet": "chrono-unified-5.png",
+        "x": 152,
+        "y": 233,
+        "w": 128,
+        "h": 233,
+        "pose": 3,
+        "rootX": 74.683753,
+        "rootY": 228.147541
+      },
+      {
+        "sheet": "chrono-unified-4.png",
+        "x": 318,
+        "y": 702,
+        "w": 218,
+        "h": 233,
+        "pose": 4,
+        "rootX": 86.415994,
+        "rootY": 227.530055
+      },
+      {
+        "sheet": "chrono-unified-2.png",
+        "x": 727,
+        "y": 0,
+        "w": 182,
+        "h": 235,
+        "pose": 5,
+        "rootX": 86.724737,
+        "rootY": 230.0
+      },
+      {
+        "sheet": "chrono-unified-5.png",
+        "x": 137,
+        "y": 699,
+        "w": 133,
+        "h": 233,
+        "pose": 6,
+        "rootX": 78.697415,
+        "rootY": 228.147541
+      },
+      {
+        "sheet": "chrono-unified-3.png",
+        "x": 902,
+        "y": 235,
+        "w": 118,
+        "h": 233,
+        "pose": 7,
+        "rootX": 56.77665,
+        "rootY": 228.147541
+      },
+      {
+        "sheet": "chrono-unified-2.png",
+        "x": 148,
+        "y": 236,
+        "w": 138,
+        "h": 236,
+        "pose": 8,
+        "rootX": 69.144809,
+        "rootY": 230.617486
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 9,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      }
+    ],
+    "crouch-jab": [
+      {
+        "sheet": "chrono-unified-9.png",
+        "x": 288,
+        "y": 688,
+        "w": 135,
+        "h": 170,
+        "pose": 0,
+        "rootX": 62.105943,
+        "rootY": 165.178295
+      },
+      {
+        "sheet": "chrono-unified-8.png",
+        "x": 851,
+        "y": 175,
+        "w": 140,
+        "h": 175,
+        "pose": 1,
+        "rootX": 66.383655,
+        "rootY": 170.491725
+      },
+      {
+        "sheet": "chrono-unified-8.png",
+        "x": 841,
+        "y": 350,
+        "w": 139,
+        "h": 175,
+        "pose": 2,
+        "rootX": 66.383655,
+        "rootY": 170.970149
+      },
+      {
+        "sheet": "chrono-unified-9.png",
+        "x": 162,
+        "y": 0,
+        "w": 149,
+        "h": 173,
+        "pose": 3,
+        "rootX": 67.340504,
+        "rootY": 168.578027
+      },
+      {
+        "sheet": "chrono-unified-9.png",
+        "x": 0,
+        "y": 522,
+        "w": 170,
+        "h": 173,
+        "pose": 4,
+        "rootX": 67.101292,
+        "rootY": 168.099602
+      },
+      {
+        "sheet": "chrono-unified-9.png",
+        "x": 0,
+        "y": 0,
+        "w": 162,
+        "h": 174,
+        "pose": 5,
+        "rootX": 65.426806,
+        "rootY": 170.0133
+      },
+      {
+        "sheet": "chrono-unified-8.png",
+        "x": 560,
+        "y": 177,
+        "w": 141,
+        "h": 176,
+        "pose": 6,
+        "rootX": 66.144443,
+        "rootY": 170.970149
+      },
+      {
+        "sheet": "chrono-unified-8.png",
+        "x": 701,
+        "y": 351,
+        "w": 139,
+        "h": 175,
+        "pose": 7,
+        "rootX": 65.666018,
+        "rootY": 170.491725
+      },
+      {
+        "sheet": "chrono-unified-8.png",
+        "x": 701,
+        "y": 176,
+        "w": 140,
+        "h": 175,
+        "pose": 8,
+        "rootX": 66.622867,
+        "rootY": 170.491725
+      },
+      {
+        "sheet": "chrono-unified-9.png",
+        "x": 288,
+        "y": 688,
+        "w": 135,
+        "h": 170,
+        "pose": 9,
+        "rootX": 62.105943,
+        "rootY": 165.178295
+      }
+    ],
+    "crouch-cross": [
+      {
+        "sheet": "chrono-unified-9.png",
+        "x": 288,
+        "y": 688,
+        "w": 135,
+        "h": 170,
+        "pose": 0,
+        "rootX": 62.105943,
+        "rootY": 165.178295
+      },
+      {
+        "sheet": "chrono-unified-8.png",
+        "x": 607,
+        "y": 701,
+        "w": 139,
+        "h": 174,
+        "pose": 1,
+        "rootX": 65.115493,
+        "rootY": 168.618457
+      },
+      {
+        "sheet": "chrono-unified-9.png",
+        "x": 311,
+        "y": 0,
+        "w": 141,
+        "h": 172,
+        "pose": 2,
+        "rootX": 67.467185,
+        "rootY": 167.207442
+      },
+      {
+        "sheet": "chrono-unified-9.png",
+        "x": 294,
+        "y": 345,
+        "w": 153,
+        "h": 170,
+        "pose": 3,
+        "rootX": 70.524385,
+        "rootY": 165.326088
+      },
+      {
+        "sheet": "chrono-unified-9.png",
+        "x": 121,
+        "y": 348,
+        "w": 173,
+        "h": 169,
+        "pose": 4,
+        "rootX": 70.994724,
+        "rootY": 164.385411
+      },
+      {
+        "sheet": "chrono-unified-9.png",
+        "x": 288,
+        "y": 173,
+        "w": 159,
+        "h": 172,
+        "pose": 5,
+        "rootX": 69.11337,
+        "rootY": 166.737103
+      },
+      {
+        "sheet": "chrono-unified-9.png",
+        "x": 0,
+        "y": 695,
+        "w": 144,
+        "h": 171,
+        "pose": 6,
+        "rootX": 67.702354,
+        "rootY": 166.266765
+      },
+      {
+        "sheet": "chrono-unified-9.png",
+        "x": 170,
+        "y": 517,
+        "w": 142,
+        "h": 171,
+        "pose": 7,
+        "rootX": 66.996847,
+        "rootY": 166.266765
+      },
+      {
+        "sheet": "chrono-unified-9.png",
+        "x": 144,
+        "y": 695,
+        "w": 144,
+        "h": 171,
+        "pose": 8,
+        "rootX": 68.643031,
+        "rootY": 165.796426
+      },
+      {
+        "sheet": "chrono-unified-9.png",
+        "x": 288,
+        "y": 688,
+        "w": 135,
+        "h": 170,
+        "pose": 9,
+        "rootX": 62.105943,
+        "rootY": 165.178295
+      }
+    ],
+    "crouch-kick": [
+      {
+        "sheet": "chrono-unified-9.png",
+        "x": 288,
+        "y": 688,
+        "w": 135,
+        "h": 170,
+        "pose": 0,
+        "rootX": 62.105943,
+        "rootY": 165.178295
+      },
+      {
+        "sheet": "chrono-unified-8.png",
+        "x": 607,
+        "y": 0,
+        "w": 125,
+        "h": 176,
+        "pose": 1,
+        "rootX": 64.999123,
+        "rootY": 171.448574
+      },
+      {
+        "sheet": "chrono-unified-8.png",
+        "x": 732,
+        "y": 0,
+        "w": 119,
+        "h": 176,
+        "pose": 2,
+        "rootX": 50.82761,
+        "rootY": 171.448574
+      },
+      {
+        "sheet": "chrono-unified-9.png",
+        "x": 133,
+        "y": 174,
+        "w": 155,
+        "h": 173,
+        "pose": 3,
+        "rootX": 53.219732,
+        "rootY": 167.621178
+      },
+      {
+        "sheet": "chrono-unified-8.png",
+        "x": 756,
+        "y": 700,
+        "w": 174,
+        "h": 170,
+        "pose": 4,
+        "rootX": 53.458945,
+        "rootY": 165.229055
+      },
+      {
+        "sheet": "chrono-unified-8.png",
+        "x": 851,
+        "y": 0,
+        "w": 169,
+        "h": 175,
+        "pose": 5,
+        "rootX": 53.698157,
+        "rootY": 170.0133
+      },
+      {
+        "sheet": "chrono-unified-9.png",
+        "x": 0,
+        "y": 348,
+        "w": 121,
+        "h": 174,
+        "pose": 6,
+        "rootX": 52.98052,
+        "rootY": 169.534876
+      },
+      {
+        "sheet": "chrono-unified-8.png",
+        "x": 631,
+        "y": 526,
+        "w": 125,
+        "h": 175,
+        "pose": 7,
+        "rootX": 48.435487,
+        "rootY": 170.0133
+      },
+      {
+        "sheet": "chrono-unified-8.png",
+        "x": 840,
+        "y": 525,
+        "w": 131,
+        "h": 175,
+        "pose": 8,
+        "rootX": 67.630458,
+        "rootY": 170.0133
+      },
+      {
+        "sheet": "chrono-unified-9.png",
+        "x": 288,
+        "y": 688,
+        "w": 135,
+        "h": 170,
+        "pose": 9,
+        "rootX": 62.105943,
+        "rootY": 165.178295
+      }
+    ],
+    "sweep": [
+      {
+        "sheet": "chrono-unified-9.png",
+        "x": 288,
+        "y": 688,
+        "w": 135,
+        "h": 170,
+        "pose": 0,
+        "rootX": 62.105943,
+        "rootY": 165.178295
+      },
+      {
+        "sheet": "chrono-unified-9.png",
+        "x": 0,
+        "y": 174,
+        "w": 133,
+        "h": 174,
+        "pose": 1,
+        "rootX": 61.982429,
+        "rootY": 170.007785
+      },
+      {
+        "sheet": "chrono-unified-9.png",
+        "x": 288,
+        "y": 858,
+        "w": 142,
+        "h": 163,
+        "pose": 2,
+        "rootX": 48.305196,
+        "rootY": 157.978236
+      },
+      {
+        "sheet": "chrono-unified-8.png",
+        "x": 453,
+        "y": 511,
+        "w": 178,
+        "h": 156,
+        "pose": 3,
+        "rootX": 48.305196,
+        "rootY": 150.760506
+      },
+      {
+        "sheet": "chrono-unified-7.png",
+        "x": 720,
+        "y": 823,
+        "w": 198,
+        "h": 145,
+        "pose": 4,
+        "rootX": 48.305196,
+        "rootY": 140.174502
+      },
+      {
+        "sheet": "chrono-unified-9.png",
+        "x": 549,
+        "y": 676,
+        "w": 158,
+        "h": 160,
+        "pose": 5,
+        "rootX": 48.545787,
+        "rootY": 155.091144
+      },
+      {
+        "sheet": "chrono-unified-9.png",
+        "x": 430,
+        "y": 850,
+        "w": 134,
+        "h": 161,
+        "pose": 6,
+        "rootX": 46.139877,
+        "rootY": 156.053508
+      },
+      {
+        "sheet": "chrono-unified-9.png",
+        "x": 312,
+        "y": 515,
+        "w": 129,
+        "h": 168,
+        "pose": 7,
+        "rootX": 65.868338,
+        "rootY": 163.271237
+      },
+      {
+        "sheet": "chrono-unified-9.png",
+        "x": 423,
+        "y": 683,
+        "w": 126,
+        "h": 167,
+        "pose": 8,
+        "rootX": 61.741838,
+        "rootY": 162.790055
+      },
+      {
+        "sheet": "chrono-unified-9.png",
+        "x": 288,
+        "y": 688,
+        "w": 135,
+        "h": 170,
+        "pose": 9,
+        "rootX": 62.105943,
+        "rootY": 165.178295
+      }
+    ],
+    "air-punch": [
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 157,
+        "y": 237,
+        "w": 127,
+        "h": 237,
+        "pose": 0,
+        "rootX": 63.842254,
+        "rootY": 231.273239
+      },
+      {
+        "sheet": "chrono-unified-6.png",
+        "x": 272,
+        "y": 677,
+        "w": 129,
+        "h": 226,
+        "pose": 1,
+        "rootX": 64.797183,
+        "rootY": 231.273239
+      },
+      {
+        "sheet": "chrono-unified-6.png",
+        "x": 541,
+        "y": 0,
+        "w": 136,
+        "h": 224,
+        "pose": 2,
+        "rootX": 67.980282,
+        "rootY": 230.63662
+      },
+      {
+        "sheet": "chrono-unified-6.png",
+        "x": 500,
+        "y": 449,
+        "w": 172,
+        "h": 223,
+        "pose": 3,
+        "rootX": 85.805634,
+        "rootY": 231.273239
+      },
+      {
+        "sheet": "chrono-unified-6.png",
+        "x": 655,
+        "y": 672,
+        "w": 193,
+        "h": 219,
+        "pose": 4,
+        "rootX": 96.309859,
+        "rootY": 231.273239
+      },
+      {
+        "sheet": "chrono-unified-6.png",
+        "x": 789,
+        "y": 443,
+        "w": 151,
+        "h": 220,
+        "pose": 5,
+        "rootX": 75.619718,
+        "rootY": 231.273239
+      },
+      {
+        "sheet": "chrono-unified-6.png",
+        "x": 201,
+        "y": 0,
+        "w": 134,
+        "h": 228,
+        "pose": 6,
+        "rootX": 67.025352,
+        "rootY": 231.273239
+      },
+      {
+        "sheet": "chrono-unified-2.png",
+        "x": 286,
+        "y": 0,
+        "w": 125,
+        "h": 236,
+        "pose": 7,
+        "rootX": 62.569014,
+        "rootY": 231.273239
+      },
+      {
+        "sheet": "chrono-unified-0.png",
+        "x": 278,
+        "y": 0,
+        "w": 126,
+        "h": 239,
+        "pose": 8,
+        "rootX": 63.205634,
+        "rootY": 231.273239
+      },
+      {
+        "sheet": "chrono-unified-0.png",
+        "x": 308,
+        "y": 688,
+        "w": 130,
+        "h": 239,
+        "pose": 9,
+        "rootX": 65.115493,
+        "rootY": 230.63662
+      }
+    ],
+    "air-kick": [
+      {
+        "sheet": "chrono-unified-2.png",
+        "x": 278,
+        "y": 472,
+        "w": 130,
+        "h": 236,
+        "pose": 0,
+        "rootX": 65.325069,
+        "rootY": 231.245179
+      },
+      {
+        "sheet": "chrono-unified-6.png",
+        "x": 206,
+        "y": 451,
+        "w": 141,
+        "h": 226,
+        "pose": 1,
+        "rootX": 70.305785,
+        "rootY": 231.245179
+      },
+      {
+        "sheet": "chrono-unified-7.png",
+        "x": 153,
+        "y": 264,
+        "w": 136,
+        "h": 212,
+        "pose": 2,
+        "rootX": 67.504132,
+        "rootY": 230.62259
+      },
+      {
+        "sheet": "chrono-unified-7.png",
+        "x": 340,
+        "y": 683,
+        "w": 186,
+        "h": 202,
+        "pose": 3,
+        "rootX": 93.030303,
+        "rootY": 230.62259
+      },
+      {
+        "sheet": "chrono-unified-0.png",
+        "x": 0,
+        "y": 0,
+        "w": 255,
+        "h": 208,
+        "pose": 4,
+        "rootX": 127.584022,
+        "rootY": 231.245179
+      },
+      {
+        "sheet": "chrono-unified-7.png",
+        "x": 526,
+        "y": 812,
+        "w": 194,
+        "h": 200,
+        "pose": 5,
+        "rootX": 97.077135,
+        "rootY": 231.245179
+      },
+      {
+        "sheet": "chrono-unified-8.png",
+        "x": 132,
+        "y": 755,
+        "w": 146,
+        "h": 189,
+        "pose": 6,
+        "rootX": 73.107438,
+        "rootY": 231.245179
+      },
+      {
+        "sheet": "chrono-unified-7.png",
+        "x": 813,
+        "y": 213,
+        "w": 149,
+        "h": 212,
+        "pose": 7,
+        "rootX": 74.663912,
+        "rootY": 231.245179
+      },
+      {
+        "sheet": "chrono-unified-5.png",
+        "x": 870,
+        "y": 691,
+        "w": 147,
+        "h": 227,
+        "pose": 8,
+        "rootX": 73.730028,
+        "rootY": 230.62259
+      },
+      {
+        "sheet": "chrono-unified-0.png",
+        "x": 0,
+        "y": 208,
+        "w": 143,
+        "h": 247,
+        "pose": 9,
+        "rootX": 71.239669,
+        "rootY": 231.245179
+      }
+    ],
+    "grab": [
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 0,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 161,
+        "y": 0,
+        "w": 177,
+        "h": 236,
+        "pose": 1,
+        "rootX": 78.195055,
+        "rootY": 230.620879
+      },
+      {
+        "sheet": "chrono-unified-2.png",
+        "x": 731,
+        "y": 235,
+        "w": 181,
+        "h": 235,
+        "pose": 2,
+        "rootX": 77.574176,
+        "rootY": 229.379121
+      },
+      {
+        "sheet": "chrono-unified-4.png",
+        "x": 819,
+        "y": 466,
+        "w": 158,
+        "h": 233,
+        "pose": 3,
+        "rootX": 77.884615,
+        "rootY": 227.516484
+      },
+      {
+        "sheet": "chrono-unified-5.png",
+        "x": 0,
+        "y": 699,
+        "w": 137,
+        "h": 233,
+        "pose": 4,
+        "rootX": 21.074176,
+        "rootY": 228.137363
+      },
+      {
+        "sheet": "chrono-unified-2.png",
+        "x": 904,
+        "y": 470,
+        "w": 118,
+        "h": 235,
+        "pose": 5,
+        "rootX": 22.936813,
+        "rootY": 230.0
+      },
+      {
+        "sheet": "chrono-unified-3.png",
+        "x": 774,
+        "y": 235,
+        "w": 128,
+        "h": 235,
+        "pose": 6,
+        "rootX": 21.074176,
+        "rootY": 230.0
+      },
+      {
+        "sheet": "chrono-unified-3.png",
+        "x": 478,
+        "y": 0,
+        "w": 149,
+        "h": 235,
+        "pose": 7,
+        "rootX": 68.571429,
+        "rootY": 230.0
+      },
+      {
+        "sheet": "chrono-unified-3.png",
+        "x": 325,
+        "y": 0,
+        "w": 153,
+        "h": 235,
+        "pose": 8,
+        "rootX": 76.953297,
+        "rootY": 230.0
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 9,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      }
+    ],
+    "throw": [
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 0,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      },
+      {
+        "sheet": "chrono-unified-4.png",
+        "x": 587,
+        "y": 234,
+        "w": 180,
+        "h": 233,
+        "pose": 1,
+        "rootX": 75.909091,
+        "rootY": 228.791444
+      },
+      {
+        "sheet": "chrono-unified-5.png",
+        "x": 711,
+        "y": 232,
+        "w": 174,
+        "h": 230,
+        "pose": 2,
+        "rootX": 78.628342,
+        "rootY": 225.165775
+      },
+      {
+        "sheet": "chrono-unified-6.png",
+        "x": 677,
+        "y": 0,
+        "w": 139,
+        "h": 223,
+        "pose": 3,
+        "rootX": 70.772727,
+        "rootY": 217.914439
+      },
+      {
+        "sheet": "chrono-unified-7.png",
+        "x": 903,
+        "y": 0,
+        "w": 111,
+        "h": 209,
+        "pose": 4,
+        "rootX": 55.665775,
+        "rootY": 204.016043
+      },
+      {
+        "sheet": "chrono-unified-7.png",
+        "x": 538,
+        "y": 189,
+        "w": 122,
+        "h": 213,
+        "pose": 5,
+        "rootX": 54.457219,
+        "rootY": 208.245989
+      },
+      {
+        "sheet": "chrono-unified-6.png",
+        "x": 335,
+        "y": 0,
+        "w": 206,
+        "h": 225,
+        "pose": 6,
+        "rootX": 78.930481,
+        "rootY": 219.727273
+      },
+      {
+        "sheet": "chrono-unified-6.png",
+        "x": 0,
+        "y": 451,
+        "w": 206,
+        "h": 227,
+        "pose": 7,
+        "rootX": 83.462567,
+        "rootY": 221.540107
+      },
+      {
+        "sheet": "chrono-unified-5.png",
+        "x": 730,
+        "y": 0,
+        "w": 158,
+        "h": 230,
+        "pose": 8,
+        "rootX": 79.534759,
+        "rootY": 225.165775
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 9,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      }
+    ],
+    "warp": [
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 0,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      },
+      {
+        "sheet": "chrono-unified-6.png",
+        "x": 347,
+        "y": 450,
+        "w": 153,
+        "h": 224,
+        "pose": 1,
+        "rootX": 75.96477,
+        "rootY": 218.97561
+      },
+      {
+        "sheet": "chrono-unified-7.png",
+        "x": 753,
+        "y": 0,
+        "w": 150,
+        "h": 213,
+        "pose": 2,
+        "rootX": 75.04607,
+        "rootY": 207.95122
+      },
+      {
+        "sheet": "chrono-unified-5.png",
+        "x": 384,
+        "y": 697,
+        "w": 134,
+        "h": 232,
+        "pose": 3,
+        "rootX": 68.00271,
+        "rootY": 226.937669
+      },
+      {
+        "sheet": "chrono-unified-2.png",
+        "x": 411,
+        "y": 0,
+        "w": 122,
+        "h": 236,
+        "pose": 4,
+        "rootX": 61.571816,
+        "rootY": 231.837398
+      },
+      {
+        "sheet": "chrono-unified-0.png",
+        "x": 151,
+        "y": 449,
+        "w": 230,
+        "h": 239,
+        "pose": 5,
+        "rootX": 68.00271,
+        "rootY": 234.287263
+      },
+      {
+        "sheet": "chrono-unified-0.png",
+        "x": 143,
+        "y": 208,
+        "w": 135,
+        "h": 241,
+        "pose": 6,
+        "rootX": 63.409214,
+        "rootY": 235.512195
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 0,
+        "y": 0,
+        "w": 161,
+        "h": 237,
+        "pose": 7,
+        "rootX": 80.252033,
+        "rootY": 231.837398
+      },
+      {
+        "sheet": "chrono-unified-0.png",
+        "x": 0,
+        "y": 696,
+        "w": 159,
+        "h": 240,
+        "pose": 8,
+        "rootX": 79.945799,
+        "rootY": 234.287263
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 9,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      }
+    ],
+    "time-stop": [
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 0,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      },
+      {
+        "sheet": "chrono-unified-2.png",
+        "x": 0,
+        "y": 0,
+        "w": 149,
+        "h": 236,
+        "pose": 1,
+        "rootX": 74.548649,
+        "rootY": 231.221622
+      },
+      {
+        "sheet": "chrono-unified-2.png",
+        "x": 0,
+        "y": 472,
+        "w": 148,
+        "h": 236,
+        "pose": 2,
+        "rootX": 74.548649,
+        "rootY": 231.221622
+      },
+      {
+        "sheet": "chrono-unified-3.png",
+        "x": 472,
+        "y": 705,
+        "w": 150,
+        "h": 235,
+        "pose": 3,
+        "rootX": 74.854054,
+        "rootY": 230.610811
+      },
+      {
+        "sheet": "chrono-unified-3.png",
+        "x": 626,
+        "y": 235,
+        "w": 148,
+        "h": 235,
+        "pose": 4,
+        "rootX": 74.243243,
+        "rootY": 230.610811
+      },
+      {
+        "sheet": "chrono-unified-3.png",
+        "x": 622,
+        "y": 705,
+        "w": 149,
+        "h": 235,
+        "pose": 5,
+        "rootX": 74.548649,
+        "rootY": 230.0
+      },
+      {
+        "sheet": "chrono-unified-3.png",
+        "x": 627,
+        "y": 0,
+        "w": 148,
+        "h": 235,
+        "pose": 6,
+        "rootX": 74.243243,
+        "rootY": 229.389189
+      },
+      {
+        "sheet": "chrono-unified-3.png",
+        "x": 771,
+        "y": 705,
+        "w": 148,
+        "h": 235,
+        "pose": 7,
+        "rootX": 74.548649,
+        "rootY": 230.0
+      },
+      {
+        "sheet": "chrono-unified-3.png",
+        "x": 625,
+        "y": 470,
+        "w": 149,
+        "h": 235,
+        "pose": 8,
+        "rootX": 74.548649,
+        "rootY": 230.0
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 9,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      }
+    ],
+    "meteor": [
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 0,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 303,
+        "y": 472,
+        "w": 165,
+        "h": 236,
+        "pose": 1,
+        "rootX": 85.712366,
+        "rootY": 231.215054
+      },
+      {
+        "sheet": "chrono-unified-3.png",
+        "x": 0,
+        "y": 235,
+        "w": 168,
+        "h": 235,
+        "pose": 2,
+        "rootX": 88.142473,
+        "rootY": 229.392473
+      },
+      {
+        "sheet": "chrono-unified-2.png",
+        "x": 734,
+        "y": 470,
+        "w": 170,
+        "h": 235,
+        "pose": 3,
+        "rootX": 89.965054,
+        "rootY": 230.0
+      },
+      {
+        "sheet": "chrono-unified-2.png",
+        "x": 532,
+        "y": 236,
+        "w": 199,
+        "h": 235,
+        "pose": 4,
+        "rootX": 110.317204,
+        "rootY": 230.0
+      },
+      {
+        "sheet": "chrono-unified-0.png",
+        "x": 381,
+        "y": 239,
+        "w": 180,
+        "h": 238,
+        "pose": 5,
+        "rootX": 91.180108,
+        "rootY": 232.430108
+      },
+      {
+        "sheet": "chrono-unified-2.png",
+        "x": 644,
+        "y": 707,
+        "w": 174,
+        "h": 235,
+        "pose": 6,
+        "rootX": 87.534946,
+        "rootY": 230.0
+      },
+      {
+        "sheet": "chrono-unified-2.png",
+        "x": 818,
+        "y": 705,
+        "w": 170,
+        "h": 235,
+        "pose": 7,
+        "rootX": 86.927419,
+        "rootY": 229.392473
+      },
+      {
+        "sheet": "chrono-unified-3.png",
+        "x": 0,
+        "y": 470,
+        "w": 164,
+        "h": 235,
+        "pose": 8,
+        "rootX": 84.497312,
+        "rootY": 230.0
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 9,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      }
+    ],
+    "swarm": [
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 0,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      },
+      {
+        "sheet": "chrono-unified-5.png",
+        "x": 280,
+        "y": 233,
+        "w": 163,
+        "h": 232,
+        "pose": 1,
+        "rootX": 81.380435,
+        "rootY": 226.929348
+      },
+      {
+        "sheet": "chrono-unified-4.png",
+        "x": 536,
+        "y": 701,
+        "w": 163,
+        "h": 233,
+        "pose": 2,
+        "rootX": 81.6875,
+        "rootY": 228.157609
+      },
+      {
+        "sheet": "chrono-unified-4.png",
+        "x": 656,
+        "y": 467,
+        "w": 163,
+        "h": 233,
+        "pose": 3,
+        "rootX": 81.6875,
+        "rootY": 228.157609
+      },
+      {
+        "sheet": "chrono-unified-0.png",
+        "x": 589,
+        "y": 476,
+        "w": 202,
+        "h": 237,
+        "pose": 4,
+        "rootX": 81.380435,
+        "rootY": 231.842391
+      },
+      {
+        "sheet": "chrono-unified-0.png",
+        "x": 791,
+        "y": 475,
+        "w": 172,
+        "h": 237,
+        "pose": 5,
+        "rootX": 81.380435,
+        "rootY": 231.842391
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 454,
+        "y": 236,
+        "w": 163,
+        "h": 236,
+        "pose": 6,
+        "rootX": 81.380435,
+        "rootY": 231.842391
+      },
+      {
+        "sheet": "chrono-unified-4.png",
+        "x": 767,
+        "y": 233,
+        "w": 163,
+        "h": 233,
+        "pose": 7,
+        "rootX": 81.380435,
+        "rootY": 227.543478
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 507,
+        "y": 0,
+        "w": 163,
+        "h": 236,
+        "pose": 8,
+        "rootX": 81.6875,
+        "rootY": 231.228261
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 9,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      }
+    ],
+    "chain-ground": [
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 0,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      },
+      {
+        "sheet": "chrono-unified-2.png",
+        "x": 909,
+        "y": 0,
+        "w": 115,
+        "h": 235,
+        "pose": 1,
+        "rootX": 38.270492,
+        "rootY": 230.617486
+      },
+      {
+        "sheet": "chrono-unified-2.png",
+        "x": 531,
+        "y": 472,
+        "w": 203,
+        "h": 235,
+        "pose": 2,
+        "rootX": 38.579235,
+        "rootY": 229.382514
+      },
+      {
+        "sheet": "chrono-unified-3.png",
+        "x": 897,
+        "y": 470,
+        "w": 117,
+        "h": 235,
+        "pose": 3,
+        "rootX": 34.565574,
+        "rootY": 230.0
+      },
+      {
+        "sheet": "chrono-unified-6.png",
+        "x": 0,
+        "y": 0,
+        "w": 201,
+        "h": 229,
+        "pose": 4,
+        "rootX": 82.112022,
+        "rootY": 223.825137
+      },
+      {
+        "sheet": "chrono-unified-2.png",
+        "x": 281,
+        "y": 708,
+        "w": 128,
+        "h": 236,
+        "pose": 5,
+        "rootX": 64.204918,
+        "rootY": 230.617486
+      },
+      {
+        "sheet": "chrono-unified-5.png",
+        "x": 659,
+        "y": 463,
+        "w": 211,
+        "h": 230,
+        "pose": 6,
+        "rootX": 56.486339,
+        "rootY": 224.442623
+      },
+      {
+        "sheet": "chrono-unified-2.png",
+        "x": 408,
+        "y": 472,
+        "w": 123,
+        "h": 236,
+        "pose": 7,
+        "rootX": 41.04918,
+        "rootY": 231.234973
+      },
+      {
+        "sheet": "chrono-unified-0.png",
+        "x": 404,
+        "y": 0,
+        "w": 165,
+        "h": 238,
+        "pose": 8,
+        "rootX": 49.076503,
+        "rootY": 232.469945
+      },
+      {
+        "sheet": "chrono-unified-0.png",
+        "x": 581,
+        "y": 715,
+        "w": 114,
+        "h": 238,
+        "pose": 9,
+        "rootX": 42.284153,
+        "rootY": 233.087432
+      }
+    ],
+    "chain-air": [
+      {
+        "sheet": "chrono-unified-7.png",
+        "x": 896,
+        "y": 623,
+        "w": 123,
+        "h": 187,
+        "pose": 0,
+        "rootX": 61.485465,
+        "rootY": 206.677326
+      },
+      {
+        "sheet": "chrono-unified-5.png",
+        "x": 533,
+        "y": 464,
+        "w": 126,
+        "h": 231,
+        "pose": 1,
+        "rootX": 63.127907,
+        "rootY": 228.686047
+      },
+      {
+        "sheet": "chrono-unified-0.png",
+        "x": 893,
+        "y": 238,
+        "w": 130,
+        "h": 237,
+        "pose": 2,
+        "rootX": 64.770349,
+        "rootY": 231.313953
+      },
+      {
+        "sheet": "chrono-unified-6.png",
+        "x": 0,
+        "y": 229,
+        "w": 228,
+        "h": 222,
+        "pose": 3,
+        "rootX": 114.043605,
+        "rootY": 223.758721
+      },
+      {
+        "sheet": "chrono-unified-5.png",
+        "x": 152,
+        "y": 0,
+        "w": 130,
+        "h": 233,
+        "pose": 4,
+        "rootX": 64.770349,
+        "rootY": 229.671512
+      },
+      {
+        "sheet": "chrono-unified-4.png",
+        "x": 472,
+        "y": 468,
+        "w": 184,
+        "h": 233,
+        "pose": 5,
+        "rootX": 92.034884,
+        "rootY": 229.671512
+      },
+      {
+        "sheet": "chrono-unified-5.png",
+        "x": 888,
+        "y": 0,
+        "w": 128,
+        "h": 230,
+        "pose": 6,
+        "rootX": 64.113372,
+        "rootY": 228.357558
+      },
+      {
+        "sheet": "chrono-unified-4.png",
+        "x": 621,
+        "y": 0,
+        "w": 175,
+        "h": 233,
+        "pose": 7,
+        "rootX": 87.436047,
+        "rootY": 229.343023
+      },
+      {
+        "sheet": "chrono-unified-7.png",
+        "x": 0,
+        "y": 0,
+        "w": 187,
+        "h": 219,
+        "pose": 8,
+        "rootX": 93.020349,
+        "rootY": 222.116279
+      },
+      {
+        "sheet": "chrono-unified-5.png",
+        "x": 518,
+        "y": 697,
+        "w": 172,
+        "h": 231,
+        "pose": 9,
+        "rootX": 86.122093,
+        "rootY": 228.686047
+      }
+    ],
+    "chain-finish": [
+      {
+        "sheet": "chrono-unified-9.png",
+        "x": 441,
+        "y": 515,
+        "w": 159,
+        "h": 161,
+        "pose": 0,
+        "rootX": 79.734043,
+        "rootY": 155.468085
+      },
+      {
+        "sheet": "chrono-unified-7.png",
+        "x": 720,
+        "y": 625,
+        "w": 176,
+        "h": 198,
+        "pose": 1,
+        "rootX": 88.148936,
+        "rootY": 192.734043
+      },
+      {
+        "sheet": "chrono-unified-8.png",
+        "x": 429,
+        "y": 737,
+        "w": 178,
+        "h": 161,
+        "pose": 2,
+        "rootX": 89.050532,
+        "rootY": 155.468085
+      },
+      {
+        "sheet": "chrono-unified-8.png",
+        "x": 0,
+        "y": 372,
+        "w": 164,
+        "h": 193,
+        "pose": 3,
+        "rootX": 82.138298,
+        "rootY": 187.925532
+      },
+      {
+        "sheet": "chrono-unified-6.png",
+        "x": 816,
+        "y": 0,
+        "w": 157,
+        "h": 222,
+        "pose": 4,
+        "rootX": 78.832447,
+        "rootY": 216.776596
+      },
+      {
+        "sheet": "chrono-unified-7.png",
+        "x": 289,
+        "y": 264,
+        "w": 170,
+        "h": 211,
+        "pose": 5,
+        "rootX": 85.143617,
+        "rootY": 205.957447
+      },
+      {
+        "sheet": "chrono-unified-7.png",
+        "x": 204,
+        "y": 887,
+        "w": 165,
+        "h": 129,
+        "pose": 6,
+        "rootX": 82.43883,
+        "rootY": 124.81383
+      },
+      {
+        "sheet": "chrono-unified-7.png",
+        "x": 206,
+        "y": 683,
+        "w": 134,
+        "h": 204,
+        "pose": 7,
+        "rootX": 67.111702,
+        "rootY": 198.744681
+      },
+      {
+        "sheet": "chrono-unified-7.png",
+        "x": 852,
+        "y": 425,
+        "w": 145,
+        "h": 198,
+        "pose": 8,
+        "rootX": 72.220745,
+        "rootY": 192.734043
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 9,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      }
+    ],
+    "victory": [
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 0,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 824,
+        "y": 0,
+        "w": 154,
+        "h": 236,
+        "pose": 1,
+        "rootX": 76.795148,
+        "rootY": 231.218329
+      },
+      {
+        "sheet": "chrono-unified-0.png",
+        "x": 872,
+        "y": 0,
+        "w": 151,
+        "h": 238,
+        "pose": 2,
+        "rootX": 75.272237,
+        "rootY": 233.654987
+      },
+      {
+        "sheet": "chrono-unified-0.png",
+        "x": 159,
+        "y": 688,
+        "w": 149,
+        "h": 239,
+        "pose": 3,
+        "rootX": 74.053908,
+        "rootY": 233.654987
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 772,
+        "y": 708,
+        "w": 151,
+        "h": 236,
+        "pose": 4,
+        "rootX": 74.967655,
+        "rootY": 231.827493
+      },
+      {
+        "sheet": "chrono-unified-0.png",
+        "x": 0,
+        "y": 455,
+        "w": 151,
+        "h": 241,
+        "pose": 5,
+        "rootX": 75.881402,
+        "rootY": 235.48248
+      },
+      {
+        "sheet": "chrono-unified-0.png",
+        "x": 569,
+        "y": 0,
+        "w": 152,
+        "h": 238,
+        "pose": 6,
+        "rootX": 75.881402,
+        "rootY": 233.045822
+      },
+      {
+        "sheet": "chrono-unified-0.png",
+        "x": 438,
+        "y": 477,
+        "w": 151,
+        "h": 238,
+        "pose": 7,
+        "rootX": 75.576819,
+        "rootY": 233.045822
+      },
+      {
+        "sheet": "chrono-unified-0.png",
+        "x": 561,
+        "y": 238,
+        "w": 151,
+        "h": 238,
+        "pose": 8,
+        "rootX": 75.576819,
+        "rootY": 232.436658
+      },
+      {
+        "sheet": "chrono-unified-1.png",
+        "x": 617,
+        "y": 236,
+        "w": 154,
+        "h": 236,
+        "pose": 9,
+        "rootX": 76.707775,
+        "rootY": 231.211796
+      }
+    ]
+  },
+  "sheets": {
+    "chrono-t-v1/chrono-unified-0.png": {
+      "width": 1024,
+      "height": 1024
+    },
+    "chrono-t-v1/chrono-unified-1.png": {
+      "width": 1024,
+      "height": 960
+    },
+    "chrono-t-v1/chrono-unified-2.png": {
+      "width": 1024,
+      "height": 960
+    },
+    "chrono-t-v1/chrono-unified-3.png": {
+      "width": 1024,
+      "height": 960
+    },
+    "chrono-t-v1/chrono-unified-4.png": {
+      "width": 1024,
+      "height": 960
+    },
+    "chrono-t-v1/chrono-unified-5.png": {
+      "width": 1024,
+      "height": 960
+    },
+    "chrono-t-v1/chrono-unified-6.png": {
+      "width": 1024,
+      "height": 1024
+    },
+    "chrono-t-v1/chrono-unified-7.png": {
+      "width": 1024,
+      "height": 1024
+    },
+    "chrono-t-v1/chrono-unified-8.png": {
+      "width": 1024,
+      "height": 960
+    },
+    "chrono-t-v1/chrono-unified-9.png": {
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "pngBytes": 11718384,
+  "decodedBytesBeforeMips": 40370176
+}

@@ -1,0 +1,294 @@
+{
+  "cell": 192,
+  "root": [
+    96,
+    168
+  ],
+  "clips": {
+    "ontherise": [
+      {
+        "sheet": "rush.png",
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 0,
+        "back": [
+          -9,
+          103
+        ],
+        "rotation": 0,
+        "backToAudience": false
+      },
+      {
+        "sheet": "rush.png",
+        "x": 192,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 1,
+        "back": [
+          -9,
+          103
+        ],
+        "rotation": 0,
+        "backToAudience": false
+      },
+      {
+        "sheet": "rush.png",
+        "x": 384,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 2,
+        "back": [
+          -9,
+          103
+        ],
+        "rotation": 0,
+        "backToAudience": false
+      },
+      {
+        "sheet": "rush.png",
+        "x": 576,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 3,
+        "back": [
+          -9,
+          103
+        ],
+        "rotation": 0,
+        "backToAudience": false
+      },
+      {
+        "sheet": "rush.png",
+        "x": 768,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 4,
+        "back": [
+          -9,
+          103
+        ],
+        "rotation": 0,
+        "backToAudience": false
+      },
+      {
+        "sheet": "rush.png",
+        "x": 0,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 5,
+        "back": [
+          -9,
+          103
+        ],
+        "rotation": 0,
+        "backToAudience": false
+      },
+      {
+        "sheet": "rush.png",
+        "x": 192,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 6,
+        "back": [
+          -9,
+          103
+        ],
+        "rotation": 0,
+        "backToAudience": false
+      },
+      {
+        "sheet": "rush.png",
+        "x": 384,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 7,
+        "back": [
+          -9,
+          103
+        ],
+        "rotation": 0,
+        "backToAudience": false
+      },
+      {
+        "sheet": "rush.png",
+        "x": 576,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 8,
+        "back": [
+          -9,
+          103
+        ],
+        "rotation": 0,
+        "backToAudience": false
+      },
+      {
+        "sheet": "rush.png",
+        "x": 768,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 9,
+        "back": [
+          -9,
+          103
+        ],
+        "rotation": 0,
+        "backToAudience": false
+      }
+    ],
+    "ganana": [
+      {
+        "sheet": "rush.png",
+        "x": 0,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 0,
+        "back": [
+          -9,
+          103
+        ],
+        "rotation": 0,
+        "backToAudience": false
+      },
+      {
+        "sheet": "rush.png",
+        "x": 192,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 1,
+        "back": [
+          -9,
+          103
+        ],
+        "rotation": 0,
+        "backToAudience": false
+      },
+      {
+        "sheet": "rush.png",
+        "x": 384,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 2,
+        "back": [
+          -9,
+          103
+        ],
+        "rotation": 0,
+        "backToAudience": false
+      },
+      {
+        "sheet": "rush.png",
+        "x": 576,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 3,
+        "back": [
+          -9,
+          103
+        ],
+        "rotation": 0,
+        "backToAudience": false
+      },
+      {
+        "sheet": "rush.png",
+        "x": 768,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 4,
+        "back": [
+          -9,
+          103
+        ],
+        "rotation": 0,
+        "backToAudience": false
+      },
+      {
+        "sheet": "rush.png",
+        "x": 0,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 5,
+        "back": [
+          -9,
+          103
+        ],
+        "rotation": 0,
+        "backToAudience": false
+      },
+      {
+        "sheet": "rush.png",
+        "x": 192,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 6,
+        "back": [
+          -9,
+          103
+        ],
+        "rotation": 0,
+        "backToAudience": false
+      },
+      {
+        "sheet": "rush.png",
+        "x": 384,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 7,
+        "back": [
+          -9,
+          103
+        ],
+        "rotation": 0,
+        "backToAudience": false
+      },
+      {
+        "sheet": "rush.png",
+        "x": 576,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 8,
+        "back": [
+          -9,
+          103
+        ],
+        "rotation": 0,
+        "backToAudience": false
+      },
+      {
+        "sheet": "rush.png",
+        "x": 768,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 9,
+        "back": [
+          -9,
+          103
+        ],
+        "rotation": 0,
+        "backToAudience": false
+      }
+    ]
+  },
+  "decodedBytesBeforeMips": 3145728
+}

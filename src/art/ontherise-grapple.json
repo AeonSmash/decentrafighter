@@ -1,0 +1,739 @@
+{
+  "cell": 192,
+  "root": [
+    96,
+    168
+  ],
+  "clips": {
+    "clinch": [
+      {
+        "sheet": "grapple-0.png",
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 0,
+        "back": [
+          -9,
+          103
+        ],
+        "grip": [
+          25,
+          94
+        ],
+        "backToAudience": false,
+        "bodyFacing": 1
+      },
+      {
+        "sheet": "grapple-0.png",
+        "x": 192,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 1,
+        "back": [
+          -9,
+          103
+        ],
+        "grip": [
+          40,
+          92
+        ],
+        "backToAudience": false,
+        "bodyFacing": 1
+      },
+      {
+        "sheet": "grapple-0.png",
+        "x": 384,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 2,
+        "back": [
+          -15,
+          96
+        ],
+        "grip": [
+          35,
+          79
+        ],
+        "backToAudience": false,
+        "bodyFacing": 1
+      },
+      {
+        "sheet": "grapple-0.png",
+        "x": 576,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 3,
+        "back": [
+          -15,
+          96
+        ],
+        "grip": [
+          43,
+          75
+        ],
+        "backToAudience": false,
+        "bodyFacing": 1
+      },
+      {
+        "sheet": "grapple-0.png",
+        "x": 768,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 4,
+        "back": [
+          -15,
+          96
+        ],
+        "grip": [
+          37,
+          75
+        ],
+        "backToAudience": false,
+        "bodyFacing": 1
+      },
+      {
+        "sheet": "grapple-0.png",
+        "x": 0,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 5,
+        "back": [
+          -15,
+          96
+        ],
+        "grip": [
+          37,
+          75
+        ],
+        "backToAudience": false,
+        "bodyFacing": 1
+      },
+      {
+        "sheet": "grapple-0.png",
+        "x": 192,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 6,
+        "back": [
+          -15,
+          96
+        ],
+        "grip": [
+          35,
+          78
+        ],
+        "backToAudience": false,
+        "bodyFacing": 1
+      },
+      {
+        "sheet": "grapple-0.png",
+        "x": 384,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 7,
+        "back": [
+          -15,
+          96
+        ],
+        "grip": [
+          35,
+          79
+        ],
+        "backToAudience": false,
+        "bodyFacing": 1
+      },
+      {
+        "sheet": "grapple-0.png",
+        "x": 576,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 8,
+        "back": [
+          -9,
+          103
+        ],
+        "grip": [
+          36,
+          84
+        ],
+        "backToAudience": false,
+        "bodyFacing": 1
+      },
+      {
+        "sheet": "grapple-0.png",
+        "x": 768,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 9,
+        "back": [
+          -9,
+          103
+        ],
+        "grip": [
+          25,
+          94
+        ],
+        "backToAudience": false,
+        "bodyFacing": 1
+      }
+    ],
+    "throw": [
+      {
+        "sheet": "grapple-0.png",
+        "x": 0,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 0,
+        "back": [
+          -9,
+          103
+        ],
+        "grip": [
+          26,
+          75
+        ],
+        "backToAudience": false,
+        "bodyFacing": 1
+      },
+      {
+        "sheet": "grapple-0.png",
+        "x": 192,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 1,
+        "back": [
+          -14,
+          91
+        ],
+        "grip": [
+          22,
+          69
+        ],
+        "backToAudience": false,
+        "bodyFacing": 1
+      },
+      {
+        "sheet": "grapple-0.png",
+        "x": 384,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 2,
+        "back": [
+          -4,
+          100
+        ],
+        "grip": [
+          17,
+          78
+        ],
+        "backToAudience": true,
+        "bodyFacing": 1
+      },
+      {
+        "sheet": "grapple-0.png",
+        "x": 576,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 3,
+        "back": [
+          -1,
+          99
+        ],
+        "grip": [
+          25,
+          105
+        ],
+        "backToAudience": true,
+        "bodyFacing": 1
+      },
+      {
+        "sheet": "grapple-0.png",
+        "x": 768,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 4,
+        "back": [
+          1,
+          102
+        ],
+        "grip": [
+          15,
+          111
+        ],
+        "backToAudience": false,
+        "bodyFacing": -1
+      },
+      {
+        "sheet": "grapple-0.png",
+        "x": 0,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 5,
+        "back": [
+          10,
+          99
+        ],
+        "grip": [
+          1,
+          69
+        ],
+        "backToAudience": false,
+        "bodyFacing": -1
+      },
+      {
+        "sheet": "grapple-0.png",
+        "x": 192,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 6,
+        "back": [
+          15,
+          86
+        ],
+        "grip": [
+          -28,
+          50
+        ],
+        "backToAudience": false,
+        "bodyFacing": -1
+      },
+      {
+        "sheet": "grapple-0.png",
+        "x": 384,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 7,
+        "back": [
+          13,
+          94
+        ],
+        "grip": [
+          -24,
+          70
+        ],
+        "backToAudience": false,
+        "bodyFacing": -1
+      },
+      {
+        "sheet": "grapple-0.png",
+        "x": 576,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 8,
+        "back": [
+          9,
+          103
+        ],
+        "grip": [
+          -25,
+          94
+        ],
+        "backToAudience": false,
+        "bodyFacing": -1
+      },
+      {
+        "sheet": "grapple-0.png",
+        "x": 768,
+        "y": 576,
+        "w": 192,
+        "h": 192,
+        "pose": 9,
+        "back": [
+          9,
+          103
+        ],
+        "grip": [
+          -25,
+          94
+        ],
+        "backToAudience": false,
+        "bodyFacing": -1
+      }
+    ],
+    "assist": [
+      {
+        "sheet": "grapple-0.png",
+        "x": 0,
+        "y": 768,
+        "w": 192,
+        "h": 192,
+        "pose": 0,
+        "back": [
+          0,
+          0
+        ],
+        "grip": [
+          25,
+          0
+        ],
+        "backToAudience": false,
+        "bodyFacing": 1
+      },
+      {
+        "sheet": "grapple-0.png",
+        "x": 192,
+        "y": 768,
+        "w": 192,
+        "h": 192,
+        "pose": 1,
+        "back": [
+          0,
+          0
+        ],
+        "grip": [
+          25,
+          0
+        ],
+        "backToAudience": false,
+        "bodyFacing": 1
+      },
+      {
+        "sheet": "grapple-0.png",
+        "x": 384,
+        "y": 768,
+        "w": 192,
+        "h": 192,
+        "pose": 2,
+        "back": [
+          0,
+          0
+        ],
+        "grip": [
+          25,
+          0
+        ],
+        "backToAudience": false,
+        "bodyFacing": 1
+      },
+      {
+        "sheet": "grapple-0.png",
+        "x": 576,
+        "y": 768,
+        "w": 192,
+        "h": 192,
+        "pose": 3,
+        "back": [
+          0,
+          0
+        ],
+        "grip": [
+          25,
+          0
+        ],
+        "backToAudience": false,
+        "bodyFacing": 1
+      },
+      {
+        "sheet": "grapple-0.png",
+        "x": 768,
+        "y": 768,
+        "w": 192,
+        "h": 192,
+        "pose": 4,
+        "back": [
+          0,
+          0
+        ],
+        "grip": [
+          18,
+          -3
+        ],
+        "backToAudience": false,
+        "bodyFacing": 1
+      },
+      {
+        "sheet": "grapple-1.png",
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 5,
+        "back": [
+          0,
+          0
+        ],
+        "grip": [
+          18,
+          -3
+        ],
+        "backToAudience": false,
+        "bodyFacing": 1
+      },
+      {
+        "sheet": "grapple-1.png",
+        "x": 192,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 6,
+        "back": [
+          0,
+          0
+        ],
+        "grip": [
+          25,
+          0
+        ],
+        "backToAudience": false,
+        "bodyFacing": 1
+      },
+      {
+        "sheet": "grapple-1.png",
+        "x": 384,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 7,
+        "back": [
+          0,
+          0
+        ],
+        "grip": [
+          25,
+          0
+        ],
+        "backToAudience": false,
+        "bodyFacing": 1
+      },
+      {
+        "sheet": "grapple-1.png",
+        "x": 576,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 8,
+        "back": [
+          0,
+          0
+        ],
+        "grip": [
+          25,
+          0
+        ],
+        "backToAudience": false,
+        "bodyFacing": 1
+      },
+      {
+        "sheet": "grapple-1.png",
+        "x": 768,
+        "y": 0,
+        "w": 192,
+        "h": 192,
+        "pose": 9,
+        "back": [
+          0,
+          0
+        ],
+        "grip": [
+          25,
+          0
+        ],
+        "backToAudience": false,
+        "bodyFacing": 1
+      }
+    ],
+    "throw-assist": [
+      {
+        "sheet": "grapple-1.png",
+        "x": 0,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 0,
+        "back": [
+          0,
+          0
+        ],
+        "grip": [
+          25,
+          0
+        ],
+        "backToAudience": false,
+        "bodyFacing": 1
+      },
+      {
+        "sheet": "grapple-1.png",
+        "x": 192,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 1,
+        "back": [
+          0,
+          0
+        ],
+        "grip": [
+          25,
+          0
+        ],
+        "backToAudience": false,
+        "bodyFacing": 1
+      },
+      {
+        "sheet": "grapple-1.png",
+        "x": 384,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 2,
+        "back": [
+          0,
+          0
+        ],
+        "grip": [
+          25,
+          0
+        ],
+        "backToAudience": false,
+        "bodyFacing": 1
+      },
+      {
+        "sheet": "grapple-1.png",
+        "x": 576,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 3,
+        "back": [
+          0,
+          0
+        ],
+        "grip": [
+          25,
+          0
+        ],
+        "backToAudience": false,
+        "bodyFacing": 1
+      },
+      {
+        "sheet": "grapple-1.png",
+        "x": 768,
+        "y": 192,
+        "w": 192,
+        "h": 192,
+        "pose": 4,
+        "back": [
+          0,
+          0
+        ],
+        "grip": [
+          25,
+          0
+        ],
+        "backToAudience": false,
+        "bodyFacing": 1
+      },
+      {
+        "sheet": "grapple-1.png",
+        "x": 0,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 5,
+        "back": [
+          0,
+          0
+        ],
+        "grip": [
+          25,
+          0
+        ],
+        "backToAudience": false,
+        "bodyFacing": 1
+      },
+      {
+        "sheet": "grapple-1.png",
+        "x": 192,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 6,
+        "back": [
+          0,
+          0
+        ],
+        "grip": [
+          25,
+          0
+        ],
+        "backToAudience": false,
+        "bodyFacing": 1
+      },
+      {
+        "sheet": "grapple-1.png",
+        "x": 384,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 7,
+        "back": [
+          0,
+          0
+        ],
+        "grip": [
+          25,
+          0
+        ],
+        "backToAudience": false,
+        "bodyFacing": 1
+      },
+      {
+        "sheet": "grapple-1.png",
+        "x": 576,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 8,
+        "back": [
+          0,
+          0
+        ],
+        "grip": [
+          25,
+          0
+        ],
+        "backToAudience": false,
+        "bodyFacing": 1
+      },
+      {
+        "sheet": "grapple-1.png",
+        "x": 768,
+        "y": 384,
+        "w": 192,
+        "h": 192,
+        "pose": 9,
+        "back": [
+          0,
+          0
+        ],
+        "grip": [
+          25,
+          0
+        ],
+        "backToAudience": false,
+        "bodyFacing": 1
+      }
+    ]
+  },
+  "decodedBytesBeforeMips": 7340032,
+  "pngBytes": 565058
+}

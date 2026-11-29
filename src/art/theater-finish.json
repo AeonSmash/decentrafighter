@@ -1,0 +1,498 @@
+{
+  "version": "theater-show-v1",
+  "show": {
+    "surfaces": 16,
+    "triangles": 480,
+    "decodedBytes": 4194304
+  },
+  "showConsolidations": [
+    {
+      "from": "bay-1-1",
+      "to": "bay-0-1",
+      "surface": "glow"
+    },
+    {
+      "from": "bay-0-2",
+      "to": "bay-0-1",
+      "surface": "glow"
+    },
+    {
+      "from": "bay-0-0",
+      "to": "bay-0-1",
+      "surface": "velvet"
+    },
+    {
+      "from": "bay-2-0",
+      "to": "bay-2-1",
+      "surface": "timber"
+    },
+    {
+      "from": "bay-0-1",
+      "to": "bay-0-0",
+      "surface": "stone"
+    },
+    {
+      "from": "bay-1-1",
+      "to": "bay-1-0",
+      "surface": "stone"
+    },
+    {
+      "from": "bay-2-1",
+      "to": "bay-2-0",
+      "surface": "stone"
+    },
+    {
+      "from": "bay-0-2",
+      "to": "bay-1-2",
+      "surface": "velvet"
+    },
+    {
+      "from": "bay-2-0",
+      "to": "bay-1-0",
+      "surface": "velvet"
+    },
+    {
+      "from": "bay-1-2",
+      "to": "bay-0-1",
+      "surface": "glow"
+    },
+    {
+      "from": "bay-0-2",
+      "to": "bay-0-1",
+      "surface": "timber"
+    },
+    {
+      "from": "bay-1-1",
+      "to": "bay-1-2",
+      "surface": "ornament"
+    },
+    {
+      "from": "bay-0-0",
+      "to": "bay-1-0",
+      "surface": "timber"
+    },
+    {
+      "from": "bay-2-2",
+      "to": "bay-1-2",
+      "surface": "timber"
+    },
+    {
+      "from": "bay-0-0",
+      "to": "bay-1-0",
+      "surface": "ornament"
+    },
+    {
+      "from": "bay-0-2",
+      "to": "bay-1-2",
+      "surface": "ornament"
+    }
+  ],
+  "settings": {
+    "distance": 180,
+    "fighterHeight": 60,
+    "stageWidth": 240,
+    "stageElevation": -10
+  },
+  "textureFiles": [
+    "stone.png",
+    "timber.png",
+    "trim.png",
+    "velvet.png",
+    "ornament.png",
+    "entrance-lettering.png",
+    "gallery-partners.png"
+  ],
+  "imageUris": [
+    "stone.png",
+    "timber.png",
+    "trim.png",
+    "velvet.png",
+    "ornament.png",
+    "../art/fighter-select-v1/portraits.png",
+    "gallery-partners.png",
+    "../art/fighter-select-v1/chrono-t.png",
+    "entrance-lettering.png"
+  ],
+  "consolidations": [
+    [
+      "bay-1-0",
+      "dark",
+      "bay-1-1"
+    ],
+    [
+      "bay-1-2",
+      "dark",
+      "bay-1-1"
+    ],
+    [
+      "bay-0-1",
+      "ornament",
+      "bay-0-2"
+    ],
+    [
+      "bay-0-0",
+      "glow",
+      "bay-0-1"
+    ]
+  ],
+  "lanternRig": {
+    "file": "lanterns.glb",
+    "position": [
+      256,
+      176,
+      256
+    ],
+    "surfaces": 2,
+    "triangles": 288,
+    "count": 12,
+    "bytes": 103940,
+    "sha256": "266cc01b3e0787d0ac5b89e329ed29cfa4c229f31af19286827cd10b644b8334"
+  },
+  "movingFiles": [
+    "lanterns.glb",
+    "curtain.glb",
+    "mask-left.glb",
+    "mask-right.glb",
+    "rigger-left.glb",
+    "rigger-right.glb",
+    "gondola.glb"
+  ],
+  "nativeScale": [
+    -1,
+    1,
+    1
+  ],
+  "chunks": [
+    {
+      "id": "bay-0-0",
+      "file": "bay-0-0.glb",
+      "position": [
+        170.75,
+        140.5,
+        118.75163269042969
+      ],
+      "bounds": [
+        [
+          0.5,
+          0,
+          0.5
+        ],
+        [
+          341,
+          281,
+          237.00326538085938
+        ]
+      ],
+      "surfaces": 2,
+      "triangles": 3876,
+      "bytes": 374436,
+      "sha256": "8067177f438f332107048a52e67e4c00facab5280c81bd5d062e5f4edb97365a"
+    },
+    {
+      "id": "bay-0-1",
+      "file": "bay-0-1.glb",
+      "position": [
+        268.5,
+        137.10000610351562,
+        139.60000610351562
+      ],
+      "bounds": [
+        [
+          26,
+          0,
+          1
+        ],
+        [
+          511,
+          274.20001220703125,
+          278.20001220703125
+        ]
+      ],
+      "surfaces": 8,
+      "triangles": 10650,
+      "bytes": 1030212,
+      "sha256": "273ab1c507b8fab2c64413798d103a1c28ed459f485f4e5faad1747b242c85bf"
+    },
+    {
+      "id": "bay-0-2",
+      "file": "bay-0-2.glb",
+      "position": [
+        384.25,
+        140.5,
+        118.75341796875
+      ],
+      "bounds": [
+        [
+          257,
+          0,
+          0.5
+        ],
+        [
+          511.5,
+          281,
+          237.0068359375
+        ]
+      ],
+      "surfaces": 2,
+      "triangles": 3432,
+      "bytes": 331796,
+      "sha256": "a7f09849753e1a7bf05822e245ab617d8f5505a2d769a37f12d16caf73d17e44"
+    },
+    {
+      "id": "bay-1-0",
+      "file": "bay-1-0.glb",
+      "position": [
+        170.75,
+        140.5,
+        247.5
+      ],
+      "bounds": [
+        [
+          0.5,
+          0,
+          1
+        ],
+        [
+          341,
+          281,
+          494
+        ]
+      ],
+      "surfaces": 6,
+      "triangles": 5948,
+      "bytes": 576940,
+      "sha256": "6057a15f9191ab9452f0db13250e58c50468a558b740f4e2e8650188276c2c87"
+    },
+    {
+      "id": "bay-1-1",
+      "file": "bay-1-1.glb",
+      "position": [
+        256,
+        135.25,
+        256
+      ],
+      "bounds": [
+        [
+          26,
+          0,
+          18
+        ],
+        [
+          486,
+          270.5,
+          494
+        ]
+      ],
+      "surfaces": 6,
+      "triangles": 10500,
+      "bytes": 1013888,
+      "sha256": "0c769d8e81f5f0eac5d1a8ed372f6bbb2c46c6e13a1ffb18a8a15358e8ff7437"
+    },
+    {
+      "id": "bay-1-2",
+      "file": "bay-1-2.glb",
+      "position": [
+        346.6999969482422,
+        140.5,
+        264.5
+      ],
+      "bounds": [
+        [
+          181.89999389648438,
+          0,
+          18
+        ],
+        [
+          511.5,
+          281,
+          511
+        ]
+      ],
+      "surfaces": 5,
+      "triangles": 7316,
+      "bytes": 707544,
+      "sha256": "93f2edc55b2d0d1eb4f407bce7166e9914c5071db414f262eb4102cc0692a2f4"
+    },
+    {
+      "id": "bay-2-0",
+      "file": "bay-2-0.glb",
+      "position": [
+        170.75,
+        140.5,
+        423.25
+      ],
+      "bounds": [
+        [
+          0.5,
+          0,
+          335
+        ],
+        [
+          341,
+          281,
+          511.5
+        ]
+      ],
+      "surfaces": 3,
+      "triangles": 1356,
+      "bytes": 133412,
+      "sha256": "904b15466fd1e1f80c3094334eeafaf4da5968b3dc699da6cc529244baacab77"
+    },
+    {
+      "id": "bay-2-1",
+      "file": "bay-2-1.glb",
+      "position": [
+        243.5,
+        137.10000610351562,
+        426
+      ],
+      "bounds": [
+        [
+          1,
+          0,
+          341
+        ],
+        [
+          486,
+          274.20001220703125,
+          511
+        ]
+      ],
+      "surfaces": 2,
+      "triangles": 2828,
+      "bytes": 273800,
+      "sha256": "e630ab3a198b9ee02b3c2d2406681b06872ef07b24c7d4a0e9596aa850610be9"
+    },
+    {
+      "id": "bay-2-2",
+      "file": "bay-2-2.glb",
+      "position": [
+        384.25,
+        140.5,
+        423.25
+      ],
+      "bounds": [
+        [
+          257,
+          0,
+          335
+        ],
+        [
+          511.5,
+          281,
+          511.5
+        ]
+      ],
+      "surfaces": 4,
+      "triangles": 1428,
+      "bytes": 141232,
+      "sha256": "aa325d332e84f520aed0a78dd85c5be03e2d3f8e58611f0298abd3353746d225"
+    }
+  ],
+  "props": [
+    {
+      "file": "mask-left.glb",
+      "name": "Closed mask half",
+      "position": [
+        232.55,
+        143.42,
+        303
+      ],
+      "scale": [
+        46.5,
+        99,
+        3
+      ],
+      "surfaces": 3,
+      "triangles": 1561,
+      "bytes": 153056,
+      "sha256": "96176348708a07e3c94cd0c38537b9f0158d89053a217436e2bee74ec755fc3f"
+    },
+    {
+      "file": "mask-right.glb",
+      "name": "Closed mask half",
+      "position": [
+        279.45,
+        143.42,
+        303
+      ],
+      "scale": [
+        46.5,
+        99,
+        3
+      ],
+      "surfaces": 3,
+      "triangles": 1561,
+      "bytes": 153060,
+      "sha256": "b51eaf111a4ed6a0181bfe10e0cbf48c96fc0a04a4fa34c69f16c363e702f857"
+    },
+    {
+      "file": "rigger-left.glb",
+      "name": "Rigger -1 torso",
+      "position": [
+        172,
+        119.12,
+        282
+      ],
+      "scale": [
+        15.456000000000003,
+        18.768,
+        8.832
+      ],
+      "surfaces": 4,
+      "triangles": 2646,
+      "bytes": 258208,
+      "sha256": "e26dec9194bc7637c98894f66041eaa19449d41749066abef6fcdb4c48afe992"
+    },
+    {
+      "file": "rigger-right.glb",
+      "name": "Rigger 1 torso",
+      "position": [
+        340,
+        119.12,
+        282
+      ],
+      "scale": [
+        15.456000000000003,
+        18.768,
+        8.832
+      ],
+      "surfaces": 4,
+      "triangles": 2646,
+      "bytes": 258208,
+      "sha256": "0e8ce6e52956c9a683a7afe7b273fd0a92aa48ba23828a4ee4bf8b6f831a127a"
+    },
+    {
+      "file": "gondola.glb",
+      "name": "Gondola carriage",
+      "position": [
+        282,
+        96,
+        80
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "surfaces": 3,
+      "triangles": 168,
+      "bytes": 19468,
+      "sha256": "b336734915c9633710f82241eb70112480a5c9f5f81a307eb22018979fd17895"
+    }
+  ],
+  "staticSurfaces": 38,
+  "staticTriangles": 47334,
+  "curtainTriangles": 384,
+  "primitiveTriangles": 264,
+  "lanternTriangles": 288,
+  "propTriangles": 8582,
+  "instancedTriangles": 2646,
+  "dynamicBlocks": 44,
+  "visibleDynamicBlocks": 27,
+  "dynamicSurfaces": 62,
+  "sourceBoxes": 1822,
+  "colliders": 347,
+  "collisionSha256": "f14f67db53e3ab1eae28831414603d316ff059e53f4c60eb6c427e879d33406b",
+  "sourceSha256": "28858e0eb5dc8f362d0c4fb0bf5c13e25ba4deb186d81a7288533a59ce8c3a24"
+}
