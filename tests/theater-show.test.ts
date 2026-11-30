@@ -4,6 +4,7 @@ import {TheaterShow,ShowEvents,decodeShowPeer,allowedShowAsset,showStage,showRan
 import {createThroneDuel} from '../src/throne-duel'
 import {TheaterAttract} from '../src/theater-attract'
 import {SELECT_FIGHTERS} from '../src/fighter-select'
+import {fightTexturePaths} from '../src/fight-textures'
 import {stepCombat,NO_INPUT} from '../vendor/ruwa/src/combat/runtime'
 import {twinCue} from '../vendor/ruwa/src/combat/twin-tempest'
 function room(){let now=1795912789310;const clients:TheaterShow[]=[];const mail:{from:string;raw:string}[]=[]
@@ -11,6 +12,12 @@ function room(){let now=1795912789310;const clients:TheaterShow[]=[];const mail:
  const tick=(ms=100)=>{for(let t=0;t<ms;t+=100){now+=100;for(const c of clients)c.tick(now);for(const m of mail.splice(0))for(const c of clients)if(c.self.id!==m.from)c.receive(m.raw,now)}}
  return {add,tick,clients,get now(){return now}}
 }
+
+test('every current fighter and enemy texture is accepted by spectator playback',()=>{
+ for(const fighter of SELECT_FIGHTERS)for(const path of fightTexturePaths(fighter)){
+  assert.ok(allowedShowAsset(path.replace(/^assets\//,'')),`${fighter}: ${path}`)
+ }
+})
 test('unoccupied stage rotates through all five fighters and wraps cleanly',()=>{
  const show=new TheaterShow('viewer','Viewer',()=>{},0)
  for(let round=0;round<2;round++)for(let i=0;i<SELECT_FIGHTERS.length;i++){

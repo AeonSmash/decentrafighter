@@ -3,7 +3,7 @@
 # Verified by: npm run audit:scene (repo root).
 tools/
 
-# Replaced 3D cast studies; the optional relief preview remains included.
+# Replaced 3D cast studies; all production fighters use 2D sprites.
 assets/models/cast/counterweight-rigger.glb
 assets/models/cast/curtain-rigger.glb
 assets/models/cast/midnight-marionette.glb

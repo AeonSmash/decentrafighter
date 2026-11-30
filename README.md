@@ -22,7 +22,7 @@ documents and private production/review records are excluded. Runtime manifests 
 included so reviewers can inspect the complete rendering and combat implementation.
 The live World is the playable submission; this source-only checkout is not a
 standalone playable art bundle. No dependency on private source-code packages.
-Source version: **0.70.0**. World publication is verified separately from source
+Source version: **0.70.2**. World publication is verified separately from source
 publication; this checkout alone is not evidence that a particular build is live.
 
 ## Build and inspect

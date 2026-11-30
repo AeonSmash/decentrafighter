@@ -1,4 +1,4 @@
-import {drawDetail} from './detail-canvas'
+import {drawDetail,preloadDetailImages} from './detail-canvas'
 import {art as currentArt,legacyArt} from './art'
 import {fightSpriteSheets} from './cast-sprites'
 import type {MoveId} from '../vendor/ruwa/src/combat/runtime'
@@ -24,7 +24,8 @@ async function load(){try{
  const urls=new Set(Object.values(art.animations).flatMap(c=>c.frames.map(f=>'/art/scene/'+f.sheet)))
  if(unified){candidate=await(await fetch('/art/tendai-unified-v1/manifest.json')).json();for(const c of Object.values(candidate.animations))for(const f of c.frames)urls.add('/art/tendai-unified-v1/'+f.sheet)}
  for(const sheet of fightSpriteSheets())urls.add('/art/marionette-sprites/'+sheet)
- await Promise.all([...urls].map(url=>new Promise<void>((resolve,reject)=>{const im=new Image();im.onload=()=>{images.set(url,im);resolve()};im.onerror=()=>reject(Error(url));im.src=url})));ready=true
+ await Promise.all([...urls].map(url=>new Promise<void>((resolve,reject)=>{const im=new Image();im.onload=()=>{images.set(url,im);resolve()};im.onerror=()=>reject(Error(url));im.src=url})))
+ await preloadDetailImages([...urls].map(url=>url.replace(/^\/art\/(?:scene\/|tendai-unified-v1\/)?/,'')));ready=true
 }catch(e){error=String(e)}}
 function draw(){
  if(!ready)return

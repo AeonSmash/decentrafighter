@@ -95,3 +95,6 @@ for row,group in enumerate(['tendai','dwarf','ontherise','empress','curtain','co
     draw.text((4,row*330+305),group+' : installed / source-detail',fill='white')
 board.save(D/'comparison.png')
 print(json.dumps({k:v for k,v in report.items() if k not in ['rejected','sourceBuildErrors']},indent=2));print('Unmatched:',len(rejected))
+# Preserve the audited cross-column receiver extraction corrections on rebuild.
+import runpy
+runpy.run_path(str(R/'tools/pack-enemy-crop-fixes.py'),run_name='__main__')

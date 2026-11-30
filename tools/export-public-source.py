@@ -69,7 +69,7 @@ documents and private production/review records are excluded. Runtime manifests 
 included so reviewers can inspect the complete rendering and combat implementation.
 The live World is the playable submission; this source-only checkout is not a
 standalone playable art bundle. No dependency on private source-code packages.
-Source version: **0.70.0**. World publication is verified separately from source
+Source version: **SOURCE_VERSION**. World publication is verified separately from source
 publication; this checkout alone is not evidence that a particular build is live.
 
 ## Build and inspect
@@ -125,7 +125,7 @@ third-party rights. Original creative content is not offered under the MIT licen
 shared game/presentation logic and browser rehearsals; `scene/src/` is the Decentraland
 SDK7 adapter. Source sprite pixels, fixed pivots, contact timing, hit pause and enemy
 reactions are independent of the renderer. All three encounters share the core.
-''',encoding='utf-8')
+'''.replace('SOURCE_VERSION',json.loads((ROOT/'package.json').read_text())['version']),encoding='utf-8')
 (DEST/'.gitignore').write_text('node_modules/\ndist/\nbin/\n.cache/\n.dcl/\n.env*\n*.log\n__pycache__/\ntest-results/\nplaywright-report/\nreview/\n',encoding='utf-8')
 (DEST/'.gitattributes').write_text('* text=auto eol=lf\n',encoding='utf-8')
 (DEST/'source-manifest.json').write_text(json.dumps({'version':json.loads((ROOT/'package.json').read_text())['version'],'files':records,'excluded':'Private history, media, story documents, casting/contact data, references, review captures and local tooling state.'},indent=2)+'\n',encoding='utf-8')

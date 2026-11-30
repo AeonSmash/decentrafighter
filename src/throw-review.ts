@@ -1,4 +1,4 @@
-import {drawDetail} from './detail-canvas'
+import {drawDetail,loadReviewImages} from './detail-canvas'
 import {createGrappleCue} from './grapple-cue-browser'
 import {rehearseThrow} from './throw-rehearsal'
 import {BrowserDuelAudio} from './duel-audio-browser'
@@ -9,12 +9,14 @@ document.querySelector<HTMLElement>('#grapple-escape')!.style.top='8px'
 let ready=false,error='',playing=true,tick=0,loops=0,sound=false,lastSound=-1
 const simulate=()=>rehearseThrow(select('enemy').value as Parameters<typeof rehearseThrow>[0],select('role').value,Number(select('facing').value) as 1|-1,select('scenario').value,select('mode').value,!new URLSearchParams(location.search).has('legacy'))
 let take=simulate()
-async function load(){scrub.max=String(take.frames.length-1);ready=false;try{await Promise.all([...new Set(take.frames.flatMap(f=>f.cells.map(c=>c.sheet)))].map(url=>images.has(url)?Promise.resolve():new Promise<void>((resolve,reject)=>{const im=new Image();im.onload=()=>{images.set(url,im);resolve()};im.onerror=()=>reject(Error(url));im.src=url})));ready=true}catch(e){error=String(e)}}
+let loadRevision=0
+async function load(){const revision=++loadRevision;scrub.max=String(take.frames.length-1);ready=false;error='';try{await loadReviewImages(take.frames.flatMap(f=>f.cells.map(c=>c.sheet)),images);if(revision===loadRevision)ready=true}catch(e){if(revision===loadRevision)error=String(e)}}
 for(const id of ['enemy','role','facing','scenario','mode'])select(id).onchange=()=>{take=simulate();tick=0;loops=0;lastSound=-1;audio.stop();void load()}
 play.onclick=()=>{playing=!playing;play.textContent=playing?'Pause':'Play';audio.stop()}
 document.querySelector<HTMLButtonElement>('#sound')!.onclick=async()=>{sound=!sound;if(sound)await audio.unlock();else audio.stop();document.querySelector('#sound')!.textContent=sound?'Sound on':'Enable sound'}
 scrub.oninput=()=>{tick=Number(scrub.value);playing=false;play.textContent='Play';audio.stop();draw()}
 function draw(){
+ if(!ready){document.querySelector('#status')!.textContent=error||'Loading current artwork…';return}
  const f=take.frames[Math.floor(tick)],scale=2.5,left=100,ground=450
  showEscape(f.escape)
  ctx.fillStyle='#211b2c';ctx.fillRect(0,0,1100,540);ctx.imageSmoothingEnabled=false;ctx.fillStyle='#46354c';ctx.fillRect(0,ground,1100,90)

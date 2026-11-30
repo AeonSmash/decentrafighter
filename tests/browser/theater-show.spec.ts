@@ -15,6 +15,10 @@ test('two visitors share one fighter, queue, cheers, late-join state and departu
  await page.waitForFunction(()=>(window as any).blockoutSnapshot?.().duel?.phase==='fighting')
  const spectator=await context.newPage();watch(spectator);await spectator.goto('/blockout.html?room=show-test&visitor=Beta')
  await spectator.waitForFunction(()=>(window as any).blockoutSnapshot?.().show?.frame?.phase==='fighting',null,{timeout:15000})
+ // The first network frame can arrive before both atlases finish decoding.
+ // Unready sprites intentionally stay hidden; require both to appear within
+ // the load budget rather than treating receipt as render readiness.
+ await spectator.waitForFunction(()=>(window as any).blockoutSnapshot?.().show?.spriteCount>=2,null,{timeout:15000})
  const live=await snapshot(spectator),host=await snapshot();expect(live.duel).toBeNull();expect(live.show.name).toBe('Alpha');expect(live.show.frame.fighter).toBe(host.duel.fighter);expect(live.show.spriteCount).toBeGreaterThanOrEqual(2)
  expect(live.show.frame.sprites.every((s:any)=>s.path===''||s.path.startsWith('art/'))).toBe(true);expect(live.show.bytes).toBeLessThan(24000)
  await spectator.locator('[data-view="west"]').click();await spectator.locator('#show-join').click()
@@ -39,7 +43,7 @@ test('all five current fighter banks transmit valid poses without fallback artwo
   await observer.goto(`/blockout.html?room=${room}&visitor=Observer`);await observer.waitForFunction(f=>(window as any).blockoutSnapshot?.().show?.frame?.fighter===f,fighter)
   await page.bringToFront()
   const state=await page.evaluate(()=>(window as any).blockoutSnapshot());writeFileSync(`review/empress-chain-v1/spectator-${fighter}.json`,JSON.stringify(state.show,null,2));expect(state.show.wireValid).toBe(true)
-  await page.keyboard.press('KeyK');await page.waitForTimeout(200)
+  await page.keyboard.press('Digit2');await page.waitForTimeout(200)
   const received=await observer.evaluate(()=>(window as any).blockoutSnapshot().show);expect(received.frame.sprites.length).toBeGreaterThanOrEqual(fighter==='ontherise'?3:2)
   if(fighter==='empress-trash')expect(received.frame.sprites.some((s:any)=>s.path.startsWith('art/roster-detail-v1/empress-'))).toBe(true)
   await page.locator('#leave-throne-fight').click();await observer.waitForFunction(()=>(window as any).blockoutSnapshot?.().show?.owner==='')
