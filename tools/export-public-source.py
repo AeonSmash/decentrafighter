@@ -107,6 +107,11 @@ WASD/arrows move, jump and crouch. Hold away to guard. **1/2** light/heavy punch
 **Shift** grab/escape. Direction and crouch change Space moves; follow the on-screen
 prompts for timed chains and the optional finisher. All five fighters share the keys.
 
+The native mobile adapter supplies matching held-touch controls, safe-area menus,
+queue/cheers and portrait arena framing. SPECIAL corresponds to Space, S1/S2 to
+3/4, and GRAB to Shift. The mobile candidate still requires real-device performance
+and multi-touch acceptance; compiling the adapter is not mobile certification.
+
 ## Credits and AI disclosure
 
 Developed by AeonSmash. Community character contributors include OnTheRise,

@@ -1,3 +1,7 @@
+import {isMobile} from '@dcl/sdk/platform'
+import {installMobileControls} from './mobile-platform'
+import {mobileFightFov} from '../../src/mobile-controls'
+import {UiCanvasInformation} from '@dcl/sdk/ecs'
 import {detailSprite} from '../../src/roster-detail'
 import {tendaiIdleOffset} from '../../src/tendai-idle-registration'
 import {spritePlane} from '../../src/sprite-plane'
@@ -29,6 +33,7 @@ export function main(){
  const lighting=installTheaterLighting()
  let config={...DEFAULT_BLOCKOUT},view:Viewpoint='throne',seated=false,time=0,clip='idle',sheet='',key='',motion=true
  let passageOpen=false,travelError=''
+ installMobileControls(()=>seated)
  const fight=new ThroneFight(()=>config)
  const show=installNativeShow(fight,n=>lighting.pulse(n));let wantsSeat=false,hadLease=false
  fight.canStart=()=>{if(fight.duel&&show.status?.queue.length){leave();show.request();return false}return !!show.status?.mine}
@@ -46,8 +51,9 @@ export function main(){
  const referenceSprite=new NativeShowSprites()
  Transform.create(camera);Transform.create(target);Transform.create(hero);Name.create(hero,{value:'Giant Tendai scale reference'})
  VirtualCamera.create(camera,{lookAtEntity:target})
- function updateCamera(){const p=cameraPose(config,view);Transform.getMutable(camera).position=v(...p.position);Transform.getMutable(target).position=v(...p.target)}
- function enter(){if(transit.ride.busy)return;if(!show.status?.mine||!show.core?.self.request){wantsSeat=(!show.status?.owner||show.status.owner===show.core?.self.id)&&!show.status?.queue.length;show.request();return}wantsSeat=false;seated=true;fight.openMenu();PointerLock.createOrReplace(engine.CameraEntity,{isPointerLocked:true});view='throne';updateCamera();MainCamera.createOrReplace(engine.CameraEntity,{virtualCameraEntity:camera});InputModifier.createOrReplace(engine.PlayerEntity,{mode:InputModifier.Mode.Standard({disableWalk:true,disableJog:true,disableRun:true,disableJump:true})})}
+ function updateCamera(){const p=cameraPose(config,view);Transform.getMutable(camera).position=v(...p.position);Transform.getMutable(target).position=v(...p.target);const c=UiCanvasInformation.getOrNull(engine.RootEntity);VirtualCamera.getMutable(camera).fov=isMobile()?mobileFightFov(c?.width||800,c?.height||400,config.distance,config.stageWidth,c?.screenInsetArea):60}
+ let mobileViewport=''
+ function enter(){if(transit.ride.busy)return;if(!show.status?.mine||!show.core?.self.request){wantsSeat=(!show.status?.owner||show.status.owner===show.core?.self.id)&&!show.status?.queue.length;show.request();return}wantsSeat=false;seated=true;fight.openMenu();if(!isMobile())PointerLock.createOrReplace(engine.CameraEntity,{isPointerLocked:true});view='throne';updateCamera();MainCamera.createOrReplace(engine.CameraEntity,{virtualCameraEntity:camera});InputModifier.createOrReplace(engine.PlayerEntity,{mode:InputModifier.Mode.Standard({disableWalk:true,disableJog:true,disableRun:true,disableJump:true})})}
  function startFight(){if(transit.ride.busy)return;if(!seated)enter();if(seated)fight.start()}
  function leave(){wantsSeat=false;show.cancel();fight.stop();seated=false;MainCamera.deleteFrom(engine.CameraEntity);InputModifier.deleteFrom(engine.PlayerEntity)}
  const groundReturn=new GroundReturn(async()=>{
@@ -113,6 +119,7 @@ export function main(){
   clip:(next:string)=>{clip=next;time=0;key=''},toggleMotion:()=>{motion=!motion}
  })
  engine.addSystem(dt=>{
+  if(isMobile()){const c=UiCanvasInformation.getOrNull(engine.RootEntity),next=JSON.stringify([c?.width,c?.height,c?.screenInsetArea]);if(next!==mobileViewport){mobileViewport=next;fight.touchViewportChanged();updateCamera()}}
   transit.update(dt);discoveries.update(dt);theaterCues.update()
   if(!transit.ride.busy)groundReturn.update(dt,Transform.getOrNull(engine.PlayerEntity)?.position)
   time+=Math.min(dt,.1)

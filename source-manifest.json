@@ -1,5 +1,5 @@
 {
-  "version": "0.70.2",
+  "version": "0.71.0",
   "files": [
     {
       "path": "LICENSE",
@@ -118,13 +118,13 @@
     },
     {
       "path": "package-lock.json",
-      "sha256": "564275ce570b1f8d5f1ef53ecc348593e72b06cd3065b188dcee5ebb3458a13c",
-      "sourceSha256": "bfc3342bf4200642a4a59465014f1e2475b5567043a298f2c27488ce67d0918e"
+      "sha256": "0eac1eaf97b62a27a4168ca8925d81b741d3de44c448d9f08813b65879776de3",
+      "sourceSha256": "d8b358957318a16799300a02dd3717afc5e17fed424471d9f6379af29f124b2e"
     },
     {
       "path": "package.json",
-      "sha256": "2e34c6afed3170e4b64651a1b675f73c423359e75f18ccc9e0eb984e5b6ff75a",
-      "sourceSha256": "793884e3000fd7144ea682c230227b88194af3e389e31112f5c078e6dd7dfc2d"
+      "sha256": "4ff05a09e4bd9ca685ed2d57339f05bc907ee35c32478d0dc0669b6273169ab4",
+      "sourceSha256": "5212d69ebaffebfeff7ecce4ffde0a8b4aa83159d31227a429282fe53bf5a950"
     },
     {
       "path": "playwright.config.ts",
@@ -143,13 +143,13 @@
     },
     {
       "path": "scene/package-lock.json",
-      "sha256": "c548f3451e5f15b61bd8d5716b15e82bb869f26f7d6382210a3c53cc1ec1d917",
-      "sourceSha256": "1e4874812f8e957a29576fe8ec2b72593151c2ecd9601e9c68ce2e1e49d44578"
+      "sha256": "5e8fa377975b5018d3682fa52897b3f15f1bfdaa2fca79831a21b9b60a56e3ab",
+      "sourceSha256": "2d8b939104e5942e3593765ee7b616f0b45f0a12bc3c2d749d62a41f9d41e252"
     },
     {
       "path": "scene/package.json",
-      "sha256": "a52feebe58db108422bdf2b12c85fec322ae3e523ebfca8c24e46462cf92ea20",
-      "sourceSha256": "6ee64550ea8cf2bce66bdda9fbdb294d13cbedab75923aed3087b3692ec1f889"
+      "sha256": "ba8699bb93c9c8ef6976468f9d028c9aceb94b26d8e201ce572d58053ad5222a",
+      "sourceSha256": "e41435101a441e734f71bfc9414247c23056d38625a5301b4241eb57e26bed62"
     },
     {
       "path": "scene/scene.json",
@@ -163,13 +163,18 @@
     },
     {
       "path": "scene/src/blockout-hud.tsx",
-      "sha256": "7a4d59c8d0bdb9c4119d163357fc93bc725fd4a16d16c61c80dc75cc7b00d2e5",
-      "sourceSha256": "05351325a014fc0f3f62488adc51be8fd4468213c833769a1e76d19f59f79c06"
+      "sha256": "9ec7c577a0d623fdcc073932691bfdc18698a77346dd9dd4e81d80fcc1bcb956",
+      "sourceSha256": "a3b4ce8075d77ba956d80c3737d0792f44a5e1d9409aedd53a4fdac91d63854e"
     },
     {
       "path": "scene/src/combat-lab.ts",
       "sha256": "2e4d32380efbac7b0361e16a6c75cb61923dde8491fbbacb2e3bd8d20e098ffa",
       "sourceSha256": "0d8da261ab87e177b2a95052891a10b186d134aed9e42d39e9e2dad7a1d7f0c4"
+    },
+    {
+      "path": "scene/src/fight-input-actions.ts",
+      "sha256": "ab611efa7fc3d1f51e764c5d679ac8ac72da587af2431bb99ff9831208b02517",
+      "sourceSha256": "ab611efa7fc3d1f51e764c5d679ac8ac72da587af2431bb99ff9831208b02517"
     },
     {
       "path": "scene/src/fight-music.ts",
@@ -188,8 +193,18 @@
     },
     {
       "path": "scene/src/index.ts",
-      "sha256": "f44a85fa35cd4acd65cfd47db5ba45e8eae4577f293c0e2d246d25df4c156308",
-      "sourceSha256": "cd3b1c654e03a83c326d3ec0dde5d7ede6a243984ab59b99362cf09e31b0438d"
+      "sha256": "ef9566aff52bd7c479766e768231502d0435c9b06f1d22fd6d8ea8787999976e",
+      "sourceSha256": "94bbf100337f4aa5f37baf27baaf663aaa24c388128817f6582a7b51612a51fd"
+    },
+    {
+      "path": "scene/src/mobile-hud.tsx",
+      "sha256": "7126bc31f991f329a8d72966e4219cf6023172521a512800502745b9c32747d5",
+      "sourceSha256": "7126bc31f991f329a8d72966e4219cf6023172521a512800502745b9c32747d5"
+    },
+    {
+      "path": "scene/src/mobile-platform.ts",
+      "sha256": "aeffcfffd519fe3861ea20a96898eaafdb6c6869efa0269a0e01a3a6ba0d1ed6",
+      "sourceSha256": "aeffcfffd519fe3861ea20a96898eaafdb6c6869efa0269a0e01a3a6ba0d1ed6"
     },
     {
       "path": "scene/src/native-sprite-surfaces.ts",
@@ -208,8 +223,8 @@
     },
     {
       "path": "scene/src/sprite-textures.ts",
-      "sha256": "ee902801c4f66abd24b3c98dbf0d73874dc31bde7fa743c19be703e5a3142d73",
-      "sourceSha256": "ee902801c4f66abd24b3c98dbf0d73874dc31bde7fa743c19be703e5a3142d73"
+      "sha256": "869d78e70d94bf429e001ebafa374c92e258b2fdf890025c138afb69f2e5b1aa",
+      "sourceSha256": "869d78e70d94bf429e001ebafa374c92e258b2fdf890025c138afb69f2e5b1aa"
     },
     {
       "path": "scene/src/theater-cues.ts",
@@ -243,8 +258,8 @@
     },
     {
       "path": "scene/src/throne-fight.ts",
-      "sha256": "9f685e0967fb5b6fd804e5b8af59079ae9359194e76233f9972f43ffdbb82fff",
-      "sourceSha256": "377b4f996208f0fe027f9ba5e19ebb0ea1ee721485b85734419a5c1feb40710a"
+      "sha256": "01fe5cd417f85891b26029295151532b9af4a94ac5bd01eef2982aa492d2b1b4",
+      "sourceSha256": "a93c91c33b97aef3d7b65578d2635edab53dd8d1292041e8af16c1e881e1082f"
     },
     {
       "path": "scene/tools/sdk.cjs",
@@ -785,6 +800,11 @@
       "path": "src/marionette-motion.ts",
       "sha256": "0583e8c530796d9ebcbe1e0f7895b6da6ced92e9bff0483762607147e793bdcb",
       "sourceSha256": "1905c64797dde8a63fd335b060b4e01e11bd78b5a6ccec5d5e3cc297dbe0ca7d"
+    },
+    {
+      "path": "src/mobile-controls.ts",
+      "sha256": "72c6736d14d76dfae61e41692d485ed9b8d43097a74daed9cfc45929e25e8316",
+      "sourceSha256": "72c6736d14d76dfae61e41692d485ed9b8d43097a74daed9cfc45929e25e8316"
     },
     {
       "path": "src/native-fight-input.ts",
@@ -1717,6 +1737,11 @@
       "sourceSha256": "963c356f30077edb3187046bad07f652b5739f589967b48fbf000a1e03cabc61"
     },
     {
+      "path": "tests/mobile-controls.test.ts",
+      "sha256": "25edb49d18fe174de36af1d45fe7696f7a4d2c5221da5ca3fc29387ead15b086",
+      "sourceSha256": "25edb49d18fe174de36af1d45fe7696f7a4d2c5221da5ca3fc29387ead15b086"
+    },
+    {
       "path": "tests/native-fight-input.test.ts",
       "sha256": "513443441ad420c54e0ef6e48a93a198b81fae0ce556366bda59333d762d53f3",
       "sourceSha256": "268c92317b43b5288fc3658376a61be41c241f373d7a3e0381bd994d075e171d"
@@ -1968,8 +1993,8 @@
     },
     {
       "path": "tools/audit-scene-budget.ts",
-      "sha256": "4845810c42a70865c2e0564ba294cf6a4b5435bba7da9e0e225200dd95a90c82",
-      "sourceSha256": "47da46eec77d074f0c259ca78bff8b67530cd41d9decba5986b90eb448f236f7"
+      "sha256": "0cb4ec023a9d4963a5715af4a15c534d84ab08c7249aeb93e3d8214914a0f394",
+      "sourceSha256": "6dca1ff49b5c924d40ed62b18fd5356ff6de38daea6b401748d69ed7d4fe4a25"
     },
     {
       "path": "tools/audit-sprite-library.py",
@@ -2027,6 +2052,11 @@
       "sourceSha256": "6cced6157c9ba76fe07161d4eb7c4a70db75fd724dfa6fcc94a754c5e0aee4c8"
     },
     {
+      "path": "tools/check-mobile-hud.mjs",
+      "sha256": "b6673247c21292382d91a10a90d5af0b261eca9d64b005db24ff3c591535d788",
+      "sourceSha256": "b6673247c21292382d91a10a90d5af0b261eca9d64b005db24ff3c591535d788"
+    },
+    {
       "path": "tools/export-cast-transitions.ts",
       "sha256": "5cc89dd24092e44d6bf14c85531aa0d7d9c6206e19aba7aeeaf100c1587daca8",
       "sourceSha256": "5cc89dd24092e44d6bf14c85531aa0d7d9c6206e19aba7aeeaf100c1587daca8"
@@ -2043,8 +2073,8 @@
     },
     {
       "path": "tools/export-public-source.py",
-      "sha256": "da74eaceb3b9c7dbb07dd9b853c51796e33ba666bef9af9dd13273793e10a0b8",
-      "sourceSha256": "da74eaceb3b9c7dbb07dd9b853c51796e33ba666bef9af9dd13273793e10a0b8"
+      "sha256": "918022a08c5e8eec7d6b244c1f697c7f06cf45db5b5a057d8f894402a7852152",
+      "sourceSha256": "918022a08c5e8eec7d6b244c1f697c7f06cf45db5b5a057d8f894402a7852152"
     },
     {
       "path": "tools/export-tendai-flow.ts",
@@ -2175,6 +2205,11 @@
       "path": "tools/measure-tendai-transitions.py",
       "sha256": "dbb9cd9390c8b5e6faa8c3145ec9a112e13a6d4c8a663ecbad96f4f2c3f4687c",
       "sourceSha256": "dbb9cd9390c8b5e6faa8c3145ec9a112e13a6d4c8a663ecbad96f4f2c3f4687c"
+    },
+    {
+      "path": "tools/optimize-runtime-png.py",
+      "sha256": "a981fc6becf106b79a397f8013e585c6b045bb50deb2451a2c02f7405e9f490f",
+      "sourceSha256": "a981fc6becf106b79a397f8013e585c6b045bb50deb2451a2c02f7405e9f490f"
     },
     {
       "path": "tools/pack-adult-tendai.py",

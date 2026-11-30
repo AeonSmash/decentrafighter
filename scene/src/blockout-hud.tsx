@@ -1,4 +1,6 @@
 import {TheaterShowHud} from './theater-show-hud'
+import {isMobile} from '@dcl/sdk/platform'
+import {createMobileHud} from './mobile-hud'
 import type {ShowStatus} from '../../src/theater-show'
 import {fightAnnouncement} from '../../src/arcade-hud'
 import {ArcadeBadgeArt,hudTexture} from './arcade-hud'
@@ -18,13 +20,15 @@ import {Color4} from '@dcl/sdk/math'
 import {hypeLabel} from '../../src/hype'
 import type {BlockoutSettings,Viewpoint} from '../../src/blockout'
 import {duelHero,duelRigger,duelEnemyName,duelCue,duelTimeLabel,countdownCue,type ThroneDuel} from '../../src/throne-duel'
-type State={artStatus:string;show?:ShowStatus;cheerCooldown:number;discoveryCount:number;discoveryTitle?:string;discoveryDetail?:string;discoveryAction?:string;rideNearby?:'throne'|'stage';rideBusy:boolean;rideMessage:string;lights:boolean;music:FightMusic;musicPlaying:boolean;musicVolume:number;fighter:PlayableFighter;welcomeSeconds:number;config:BlockoutSettings;view:Viewpoint;seated:boolean;clip:string;motion:boolean;passageOpen:boolean;travelError:string;duel:ThroneDuel|null;muted:boolean;inputSuspended:boolean}
-type Actions={joinShow:()=>void;cancelShow:()=>void;cheerShow:()=>void;inspectDiscovery:()=>void;visitDiscovery:(id:DiscoveryId)=>void;boardRide:()=>void;cancelRide:()=>void;toggleLights:()=>void;selectionKeyboard:()=>void;selectMusic:(m:FightMusic)=>void;previewMusic:()=>void;changeMusicVolume:(n:number)=>void;selectFighter:(f:PlayableFighter)=>void;toggleSound:()=>void;startFight:()=>void;pauseFight:()=>void;enter:()=>void;leave:()=>void;visit:(v:Viewpoint)=>void;reset:()=>void;view:(v:Viewpoint)=>void;clip:(name:string)=>void;toggleMotion:()=>void;}
-export function installBlockoutHud(read:()=>State,a:Actions){
+export type HudState={artStatus:string;show?:ShowStatus;cheerCooldown:number;discoveryCount:number;discoveryTitle?:string;discoveryDetail?:string;discoveryAction?:string;rideNearby?:'throne'|'stage';rideBusy:boolean;rideMessage:string;lights:boolean;music:FightMusic;musicPlaying:boolean;musicVolume:number;fighter:PlayableFighter;welcomeSeconds:number;config:BlockoutSettings;view:Viewpoint;seated:boolean;clip:string;motion:boolean;passageOpen:boolean;travelError:string;duel:ThroneDuel|null;muted:boolean;inputSuspended:boolean}
+export type HudActions={joinShow:()=>void;cancelShow:()=>void;cheerShow:()=>void;inspectDiscovery:()=>void;visitDiscovery:(id:DiscoveryId)=>void;boardRide:()=>void;cancelRide:()=>void;toggleLights:()=>void;selectionKeyboard:()=>void;selectMusic:(m:FightMusic)=>void;previewMusic:()=>void;changeMusicVolume:(n:number)=>void;selectFighter:(f:PlayableFighter)=>void;toggleSound:()=>void;startFight:()=>void;pauseFight:()=>void;enter:()=>void;leave:()=>void;visit:(v:Viewpoint)=>void;reset:()=>void;view:(v:Viewpoint)=>void;clip:(name:string)=>void;toggleMotion:()=>void;}
+export function installBlockoutHud(read:()=>HudState,a:HudActions){
+ const mobile=createMobileHud()
  let help=false,helpPage=0,tools=false,uiScale=1
  const button=(text:string,fn:()=>void,width=110)=><UiEntity uiTransform={{width:width*uiScale,height:36*uiScale,margin:2*uiScale,pointerFilter:'block'}} uiBackground={hudTexture('button')} onMouseDown={fn}><Label value={text} fontSize={18*uiScale} uiTransform={{width:'100%',height:'100%',pointerFilter:'none'}}/></UiEntity>
  ReactEcsRenderer.setUiRenderer(()=>{
   const s=read();uiScale=Math.min(1.8,Math.max(.8,(UiCanvasInformation.getOrNull(engine.RootEntity)?.height||1080)/1080))
+  if(isMobile()){const c=UiCanvasInformation.getOrNull(engine.RootEntity);return mobile(s,a,c?.width||800,c?.height||400,c?.screenInsetArea)}
   if(s.rideBusy)return <UiEntity uiTransform={{positionType:'absolute',position:{bottom:40,left:'30%'},width:'40%',height:110*uiScale,padding:10*uiScale,flexDirection:'column'}} uiBackground={hudTexture('panel')}><Label value={s.rideMessage} fontSize={22*uiScale} uiTransform={{height:44*uiScale}}/>{button('Stop ride · return to boarding landing',a.cancelRide,330)}</UiEntity>
   const canvas=UiCanvasInformation.getOrNull(engine.RootEntity)
   const w=canvas?.width||1920,hgt=canvas?.height||1080,scale=Math.min(1.8,Math.max(.8,hgt/1080))

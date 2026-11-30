@@ -114,7 +114,17 @@ const report={
  unclassifiedPublishedAssets:assets.filter(f=>f.published&&!f.required).map(f=>({path:f.path,bytes:f.bytes})),
  assets
 }
+const mobile={
+ source:'https://github.com/decentraland/sdk-skills/blob/main/optimize-scene/SKILL.md',verified:'2026-11-29',
+ content:{bytes:report.published.bytes,softBytes:120e6,hardBytes:150e6,softExceeded:report.published.bytes>120e6,hardExceeded:report.published.bytes>150e6,headroomToHardBytes:150e6-report.published.bytes},
+ architecture:{triangles:theater.staticTriangles+theater.curtainTriangles+theater.primitiveTriangles+theater.lanternTriangles+theater.propTriangles+theater.instancedTriangles,softTriangles:1000000,hardTriangles:1200000,colliders:theater.colliders,softColliders:1200,hardColliders:1500,note:'Authored theater only; live fighter surfaces, UI, effects and client avatars are not measured here.'},
+ textureInventory:{imageFiles:report.uniqueNativeImageFiles,softTextures:400,hardTextures:500,note:'Unique file inventory is not a live resident texture/material count.'},
+ bundle:{bytes:inventory.find(f=>f.path==='bin/game.js')?.bytes??0,developmentSizeSuspected:(inventory.find(f=>f.path==='bin/game.js')?.bytes??0)>5e6},
+ deviceAcceptance:'pending',unmeasured:['Live entities / meshes / geometries / materials / textures','Native draw calls','Process RSS (soft 1638 MB / hard 2048 MB)','Performance percentage (target >90%)','Real simultaneous touch input, phone focus/background recovery and sustained frame pacing'],
+}
 const outAt=process.argv.indexOf('--out')
-if(outAt>=0){const out=path.resolve(process.argv[outAt+1]);fs.mkdirSync(path.dirname(out),{recursive:true});fs.writeFileSync(out,JSON.stringify(report,null,2)+'\n')}
-console.log(JSON.stringify({version:report.version,publishMB:report.published.bytes/1e6,files:published.length,libraries:Object.fromEntries(Object.entries(library).map(([k,v])=>[k,{textures:v.textures,rgbaMiB:v.rgbaMiB}])),profiles,environment:report.environment,blockout:report.blockout,validation:report.validation,unclassified:report.unclassifiedPublishedAssets},null,2))
-if(missing.length||excludedRequired.length||report.validation.oversizeFiles.length||report.validation.workingBudgetExceeded||report.validation.missingModelTextures.length||report.validation.invalidEnvironmentTextures.length)process.exitCode=1
+if(outAt>=0){const out=path.resolve(process.argv[outAt+1]);fs.mkdirSync(path.dirname(out),{recursive:true});fs.writeFileSync(out,JSON.stringify({...report,mobile},null,2)+'\n')}
+console.log(JSON.stringify({version:report.version,publishMB:report.published.bytes/1e6,files:published.length,mobile,libraries:Object.fromEntries(Object.entries(library).map(([k,v])=>[k,{textures:v.textures,rgbaMiB:v.rgbaMiB}])),profiles,environment:report.environment,blockout:report.blockout,validation:report.validation,unclassified:report.unclassifiedPublishedAssets},null,2))
+// The old 80 MB working target remains visible. --mobile evaluates the separately
+// verified mobile hard cap; a soft-cap warning is never labelled full compliance.
+if(missing.length||excludedRequired.length||report.validation.oversizeFiles.length||(process.argv.includes('--mobile')?mobile.content.hardExceeded:report.validation.workingBudgetExceeded)||report.validation.missingModelTextures.length||report.validation.invalidEnvironmentTextures.length)process.exitCode=1

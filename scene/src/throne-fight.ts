@@ -1,3 +1,5 @@
+import {isMobile} from '@dcl/sdk/platform'
+import {nativeFightActions} from './fight-input-actions'
 import {detailSprite,detailEffect} from '../../src/roster-detail'
 import {EmpressLive,empressSheets,empressGuide,empressChainCue} from '../../src/empress-live'
 import {captureShowSprites} from './show-sprites'
@@ -31,7 +33,7 @@ import type {BlockoutSettings} from '../../src/blockout'
 import {CurtainSpriteSelector} from '../../src/cast-sprites'
 import {TENDAI_HIT_SOUNDS} from '../../src/tendai-hit-audio'
 const v=Vector3.create
-const actions:Partial<Record<DuelKey,InputAction|InputAction[]>>={left:InputAction.IA_LEFT,right:InputAction.IA_RIGHT,down:InputAction.IA_BACKWARD,jump:InputAction.IA_FORWARD,lp:[InputAction.IA_POINTER,InputAction.IA_ACTION_3],hp:InputAction.IA_ACTION_4,lk:InputAction.IA_PRIMARY,hk:InputAction.IA_SECONDARY,uppercut:InputAction.IA_JUMP,fireball:InputAction.IA_ACTION_5,palm:InputAction.IA_ACTION_6,grab:InputAction.IA_MODIFIER}
+const actions:Partial<Record<DuelKey,InputAction|InputAction[]>>={...nativeFightActions,lp:[InputAction.IA_POINTER,nativeFightActions.lp]}
 export class ThroneFight {
  onShowSound:(cues:SoundCue[])=>void=()=>{}
  canStart:()=>boolean=()=>true
@@ -99,6 +101,7 @@ export class ThroneFight {
  }
  private sheet='';private key='';private input=new NativeFightInput()
  get inputSuspended(){return this.input.suspended}
+ touchViewportChanged(){if(!isMobile())return;this.input.cursorChanged();this.clock.reset();if(this.duel)clearPilotInputs(this.duel.combat)}
  /** READY/FIGHT owns keyboard input immediately. Cursor capture is optional. */
  constructor(private config:()=>BlockoutSettings){
   // Warm the four English opening clips while the player approaches the throne.
@@ -106,11 +109,12 @@ export class ThroneFight {
   for(const name of TENDAI_HIT_SOUNDS){const e=engine.addEntity();Transform.create(e);Name.create(e,{value:`Preload ${name}`});AudioSource.create(e,{audioClipUrl:`assets/audio/duel/${duelAudioFile(name)}`,playing:false,volume:0,global:true})}
   // Catch focus boundaries even if both occur between our simulation samples.
   PointerLock.onChange(engine.CameraEntity,()=>{
+   if(isMobile())return
    this.input.cursorChanged();this.clock.reset()
    if(this.duel)clearPilotInputs(this.duel.combat)
   })
  }
- start(){if(!this.canStart())return;const retry=this.attempted||this.arrival.seconds()>=292;if(retry)this.arrival.reset();this.arrival.begin();const onboarding=this.arrival.seconds();this.attempted=true;this.stop();this.menuOpen=false;this.music.play();this.feedback=new DuelFeedback();this.openingFeedback=new OpeningFeedback();this.duel=createThroneDuel(retry,'run',onboarding,this.fighter);this.runStartedAt=Date.now();this.voices=Array.from({length:12},()=>this.entity('Local duel sound'));this.voice=0;this.selector=new PlayableArt();this.spriteSelector=new CurtainSpriteSelector();this.hero=this.entity('Playable '+this.fighter);this.heroParts=[this.hero,...Array.from({length:5},()=>this.entity('Player sprite layer'))];this.model=this.entity('Active enemy 2D sprite');this.companion=this.entity('Ganana partner sprite');this.rise=new RiseLive();this.chrono=new ChronoLive();this.empress=new EmpressLive();this.effects=Array.from({length:32},()=>this.entity('Duel contact / projectile'));retrySpriteTextures(fightTexturePaths(this.fighter));this.loadingArt=true;this.input.start();PointerLock.createOrReplace(engine.CameraEntity,{isPointerLocked:true})}
+ start(){if(!this.canStart())return;const retry=this.attempted||this.arrival.seconds()>=292;if(retry)this.arrival.reset();this.arrival.begin();const onboarding=this.arrival.seconds();this.attempted=true;this.stop();this.menuOpen=false;this.music.play();this.feedback=new DuelFeedback();this.openingFeedback=new OpeningFeedback();this.duel=createThroneDuel(retry,'run',onboarding,this.fighter);this.runStartedAt=Date.now();this.voices=Array.from({length:12},()=>this.entity('Local duel sound'));this.voice=0;this.selector=new PlayableArt();this.spriteSelector=new CurtainSpriteSelector();this.hero=this.entity('Playable '+this.fighter);this.heroParts=[this.hero,...Array.from({length:5},()=>this.entity('Player sprite layer'))];this.model=this.entity('Active enemy 2D sprite');this.companion=this.entity('Ganana partner sprite');this.rise=new RiseLive();this.chrono=new ChronoLive();this.empress=new EmpressLive();this.effects=Array.from({length:32},()=>this.entity('Duel contact / projectile'));retrySpriteTextures(fightTexturePaths(this.fighter));this.loadingArt=true;this.input.start();if(!isMobile())PointerLock.createOrReplace(engine.CameraEntity,{isPointerLocked:true})}
  stop(){this.silence();this.menuOpen=false;this.music.stop();this.surfaces.clear();this.uploads.clear();for(const e of this.entities)engine.removeEntity(e);this.entities=[];this.voices=[];this.effects=[];this.hero=null;this.heroParts=[];this.model=null;this.companion=null;this.duel=null;this.loadingArt=false;this.preparedFrames=0;this.artStatus='';this.clock.reset();this.sheet='';this.key='';this.enemySheet='';this.enemyKey='';this.input.stop()}
  toggleSound(){this.muted=!this.muted;if(this.muted)this.silence()}
  private silence(){this.cheers.cancel();if(this.cheerVoice!==null)AudioSource.stopSound(this.cheerVoice,true);if(this.selectionVoice!==null)AudioSource.stopSound(this.selectionVoice,true);for(const e of this.voices)AudioSource.stopSound(e,true)}
