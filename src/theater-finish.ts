@@ -3,14 +3,18 @@ import {DEFAULT_BLOCKOUT} from './blockout'
 
 export const THEATER_TEXTURES=['stone','timber','trim','velvet','ornament'] as const
 export const THEATER_IMAGE_URIS={stone:'stone.png',timber:'timber.png',trim:'trim.png',velvet:'velvet.png',ornament:'ornament.png',
- 'gallery-portraits':'../art/fighter-select-v1/portraits.png','gallery-rise':'gallery-partners.png','gallery-chrono':'../art/fighter-select-v1/chrono-t.png','gallery-lettering':'entrance-lettering.png'} as const
-export type TheaterSurface=keyof typeof THEATER_IMAGE_URIS|'plain'|'glow'|'ivory'|'dark'
+ 'gallery-portraits':'gallery-portraits.png','gallery-rise':'gallery-partners.png','gallery-chrono':'gallery-chrono.png','gallery-lettering':'entrance-lettering.png'} as const
+// Older mobile importers do not normalize ../ before looking up content hashes.
+// Same bytes/CIDs as the originals: keep dependencies beside the GLBs.
+export const THEATER_TEXTURE_ALIASES={'gallery-portraits.png':'../art/fighter-select-v1/portraits.png','gallery-chrono.png':'../art/fighter-select-v1/chrono-t.png'} as const
+export type TheaterSurface=keyof typeof THEATER_IMAGE_URIS|'plain'|'glow'|'ivory'|'dark'|'arcade-red'|'arcade-blue'|'arcade-yellow'
 /** Shared PBR factors, not vertex painting (unsupported by the native importer). */
-export const THEATER_TINTS:Record<TheaterSurface,string>={stone:'#8c7b91',timber:'#b59a85',trim:'#dcc394',velvet:'#94788c',ornament:'#d8c6ad',plain:'#69717b',glow:'#fff0d4',ivory:'#ead8ba',dark:'#271c2c','gallery-portraits':'#ffffff','gallery-rise':'#ffffff','gallery-chrono':'#ffffff','gallery-lettering':'#ffffff'}
+export const THEATER_TINTS:Record<TheaterSurface,string>={stone:'#8c7b91',timber:'#b59a85',trim:'#dcc394',velvet:'#94788c',ornament:'#d8c6ad',plain:'#69717b',glow:'#fff0d4',ivory:'#ead8ba',dark:'#271c2c','arcade-red':'#e63c53','arcade-blue':'#408be9','arcade-yellow':'#f4c83f','gallery-portraits':'#ffffff','gallery-rise':'#ffffff','gallery-chrono':'#ffffff','gallery-lettering':'#ffffff'}
 /** Texture-multiplied fill keeps details readable when native scene lights are disabled. */
 export const THEATER_FILL={textured:.12,plain:.008}
 /** Finished moving models inherit the original block's root/scale and choreography. */
 export function theaterModel(b:Block){
+ if(b.name==='Enter throne')return 'throne-controls.glb'
  if(b.name==='Gondola carriage')return 'gondola.glb'
  if(b.name==='Opaque rear curtain')return 'curtain.glb'
  if(b.name==='Closed mask half')return b.p[0]<256?'mask-left.glb':'mask-right.glb'

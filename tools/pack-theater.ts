@@ -10,13 +10,15 @@ import * as T from 'three'
 import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js'
 import {blockoutGeometry,DEFAULT_BLOCKOUT,type Block,type Point} from '../src/blockout'
 import {galleries,theaterWalkways} from '../src/theater'
-import {theaterDynamic,theaterSurface,theaterModel,theaterVisible,type TheaterSurface,THEATER_TEXTURES,THEATER_IMAGE_URIS,THEATER_TINTS,THEATER_FILL} from '../src/theater-finish'
+import {theaterDynamic,theaterSurface,theaterModel,theaterVisible,type TheaterSurface,THEATER_TEXTURES,THEATER_TEXTURE_ALIASES,THEATER_IMAGE_URIS,THEATER_TINTS,THEATER_FILL} from '../src/theater-finish'
 import {theaterProps} from './theater-props'
 import {theaterEntrance} from './theater-entrance'
 import {isSuspendedLantern,lanternSuspensions,lanternSwayQuaternion,LANTERN_SWAY_CLIP,LANTERN_SWAY_SECONDS,LANTERN_RIG_ORIGIN} from '../src/theater-lanterns'
 import {THEATER_SPOTS} from '../src/theater-lighting'
 import {gondolaGeometry} from '../src/theater-transit'
 import {navigationMarkers,discoveryStops} from '../src/theater-discoveries'
+
+for(const prefix of ['public/theater-v1','scene/assets/theater-v1'])for(const [alias,original] of Object.entries(THEATER_TEXTURE_ALIASES))fs.copyFileSync(path.join(prefix,original),path.join(prefix,alias))
 
 const ROOT=process.cwd(),source=blockoutGeometry(DEFAULT_BLOCKOUT),groups=new Map<string,Map<TheaterSurface,T.BufferGeometry[]>>()
 const records:{name:string;group:string;surface:TheaterSurface;bounds:number[][];triangles:number}[]=[]
@@ -257,7 +259,9 @@ for(const [from,surface,to] of consolidations){
 // Move sixteen smallest repeated-material batches to nearby same-material chunks.
 // Vertex data, UVs, lighting factors and collision sources are unchanged.
 const showConsolidations:{from:string;to:string;surface:TheaterSurface}[]=[]
-for(let i=0;i<SHOW_BUDGET.surfaces;i++){
+// The five-material arcade deck replaces one plain interaction box. Reserve
+// its four extra surfaces through the same lossless batch consolidation.
+for(let i=0;i<SHOW_BUDGET.surfaces+4;i++){
  const choices=[...groups].flatMap(([from,bucket])=>bucket.size<2?[]:[...bucket].flatMap(([surface,geometries])=>{
   const a=new T.Box3();for(const g of geometries){g.computeBoundingBox();a.union(g.boundingBox!)}
   const center=a.getCenter(new T.Vector3())
@@ -315,7 +319,7 @@ const curtain=glb([{surface:'velvet',geometry:curtainGeometry}],[0,0,0])
 for(const prefix of ['public/theater-v1','scene/assets/theater-v1'])fs.writeFileSync(path.join(ROOT,prefix,'curtain.glb'),curtain)
 const collisions=source.filter(b=>b.solid||b.interaction==='hatch'),dynamic=source.filter(theaterDynamic)
 const visibleDynamic=dynamic.filter(theaterVisible),dynamicSurfaces=lanternRig.surfaces+4+(props.find(p=>p.file==='gondola.glb')?.surfaces??0)+visibleDynamic.reduce((n,b)=>n+(props.find(p=>p.file===theaterModel(b))?.surfaces??1),0)
-const manifest={version:'theater-show-v1',show:SHOW_BUDGET,showConsolidations,settings:DEFAULT_BLOCKOUT,textureFiles:[...THEATER_TEXTURES.map(n=>n+'.png'),'entrance-lettering.png','gallery-partners.png'],imageUris:Object.values(THEATER_IMAGE_URIS),consolidations,lanternRig,movingFiles:['lanterns.glb','curtain.glb',...props.map(p=>p.file)],nativeScale:[-1,1,1],chunks,props,staticSurfaces:chunks.reduce((n,c)=>n+c.surfaces,0),staticTriangles:chunks.reduce((n,c)=>n+c.triangles,0),curtainTriangles:curtainGeometry.attributes.position.count/3,primitiveTriangles:visibleDynamic.filter(b=>!theaterModel(b)).length*12,lanternTriangles:lanternRig.triangles,propTriangles:props.reduce((n,p)=>n+p.triangles,0),instancedTriangles:props.find(p=>p.file==='rigger-left.glb')!.triangles,dynamicBlocks:dynamic.length,visibleDynamicBlocks:visibleDynamic.length,dynamicSurfaces:dynamicSurfaces+SHOW_BUDGET.surfaces,sourceBoxes:source.length,colliders:collisions.length,collisionSha256:createHash('sha256').update(JSON.stringify(collisions)).digest('hex'),sourceSha256:createHash('sha256').update(JSON.stringify(source)).digest('hex')}
+const manifest={version:'theater-show-v1',show:SHOW_BUDGET,showConsolidations,settings:DEFAULT_BLOCKOUT,textureFiles:[...THEATER_TEXTURES.map(n=>n+'.png'),'entrance-lettering.png','gallery-partners.png',...Object.keys(THEATER_TEXTURE_ALIASES)],imageUris:Object.values(THEATER_IMAGE_URIS),consolidations,lanternRig,movingFiles:['lanterns.glb','curtain.glb',...props.map(p=>p.file)],nativeScale:[-1,1,1],chunks,props,staticSurfaces:chunks.reduce((n,c)=>n+c.surfaces,0),staticTriangles:chunks.reduce((n,c)=>n+c.triangles,0),curtainTriangles:curtainGeometry.attributes.position.count/3,primitiveTriangles:visibleDynamic.filter(b=>!theaterModel(b)).length*12,lanternTriangles:lanternRig.triangles,propTriangles:props.reduce((n,p)=>n+p.triangles,0),instancedTriangles:props.find(p=>p.file==='rigger-left.glb')!.triangles,dynamicBlocks:dynamic.length,visibleDynamicBlocks:visibleDynamic.length,dynamicSurfaces:dynamicSurfaces+SHOW_BUDGET.surfaces,sourceBoxes:source.length,colliders:collisions.length,collisionSha256:createHash('sha256').update(JSON.stringify(collisions)).digest('hex'),sourceSha256:createHash('sha256').update(JSON.stringify(source)).digest('hex')}
 fs.writeFileSync(path.join(ROOT,'src/art/theater-finish.json'),JSON.stringify(manifest,null,2)+'\n')
 const review=path.join(ROOT,'review/theater-show-v1');fs.mkdirSync(review,{recursive:true});fs.writeFileSync(path.join(review,'geometry.json'),JSON.stringify({manifest,records},null,2)+'\n')
 if(manifest.staticSurfaces+manifest.dynamicSurfaces>100||manifest.staticTriangles+manifest.curtainTriangles+manifest.propTriangles+manifest.instancedTriangles+manifest.primitiveTriangles+manifest.lanternTriangles+SHOW_BUDGET.triangles>60000||chunks.some(c=>c.bounds[0].some(n=>n<0)||c.bounds[1][0]>512||c.bounds[1][2]>512||c.bounds[1][1]>330))throw new Error('Theater geometry budget/bounds exceeded')

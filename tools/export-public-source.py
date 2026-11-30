@@ -45,7 +45,7 @@ for rel in sorted(files):
     p=DEST / rel;p.parent.mkdir(parents=True,exist_ok=True)
     p.write_text((ROOT / rel).read_text(encoding='utf-8-sig'),encoding='utf-8',newline='\n')
     records.append({'path':rel,'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'sourceSha256':hashlib.sha256((ROOT / rel).read_bytes()).hexdigest()})
-(DEST/'README.md').write_text('''# Decentra Fighter: The Last Stand
+(DEST/'README.md').write_text('''# Decentra Fighter II: The Big Boss Fight
 
 [Play the authorized World](https://decentraland.org/jump?realm=decentrafighter.dcl.eth)
 
@@ -104,7 +104,10 @@ exported source file. Build output and dependencies are not committed.
 Take the throne, choose a fighter, then start. Control begins with the fight.
 WASD/arrows move, jump and crouch. Hold away to guard. **1/2** light/heavy punch,
 **E/F** light/heavy kick, **Space** contextual special, **3/4** direct specials,
-**Shift** grab/escape. Direction and crouch change Space moves; follow the on-screen
+**Shift** grab/escape. Airborne Space is a flying sidekick, back + Space a roundhouse,
+and forward + Space a close grab (release direction, then A/D selects the throw).
+Standing/crouching Space keeps the character chain or special; directional 3 selects
+additional specials. Follow the on-screen
 prompts for timed chains and the optional finisher. All five fighters share the keys.
 
 The native mobile adapter supplies matching held-touch controls, safe-area menus,

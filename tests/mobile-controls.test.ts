@@ -66,5 +66,6 @@ test('cancelled touch and hidden pause controls cannot leave movement or attacks
 })
 test('combo prompts distinguish punch taps from specials and grab escapes',()=>{
  assert.equal(touchKey('1 / 2 / E / F'),'JAB / CROSS / KICK / HEAVY')
+ assert.equal(touchKey('A'),'←');assert.equal(touchKey('D'),'→');assert.equal(touchKey('A / D'),'←/→')
  assert.equal(touchKey('SPACE'),'SPECIAL');assert.equal(touchKey('SHIFT'),'GRAB')
 })

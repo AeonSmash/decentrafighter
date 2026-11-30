@@ -2,6 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
 import {createCombat,stepCombat,NO_INPUT,attackBox,moveFor,type PilotInput,type PilotFighter} from '../vendor/ruwa/src/combat/runtime'
+import contacts from '../vendor/ruwa/data/shared-kick-contacts.json'
 import {DWARF_NORMALS,DWARF_EXPOSURES} from '../vendor/ruwa/src/combat/dwarf-kit'
 import {configurePlayable,PlayableArt,playerCell,playerSheet} from '../src/playable-fighter'
 import {createThroneDuel,stepThroneDuel,advanceThroneRunClock,advanceThroneDeadline,duelHero,duelRigger,duelEnemyVisible} from '../src/throne-duel'
@@ -25,7 +26,7 @@ test('live dwarf normals use their four measured contacts and ten-frame exposure
   tick({[button]:true});const seen=new Set<number>();let paused=false
   for(let i=0;i<90;i++){
    if(h.attack){const pose=dwarfPose(h);seen.add(pose.frame);const box=attackBox(h)
-    if(box){assert.equal(pose.frame,4);assert.ok(Math.abs(box.x+box.width/2-(h.x+dir*n.x))<.001)}
+    if(box){assert.equal(pose.frame,4);assert.ok(Math.abs(box.x+box.width/2-(h.x+dir*(button==='hk'?contacts['dwarf-roundhouse'].x:n.x)))<.001)}
    }
    if(s.hitStop)paused=true;tick()
   }
@@ -70,7 +71,7 @@ test('dwarf collar/toss pairs work on every live enemy in both directions and re
   const seen=new Set<number>()
   for(let i=0;i<32;i++){const p=dwarfPose(h);seen.add(p.frame);tick()}
   assert.equal(dwarfPose(h).frame,9);assert.equal(grappleLayers(h).length,5)
-  tick({uppercut:true});assert.ok(s.grab&&!s.grab.clinch)
+  tick({x:-dir});assert.ok(s.grab&&!s.grab.clinch)
   const throwFrames=new Set<number>();let maxY=0
   for(let i=0;i<100;i++){
    const p=dwarfPose(h);if(p.clip==='throw')throwFrames.add(p.frame)
@@ -86,7 +87,7 @@ test('collar misses, duck, fresh escape, timeout and enemy escape windows cannot
  for(const mode of ['far','duck','escape','timeout'] as const){
   const {s,h,e,tick}=fixture(mode==='far'?100:44)
   tick({grab:true},mode==='duck'?{down:true}:{})
-  for(let i=0;i<180;i++)tick({},mode==='duck'?{down:true}:mode==='escape'&&s.grab?.interactive&&s.grab.interactive.idle>=14?{grab:true}:{})
+  for(let i=0;i<230;i++)tick({},mode==='duck'?{down:true}:mode==='escape'&&s.grab?.interactive&&s.grab.interactive.idle>=14?{grab:true}:{})
   assert.equal(s.grab,null);assert.equal(e.grabbedBy,null);assert.equal(e.hp,240);assert.ok(!h.clinchMotion&&!e.clinchMotion)
  }
  for(const encounter of [1,2,3] as const){

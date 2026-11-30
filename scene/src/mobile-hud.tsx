@@ -1,3 +1,5 @@
+import {version as buildVersion} from '../../package.json'
+import {fightTip} from '../../src/fight-coach'
 import ReactEcs,{UiEntity,Label} from '@dcl/sdk/react-ecs'
 import {inputSystem} from '@dcl/sdk/ecs'
 import {Color4} from '@dcl/sdk/math'
@@ -17,7 +19,7 @@ import type {HudState,HudActions} from './blockout-hud'
 const gold=Color4.fromHexString('#f6d35c'),white=Color4.fromHexString('#fff8e9')
 /** Separate phone composition: desktop proportions and bindings remain intact. */
 export function createMobileHud(){
- let views=false,page=0,help=false
+ let menuOpen=false,views=false,page=0,help=false
  return (s:HudState,a:HudActions,width:number,height:number,insets:ScreenInsets={})=>{
   const l=mobileLayout(width,height,insets),box=(x:number,y:number,w:number,h:number)=>({positionType:'absolute' as const,position:{left:x,top:y},width:w,height:h})
   const text=(value:string,w:number,h=24,size=14)=><Label value={value} fontSize={size} color={white} uiTransform={{width:w,height:h,pointerFilter:'none',flexShrink:0}}/>
@@ -26,6 +28,9 @@ export function createMobileHud(){
   // their held actions even when a phone rotates without another pointer event.
   const root=(children:any)=><UiEntity key={`mobile-${width}-${height}-${JSON.stringify(insets)}`} uiTransform={{width:'100%',height:'100%',pointerFilter:'none'}}>{children}</UiEntity>
   const panel=(children:any)=><UiEntity uiTransform={{...box(l.left,l.top,l.w,l.h),padding:8,flexDirection:'column',alignItems:'center',justifyContent:'center',pointerFilter:'block'}} uiBackground={hudTexture('panel')}>{children}</UiEntity>
+  const collapse=()=>{menuOpen=false;views=false}
+  const thenCollapse=(fn:()=>void)=>()=>{collapse();fn()}
+  if(s.rideBusy||s.duel||s.seated)collapse()
   if(s.rideBusy)return root(<UiEntity uiTransform={{...box(l.left,l.top,l.w,106),padding:8,flexDirection:'column',alignItems:'center'}} uiBackground={hudTexture('panel')}>{text(s.rideMessage,l.w-16,42)}{button('STOP RIDE',a.cancelRide,160)}</UiEntity>)
   if(s.duel){
    const d=s.duel,h=duelHero(d),r=duelRigger(d),ended=d.phase==='victory'||d.phase==='defeat'
@@ -35,13 +40,13 @@ export function createMobileHud(){
      'Hold arrows to move. JUMP leaps; DUCK crouches. Hold away to guard; down + away guards low.',
      'JAB / CROSS: light / heavy punch. KICK / HEAVY: light / heavy kick. Hold DUCK for crouching attacks.',
      'SPECIAL = Space. S1 = 3. S2 = 4. GRAB = Shift. Tap again at gold cues; holding never chains automatically.',
-     ...quickGuide(true,s.fighter).slice(3).map(touchCopy),
+     ...quickGuide(false,s.fighter).slice(3).map(touchCopy),
     ]
     page=Math.max(0,Math.min(page,guide.length-1))
     const ann=fightAnnouncement(d),bw=Math.min(240,l.w-16,(l.h-130)*1.5)
     return root(panel(<UiEntity uiTransform={{width:'100%',height:'100%',flexDirection:'column',alignItems:'center',justifyContent:'space-around'}}>
      {ended&&ann?<ArcadeBadgeArt badge={ann.badge} width={bw}/>:text(help?'MOVE GUIDE':'PAUSED',l.w-16,32,21)}
-     {text(ended?(ann?.detail??duelCue(d,'native')):help?guide[page]:'Ready when you are.',l.w-32,help?Math.min(128,l.h-160):48,16)}
+     {text(ended?(ann?.detail??duelCue(d,'native')):help?guide[page]:'Combat paused. The five-minute run clock continues.',l.w-32,help?Math.min(128,l.h-160):48,16)}
      {help&&!ended?<UiEntity uiTransform={{width:l.w-16,flexDirection:'row',justifyContent:'space-between'}}>{button('← BACK',()=>page=(page+guide.length-1)%guide.length,92)}{text(`${page+1} / ${guide.length}`,64,44)}{button('NEXT →',()=>page=(page+1)%guide.length,92)}</UiEntity>:null}
      <UiEntity uiTransform={{width:l.w-16,flexDirection:'row',justifyContent:'space-between'}}>{button(ended?'RETRY':'RESUME',()=>{help=false;ended?a.startFight():a.pauseFight()},(l.w-26)/2,true)}{button('LEAVE',a.leave,(l.w-26)/2)}</UiEntity>
      {!ended?<UiEntity uiTransform={{width:l.w-16,flexDirection:'row',justifyContent:'space-between'}}>{button(s.artStatus?'RETRY ART':help?'CLOSE GUIDE':'MOVES',()=>{if(s.artStatus)a.startFight();else help=!help},(l.w-26)/2)}{button(s.muted?'SOUND OFF':'SOUND ON',a.toggleSound,(l.w-26)/2)}</UiEntity>:null}
@@ -50,14 +55,15 @@ export function createMobileHud(){
    const bar=(name:string,hp:number,max:number,w:number)=><UiEntity uiTransform={{width:w,flexDirection:'column',pointerFilter:'none'}}>{text(name,w,22,13)}<UiEntity uiTransform={{width:w,height:10,pointerFilter:'none'}} uiBackground={{color:Color4.fromHexString('#662d42')}}><UiEntity uiTransform={{width:`${Math.max(0,Math.min(100,hp/max*100))}%`,height:10,pointerFilter:'none'}} uiBackground={{color:hp/max<.25?Color4.fromHexString('#ff825d'):gold}}/></UiEntity></UiEntity>
    const opening=s.artStatus?null:countdownCue(d),cue=s.artStatus||touchCopy(duelCue(d,'native'))
    const chain=dwarfChainCue(d,true),escape=descentPrompt(d,s.inputSuspended,true)??grappleEscapePrompt(d,s.inputSuspended)
-   const prompt=escape?`${escape.title} ${escape.key?touchKey(escape.key):''}`:chain?.open?`TAP ${touchKey(chain.key)} · ${chain.count} HITS`:''
+   const tip=fightTip(d)
+   const prompt=escape?`${escape.title} ${escape.key?touchKey(escape.key):''}`:chain?.open?`TAP ${touchKey(chain.key)} · ${chain.count} HITS`:tip?`${tip.keys.map(touchKey).join(' + ')} · ${tip.title}`:''
    const controls=!s.artStatus&&!s.inputSuspended&&d.phase!=='countdown'
    const openingW=Math.min(l.w*.5,(l.controlsTop-l.top-64)*(opening==='fight'?2:1),300)
    return root(<UiEntity uiTransform={{width:'100%',height:'100%',pointerFilter:'none'}}>
     <UiEntity uiTransform={{...box(l.left,l.top,l.w,72),padding:5,flexDirection:'column',pointerFilter:'none'}} uiBackground={hudTexture('panel')}>
      <UiEntity uiTransform={{width:'100%',height:40,flexDirection:'row',justifyContent:'space-between',pointerFilter:'none'}}>
-      {bar(fighterName(d.fighter),h.hp,h.maxHp,(l.w-120)/2)}{text(duelTimeLabel(d),52,38,20)}{bar(duelEnemyName(d),r.hp,r.maxHp,(l.w-120)/2)}
-      {button('Ⅱ',()=>{help=false;a.pauseFight()},44)}
+      {bar(fighterName(d.fighter),h.hp,h.maxHp,(l.w-140)/2)}{text(duelTimeLabel(d),52,38,20)}{bar(duelEnemyName(d),r.hp,r.maxHp,(l.w-140)/2)}
+      {button('PAUSE',()=>{help=false;a.pauseFight()},64)}
      </UiEntity>{text(prompt||cue,l.w-10,24,13)}
     </UiEntity>
     {opening?<UiEntity uiTransform={{...box((width-openingW)/2,l.top+80,openingW,openingW/(opening==='fight'?2:1)),pointerFilter:'none'}} uiBackground={{textureMode:'stretch',texture:{src:`assets/art/countdown/${opening}.png`,filterMode:'bi-linear'}}}/>:null}
@@ -85,19 +91,29 @@ export function createMobileHud(){
     <UiEntity uiTransform={{width:l.w-16,flexDirection:'row',justifyContent:'space-between'}}>{button('FIGHT!',a.startFight,(l.w-26)*.66,true)}{button('LEAVE',a.leave,(l.w-26)*.32)}</UiEntity>
    </UiEntity>))
   }
-  const show=s.show,panelW=Math.min(l.w,480),left=l.left+(l.w-panelW)/2
-  return root(<UiEntity uiTransform={{...box(left,l.top,panelW,views?224:126),padding:6,flexDirection:'column',alignItems:'center'}} uiBackground={hudTexture('panel')}>
-   {text(show?.queued?`YOUR PLACE: ${show.queued}`:show?.owner?`${show.name} · ${fighterName(show.fighter)}`:'FIVE FIGHTERS · ONE THRONE',panelW-12,24,14)}
-   <UiEntity uiTransform={{width:panelW-12,flexDirection:'row',justifyContent:'space-between'}}>
-    {button(show?.queued?'CANCEL':show?.mine?'TAKE SEAT':'PLAY / QUEUE',show?.queued?a.cancelShow:a.joinShow,(panelW-24)*.42)}
-    {button(s.cheerCooldown?`CHEER ${s.cheerCooldown}`:'CHEER!',a.cheerShow,(panelW-24)*.28)}
-    {button(views?'CLOSE':'VIEWS',()=>{views=!views},(panelW-24)*.28)}
+  const show=s.show,panelW=Math.min(l.w,360),left=l.left+(l.w-panelW)/2,dockW=Math.min(l.w,160),dockY=height-l.bottom-44
+  const info=s.travelError||s.discoveryAction,title=l.h>=330,retry=!!s.theaterLoad?.canRetry
+  const panelH=12+(title?20:0)+44+(info?24:0)+(s.theaterLoad?20:0)+(retry?44+(!views?24:0):0)+(views?88:0)
+  // Keep the resting HUD between the native joystick and action buttons. Only
+  // the visible panel/tab captures touch; the remaining world stays interactive.
+  return root(<UiEntity uiTransform={{width:'100%',height:'100%',pointerFilter:'none'}}>
+   <UiEntity uiTransform={{...box(l.left+(l.w-dockW)/2,dockY,dockW,44),pointerFilter:'none'}}>
+    {button(menuOpen?'HIDE ▼':show?.queued?`QUEUE #${show.queued} ▲`:retry||s.travelError?'THEATER ! ▲':'THEATER ▲',()=>{if(menuOpen)collapse();else menuOpen=true},dockW,menuOpen)}
    </UiEntity>
-   {text(s.travelError||s.discoveryAction||'Explore the theater or join the next fight.',panelW-12,36,12)}
+   {menuOpen?<UiEntity uiTransform={{...box(left,dockY-6-panelH,panelW,panelH),padding:6,flexDirection:'column',alignItems:'center',pointerFilter:'block'}} uiBackground={hudTexture('panel')}>
+   {title?text(show?.queued?`YOUR PLACE: ${show.queued}`:show?.owner?`${show.name} · ${fighterName(show.fighter)}`:'FIVE FIGHTERS · ONE THRONE',panelW-12,20,12):null}
+   <UiEntity uiTransform={{width:panelW-12,flexDirection:'row',justifyContent:'space-between'}}>
+    {button(show?.queued?'CANCEL':show?.mine?'TAKE SEAT':'PLAY / QUEUE',thenCollapse(show?.queued?a.cancelShow:a.joinShow),(panelW-24)*.42)}
+    {button(s.cheerCooldown?`CHEER ${s.cheerCooldown}`:'CHEER!',a.cheerShow,(panelW-24)*.28)}
+    {button(views?'BACK':'VIEWS',()=>{views=!views},(panelW-24)*.28)}
+   </UiEntity>
+   {info?text(info,panelW-12,24,12):null}
+   {s.theaterLoad?text(s.theaterLoad.label+' · v'+buildVersion,panelW-12,20,12):null}
+   {s.theaterLoad?.canRetry?<UiEntity uiTransform={{width:panelW-12,flexDirection:'column',alignItems:'center'}}>{!views?text(s.theaterLoad.detail,panelW-12,24,12):null}{button('RETRY THEATER',a.retryTheater,180)}</UiEntity>:null}
    {views?<UiEntity uiTransform={{width:panelW-12,flexDirection:'column'}}>
-    <UiEntity uiTransform={{width:'100%',flexDirection:'row',justifyContent:'space-between'}}>{button('THRONE',()=>a.visit('throne'),(panelW-22)/3)}{button('GALLERY',()=>a.visit('upper'),(panelW-22)/3)}{button('FIGHTERS',()=>a.visit('fighters'),(panelW-22)/3)}</UiEntity>
-    <UiEntity uiTransform={{width:'100%',flexDirection:'row',justifyContent:'space-between'}}>{button(s.rideNearby?'RIDE':'ENTRANCE',s.rideNearby?a.boardRide:()=>a.visit('entrance'),(panelW-22)/2)}{button(s.discoveryAction?'DISCOVER':s.muted?'SOUND OFF':'SOUND ON',s.discoveryAction?a.inspectDiscovery:a.toggleSound,(panelW-22)/2)}</UiEntity>
+    <UiEntity uiTransform={{width:'100%',flexDirection:'row',justifyContent:'space-between'}}>{button('THRONE',thenCollapse(()=>a.visit('throne')),(panelW-22)/3)}{button('STAGE',thenCollapse(()=>a.visit('backstage')),(panelW-22)/3)}{button('GALLERY',thenCollapse(()=>a.visit('upper')),(panelW-22)/3)}</UiEntity>
+    <UiEntity uiTransform={{width:'100%',flexDirection:'row',justifyContent:'space-between'}}>{button('FIGHTERS',thenCollapse(()=>a.visit('fighters')),(panelW-22)/3)}{button(s.rideNearby?'RIDE':'ENTRANCE',thenCollapse(s.rideNearby?a.boardRide:()=>a.visit('entrance')),(panelW-22)/3)}{button(s.discoveryAction?'DISCOVER':s.muted?'SOUND OFF':'SOUND ON',s.discoveryAction?thenCollapse(a.inspectDiscovery):a.toggleSound,(panelW-22)/3)}</UiEntity>
    </UiEntity>:null}
-  </UiEntity>)
+  </UiEntity>:null}</UiEntity>)
  }
 }

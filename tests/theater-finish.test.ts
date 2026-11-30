@@ -6,7 +6,7 @@ import {Vector3,Box3} from 'three'
 import manifest from '../src/art/theater-finish.json'
 import {blockoutGeometry,DEFAULT_BLOCKOUT} from '../src/blockout'
 import {theaterWalkways} from '../src/theater'
-import {authoredTheaterSettings,gatheredCurtain,theaterDynamic,theaterVisible,theaterModel} from '../src/theater-finish'
+import {authoredTheaterSettings,gatheredCurtain,THEATER_TEXTURE_ALIASES,theaterDynamic,theaterVisible,theaterModel} from '../src/theater-finish'
 import {createThroneDuel} from '../src/throne-duel'
 import {maskShift,hiddenStagePiece,stationSetback} from '../src/duel-presentation'
 const sha=(b:Buffer|string)=>createHash('sha256').update(b).digest('hex')
@@ -55,7 +55,7 @@ test('all GLBs are identical for both clients, finite, bounded and reference sha
    const view=g.bufferViews[accessor.bufferView],start=view.byteOffset??0
    for(let i=start;i<start+view.byteLength;i+=4)assert.ok(Number.isFinite(bin.readFloatLE(i)),file+' nonfinite data')
   }
-  for(const im of g.images){assert.ok(manifest.imageUris.includes(im.uri));assert.ok(fs.existsSync('scene/assets/theater-v1/'+im.uri))}
+  for(const im of g.images){assert.ok(!im.uri.includes(".."),"mobile texture paths must not traverse parents");assert.ok(manifest.imageUris.includes(im.uri));assert.ok(fs.existsSync('scene/assets/theater-v1/'+im.uri))}
   if(chunk)for(const p of g.meshes[0].primitives){
    const a=g.accessors[p.attributes.POSITION]
    for(let i=0;i<3;i++){
@@ -77,7 +77,8 @@ test('all GLBs are identical for both clients, finite, bounded and reference sha
  for(const x of [-100,0,100])assert.equal((-x)*manifest.nativeScale[0],x)
  let pixels=0
  for(const file of manifest.textureFiles){const data=fs.readFileSync('public/theater-v1/'+file);assert.deepEqual(data,fs.readFileSync('scene/assets/theater-v1/'+file));const w=data.readUInt32BE(16),h=data.readUInt32BE(20);assert.ok(w<=1024&&h<=1024&&(w&(w-1))===0&&(h&(h-1))===0);pixels+=w*h*4}
- assert.equal(pixels,23*2**20)
+ assert.equal(pixels,26*2**20)
+ for(const [alias,original] of Object.entries(THEATER_TEXTURE_ALIASES))assert.deepEqual(fs.readFileSync("scene/assets/theater-v1/"+alias),fs.readFileSync("scene/assets/theater-v1/"+original))
 })
 
 test('each finished mask and station retains its original moving root without leftover block features',()=>{
@@ -85,17 +86,17 @@ test('each finished mask and station retains its original moving root without le
  for(const b of source.filter(b=>theaterModel(b)&&b.name!=='Opaque rear curtain')){
   const model=manifest.props.find(p=>p.file===theaterModel(b))!
   assert.ok(model);assert.deepEqual(model.position,b.p);assert.deepEqual(model.scale,b.s)
-  assert.ok(theaterDynamic(b)&&theaterVisible(b));assert.ok(!b.solid)
+  assert.ok(theaterDynamic(b)&&theaterVisible(b));assert.equal(!!b.solid,b.name==='Enter throne','arcade deck preserves the original clickable solid proxy')
  }
  assert.equal(source.filter(b=>theaterDynamic(b)&&!theaterVisible(b)).length,17)
- assert.equal(manifest.props.filter(p=>p.file!=='gondola.glb').length,4)
+ assert.equal(manifest.props.filter(p=>/^(mask|rigger)-/.test(p.file)).length,4)
 })
 
 test('modeled mask clears the reveal lane and both rigger effigies depart with their encounters',()=>{
  const d=createThroneDuel(false,'run');d.encounter=3;d.phase='reveal'
  for(let tick=0;tick<=120;tick++){
   d.revealTicks=tick
-  for(const p of manifest.props.filter(p=>p.file!=='gondola.glb')){
+  for(const p of manifest.props.filter(p=>/^(mask|rigger)-/.test(p.file))){
    const data=fs.readFileSync('public/theater-v1/'+p.file),n=data.readUInt32LE(12),g=JSON.parse(data.subarray(20,20+n).toString())
    const shift=maskShift(p.name,p.position[0],DEFAULT_BLOCKOUT,d)
    for(const primitive of g.meshes[0].primitives){

@@ -14,19 +14,18 @@ function fixture(facing:1|-1=1,gap=40){
  const s=d.combat,[h,e]=s.fighters;h.x=180;e.x=180+gap*facing;h.facing=facing;e.facing=-facing as 1|-1
  const tick=(hero:Partial<PilotInput>={},enemy:Partial<PilotInput>={})=>stepCombat(s,{0:{...NO_INPUT,...hero},2:{...NO_INPUT,...enemy}})
  const wait=(until:()=>boolean,limit=500)=>{for(let n=0;n<limit&&!until();n++)tick();assert.ok(until(),'condition reached')}
- const catchHold=()=>{for(let n=0;n<50&&!s.grab;n++)tick({x:facing});assert.ok(s.grab?.interactive);wait(()=>s.grab!.interactive!.idle>=12)}
+ const catchHold=()=>{tick({x:facing,uppercut:true});for(let n=0;n<50&&!s.grab;n++)tick();assert.ok(s.grab?.interactive);wait(()=>s.grab!.interactive!.idle>=12)}
  return {d,s,h,e,tick,wait,catchHold}
 }
-test('context special selects crouch uppercut or opponent-relative forward palm, away fireball; never a neutral cast',()=>{
+test('shared Space selects uppercut, forward grab or away roundhouse',()=>{
  for(const facing of [-1,1] as const)for(const mode of ['crouch','forward','away','neutral']){
   const {h,tick}=fixture(facing,100)
   tick({uppercut:true,down:mode==='crouch',x:mode==='forward'?facing:mode==='away'?-facing:0})
-  assert.equal(h.attack?.move,mode==='crouch'?'uppercut-hp':mode==='forward'?'palm-hp':mode==='away'?'fireball-lp':undefined)
+  assert.equal(h.attack?.move,mode==='crouch'?'uppercut-hp':mode==='forward'?'throw-lp':mode==='away'?'hk':'uppercut-hp')
  }
- const f=fixture(1,100);f.tick({uppercut:true});f.tick({uppercut:true,down:true});assert.equal(f.h.attack,null)
- f.tick({down:true});f.tick({uppercut:true,down:true});assert.equal(f.s.fighters[0].attack?.move,'uppercut-hp')
+ const f=fixture(1,100);for(let n=0;n<180;n++)f.tick({uppercut:true});assert.equal(f.s.events.filter(e=>e.kind==='action').length,1)
 })
-test('walk-in catch is deliberate and does not replace guard, attacks, jump or recovery',()=>{
+test('forward Space catch is deliberate and does not replace guard, attacks, jump or recovery',()=>{
  for(const input of [{},{x:-1},{x:1,down:true},{x:1,lp:true},{x:1,jump:true}]){
   const f=fixture();for(let i=0;i<30;i++)f.tick(input);assert.equal(f.s.grab,null)
  }
@@ -35,7 +34,7 @@ test('walk-in catch is deliberate and does not replace guard, attacks, jump or r
   if(state==='stun')f.h.stun=60;if(state==='landing')f.h.landing=60;if(state==='immunity')f.e.grappleImmunity=60
   for(let i=0;i<20;i++)f.tick({x:1});assert.equal(f.s.grab,null,state)
  }
- const f=fixture();for(let n=0;n<45;n++)f.tick({x:1});assert.ok(f.s.grab?.clinch);assert.equal(f.e.hp,180)
+ const f=fixture();for(let n=0;n<45;n++)f.tick({x:1});assert.equal(f.s.grab,null);f.tick({x:1,uppercut:true});f.wait(()=>!!f.s.grab);assert.ok(!!f.s.grab);assert.equal(f.e.hp,180)
 })
 test('manual body/head strikes have real contact, matching recoil, one sound and hitstop; no held-button repeat',()=>{
  for(const facing of [-1,1] as const){

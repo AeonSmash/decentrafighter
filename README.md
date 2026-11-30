@@ -1,4 +1,4 @@
-# Decentra Fighter: The Last Stand
+# Decentra Fighter II: The Big Boss Fight
 
 [Play the authorized World](https://decentraland.org/jump?realm=decentrafighter.dcl.eth)
 
@@ -22,7 +22,7 @@ documents and private production/review records are excluded. Runtime manifests 
 included so reviewers can inspect the complete rendering and combat implementation.
 The live World is the playable submission; this source-only checkout is not a
 standalone playable art bundle. No dependency on private source-code packages.
-Source version: **0.71.0**. World publication is verified separately from source
+Source version: **0.72.1**. World publication is verified separately from source
 publication; this checkout alone is not evidence that a particular build is live.
 
 ## Build and inspect
@@ -57,7 +57,10 @@ exported source file. Build output and dependencies are not committed.
 Take the throne, choose a fighter, then start. Control begins with the fight.
 WASD/arrows move, jump and crouch. Hold away to guard. **1/2** light/heavy punch,
 **E/F** light/heavy kick, **Space** contextual special, **3/4** direct specials,
-**Shift** grab/escape. Direction and crouch change Space moves; follow the on-screen
+**Shift** grab/escape. Airborne Space is a flying sidekick, back + Space a roundhouse,
+and forward + Space a close grab (release direction, then A/D selects the throw).
+Standing/crouching Space keeps the character chain or special; directional 3 selects
+additional specials. Follow the on-screen
 prompts for timed chains and the optional finisher. All five fighters share the keys.
 
 The native mobile adapter supplies matching held-touch controls, safe-area menus,

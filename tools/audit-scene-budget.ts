@@ -44,7 +44,7 @@ function sheets(value:unknown):string[]{
 }
 const groups:Record<string,string[]>={
  tendai:sheets(art.animations),
- dwarf:sheets(dwarfArt).map(s=>'ember-dwarf-v1/'+s),
+ dwarf:sheets(dwarfArt).map(s=>(s==='dwarf-air.png'||s==='dwarf-roundhouse.png'?'shared-kicks-v1/':'ember-dwarf-v1/')+s),
  ontherise:Object.keys(riseSheets),
  chrono:Object.keys(chronoSheets),
  empress:Object.keys(empressSheets),
@@ -60,7 +60,7 @@ groups.selection=unique([
 groups.countdown=['3','2','1','fight'].map(s=>'countdown/'+s+'.png')
 groups.combo=Array.from({length:12},(_,i)=>'chain-counter/'+(i+1)+'.png')
 groups.fire=['effects/fire-v3.png']
-groups.arcade=['arcade-hud-v1/announcements.png','theater-show-v1/arcade.png']
+groups.arcade=['arcade-brand-v1/down-arrow.png','fight-coach-v1/keys.png','fight-coach-v1/burst.png','arcade-hud-v1/announcements.png','theater-show-v1/arcade.png']
 for(const id of [...Object.keys(groups).slice(0,5),...enemies])groups[id]=detailTexturePaths(groups[id])
 const texturePaths=unique(Object.values(groups).flat()).map(p=>'assets/art/'+p)
 const audioPaths=unique([
@@ -71,7 +71,7 @@ const audioPaths=unique([
 ])
 const environmentPaths=theater.textureFiles.map(p=>'assets/theater-v1/'+p)
 const modelPaths=[...theater.chunks.map(c=>c.file),...theater.movingFiles].map(p=>'assets/theater-v1/'+p)
-const required=unique(['scene.json','main.crdt','bin/game.js',...texturePaths,...environmentPaths,...audioPaths,...modelPaths])
+const required=unique(['scene.json','main.crdt','bin/game.js',JSON.parse(fs.readFileSync(path.join(scene,'scene.json'),'utf8')).display.navmapThumbnail,...texturePaths,...environmentPaths,...audioPaths,...modelPaths])
 const missing=required.filter(p=>!fs.existsSync(path.join(scene,p)))
 const excludedRequired=required.filter(p=>!publishedSet.has(p))
 const sha=(b:Buffer)=>createHash('sha256').update(b).digest('hex')

@@ -1,3 +1,4 @@
+import {quickGuide} from './first-run'
 import type {ThroneDuel} from './throne-duel'
 import type {RiseSprite,RiseCell} from './ontherise-live'
 import {ChronoMotion} from './chrono-motion'
@@ -62,18 +63,7 @@ export class ChronoLive {
   this.view={hero,enemy,enemyDepth:enemy?.depth??1};return this.view
  }
 }
-export function chronoGuide(native=true){return [
- 'A/D or arrows: move · S/down: crouch · W/up: jump. Hold away to guard; down + away guards low.',
- '1: jab · 2: rear cross · E: front kick · F: turning head kick.',
- 'Hold down for body punches and low kicks. Jump + punch/kick for aerial attacks.',
- 'Standing Space: Chrono Cascade. Release and tap for every hit — six easy links, then six timed aerial/ground hits.',
- 'Forward + Space: Warp Strike. Blink behind your opponent, turn and side-kick. 3.5s recharge.',
- 'Back + Space: Time Stop. Close range, brief freeze; your next hit releases them. Guard, crouch or jump counters it. 7s recharge.',
- 'Crouch + Space: Meteor Bomb. Pull the comet from the shirt, throw it and watch it grow. 4s recharge.',
- '3: Wonder Wall — three miniature friends leap out, strike, then return. 4 also throws the meteor.',
- 'Walk close or Shift: grab. Tap 1 / 2 for knee strikes; release direction, then A/D to shoulder-throw.',
- 'Tap Shift at BREAK FREE to escape. After Marionette falls, tap Space to break the strings.'
- ]}
+export function chronoGuide(native=true){return quickGuide(native,'chrono-t')}
 export function chronoChainCue(d:ThroneDuel){
  if(d.fighter!=='chrono-t'||d.phase!=='fighting')return null
  const s=d.combat,p=s.twinPair,last=[...s.events].reverse().find(e=>e.kind==='hit'&&e.actor===0&&e.move==='chrono-chain')

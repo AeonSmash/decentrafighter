@@ -32,7 +32,7 @@ test('quick forward/back Space chords retain their selected direction in both fa
  for(const facing of [-1,1] as const)for(const relative of [-1,1]){
   const f=fixture(facing),i=input(),key=facing*relative===1?'right':'left'
   i.observe({[key]:down,uppercut:down});i.observe({[key]:up,uppercut:up});const tap=i.consume()
-  assert.equal(tap.x,0);f.tick(tap);assert.equal(f.h.attack?.move,relative===1?'palm-hp':'fireball-lp')
+  assert.equal(tap.x,0);f.tick(tap);assert.equal(f.h.attack?.move,relative===1?'throw-lp':'hk')
  }
 })
 

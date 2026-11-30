@@ -1,6 +1,8 @@
 /** Approved 192px drawings: exposure budgets and measured hand/shoe contacts.
  * Shared by the production core and both renderers; no rehearsal simulation. */
 export const DWARF_EXPOSURES = {
+ 'flying-kick':[3,3,3,3,3,3,3,3,4,4],
+ 'roundhouse':[4,4,4,3,3,4,3,4,4,5],
  'front-slam':[4,4,4,4,4,4,4,4,6,6],
  'skybreaker':[4,4,4,4,4,4,5,5,5,5],
  'air-punch':[3,3,3,3,3,3,3,3,3,3],

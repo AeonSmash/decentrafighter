@@ -38,7 +38,7 @@ test('incoming throws and hit reactions use Chrono artwork throughout',()=>{
  }
 })
 test('time stop holds the exact enemy pose and AI until release',()=>{
- for(const encounter of [1,2,3] as const){const t=fixture(1,encounter,60);t.tick({uppercut:true,x:-1});for(let i=0;i<60&&!t.e.timeFrozen;i++)t.tick();assert.ok(t.e.timeFrozen)
+ for(const encounter of [1,2,3] as const){const t=fixture(1,encounter,60);t.tick({fireball:true,x:-1});for(let i=0;i<60&&!t.e.timeFrozen;i++)t.tick();assert.ok(t.e.timeFrozen)
   const pose=t.cast.sample(t.d);for(let i=0;i<25;i++){t.tick();assert.deepEqual(t.cast.sample(t.d).frame,pose.frame)}
  }
 })

@@ -21,7 +21,7 @@ test('each fighter cycles all four cheers without immediate repeats across bags'
  q.queue('ember-dwarf',9000);assert.ok(q.take(9140))
 })
 test('installed cheer banks contain four verified identical native/browser Ogg assets',()=>{
- const manifest=JSON.parse(readFileSync('assets/audio/selection-cheers-v1/mastering-manifest.json','utf8'))
+ const manifest={files:[...JSON.parse(readFileSync('assets/audio/selection-cheers-v1/mastering-manifest.json','utf8')).files,...JSON.parse(readFileSync('assets/audio/roster-voices-v1/mastering-manifest.json','utf8')).files]}
  assert.equal(roster['ember-dwarf'].length,4);assert.equal(roster.tendai.length,4)
  for(const clips of Object.values(roster)){
   assert.equal(clips.length,4)

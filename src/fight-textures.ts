@@ -16,7 +16,7 @@ const sheets=(value:unknown):string[]=>!value||typeof value!=='object'?[]:Object
 const unique=(values:string[])=>[...new Set(values)]
 const banks:Record<PlayableFighter,string[]>={
  tendai:unique(sheets(art.animations)),
- 'ember-dwarf':unique(sheets(dwarfArt)).map(s=>'ember-dwarf-v1/'+s),
+ 'ember-dwarf':unique(sheets(dwarfArt)).map(s=>(s==='dwarf-air.png'||s==='dwarf-roundhouse.png'?'shared-kicks-v1/':'ember-dwarf-v1/')+s),
  ontherise:Object.keys(riseSheets),'chrono-t':Object.keys(chronoSheets),'empress-trash':Object.keys(empressSheets)
 }
 const receiverIds=['curtain-rigger','counterweight-rigger','midnight-marionette'] as const

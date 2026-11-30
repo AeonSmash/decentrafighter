@@ -38,11 +38,11 @@ test('windup can be guarded, evaded, interrupted; cooldown and neutral input nev
   assert.equal(e.hp,240,mode);assert.equal(s.furnace,undefined);assert.equal(e.grabbedBy,null)
  }
 })
-test('contextual directional Space aliases retain original specials and fresh press rules',()=>{
+test('shared directional Space means grab or roundhouse for both original fighters',()=>{
  for(const character of ['tendai','ember-dwarf'] as const)for(const dir of [1,-1] as const)for(const relative of [1,-1]){
   const {h,tick}=setup(150,dir);configurePlayable(h,character)
   tick({x:dir*relative,uppercut:true})
-  assert.equal(h.attack?.move,character==='tendai'?(relative===1?'palm-hp':'fireball-lp'):(relative===1?'dwarf-ram':'dwarf-breath'))
+  assert.equal(h.attack?.move,relative===1?'throw-lp':'hk')
  }
 })
 test('lethal grounded and airborne blows launch once and land before encounter replacement',()=>{

@@ -20,8 +20,8 @@ export function theaterProps(source:Block[],emit:PropEmit){
  }
  function box(name:string,p:Point,s:Point,surface:TheaterSurface,tint:string,row=0,rotation:Point=[0,0,0]){part(name,new T.BoxGeometry(...s),p,surface,tint,row,rotation)}
  function orb(name:string,p:Point,s:Point,surface:TheaterSurface,tint:string,row=0){const g=new T.SphereGeometry(1,10,6);g.scale(...s);part(name,g,p,surface,tint,row)}
- function rod(name:string,a:Point,b:Point,r:number,surface:TheaterSurface,tint:string,row=0,rb=r){
-  const av=new T.Vector3(...a),bv=new T.Vector3(...b),g=new T.CylinderGeometry(rb,r,av.distanceTo(bv),8)
+ function rod(name:string,a:Point,b:Point,r:number,surface:TheaterSurface,tint:string,row=0,rb=r,openEnded=false){
+  const av=new T.Vector3(...a),bv=new T.Vector3(...b),g=new T.CylinderGeometry(rb,r,av.distanceTo(bv),8,1,openEnded)
   g.applyQuaternion(new T.Quaternion().setFromUnitVectors(new T.Vector3(0,1,0),bv.clone().sub(av).normalize()))
   part(name,g,av.add(bv).multiplyScalar(.5).toArray() as Point,surface,tint,row)
  }
@@ -98,7 +98,9 @@ export function theaterProps(source:Block[],emit:PropEmit){
   line('Rigger mouth', [p(-1.8,46.7,-3.8),p(0,46.1,-4.2),p(1.8,46.7,-3.8)],.35,'dark',dark)
   // Rigging drum held below the hands, spokes and teeth visible from the throne.
   ring('Rigger winch rim',p(0,25,-6.5),6,.7,'trim',gold,5)
-  for(let i=0;i<8;i++){const a=i*Math.PI/4;rod('Rigger winch spoke',p(0,25,-6.5),p(Math.cos(a)*6,25+Math.sin(a)*6,-6.5),.35,'trim',gold)}
+  // End caps are entirely buried in the hub/rim. Remove only those hidden faces
+  // to reserve geometry for the throne controls without changing its silhouette.
+  for(let i=0;i<8;i++){const a=i*Math.PI/4;rod('Rigger winch spoke',p(0,25,-6.5),p(Math.cos(a)*6,25+Math.sin(a)*6,-6.5),.35,'trim',gold,0,.35,true)}
   orb('Rigger drum hub',p(0,25,-6.7),[1.4,1.4,1.4],'trim',gold,5)
  }
  anchor=undefined
@@ -110,12 +112,29 @@ export function theaterProps(source:Block[],emit:PropEmit){
  line('Throne carved crown',[[255.27,96.47,100.9],[255.27,98.1,100.9],[255.5,98.62,100.9],[256,98.94,100.9],[256.5,98.62,100.9],[256.73,98.1,100.9],[256.73,96.47,100.9]],.085,'trim',gold,3)
  for(const s of [-1,1]){
   rod('Throne fluted front leg',[256+s*.58,96,102],[256+s*.58,96.52,102],.075,'trim',gold,1)
+  rod('Throne fluted rear leg',[256+s*.58,96,101],[256+s*.58,96.52,101],.075,'trim',gold,1)
   line('Throne scroll arm',[[256+s*.75,96.55,101],[256+s*.75,97.12,101.05],[256+s*.75,97.1,102],[256+s*.75,97,102.18],[256+s*.75,96.9,102.06]],.075,'trim',gold,3)
   orb('Throne arm scroll cap',[256+s*.75,97,102.17],[.13,.13,.13],'trim',gold)
  }
  orb('Throne velvet seat',[256,96.64,101.5],[.65,.16,.63],'velvet',plum)
  for(const y of [96.9,97.3,97.7,98.1])for(const x of [255.75,256.25])orb('Throne upholstery button',[x,y,101.02],[.03,.03,.025],'trim',gold)
  orb('Throne crown jewel',[256,98.89,100.85],[.11,.17,.08],'trim',ivory,6)
+
+ // Original six-button arcade deck. Keep the existing interaction/collision
+ // anchor; only replace its plain visible box. Left stick, two rows of three.
+ anchor=source.find(b=>b.name==='Enter throne')!
+ const [cx,cy,cz]=anchor.p
+ box('Arcade deck gilt case',[cx,cy-.035,cz],[.68,.1,.4],'trim',gold,3)
+ box('Arcade deck black top',[cx,cy+.02,cz],[.65,.02,.37],'dark',dark)
+ // Seated player looks toward +Z, so their left is +X.
+ rod('Arcade joystick shaft',[cx+.21,cy+.03,cz],[cx+.21,cy+.17,cz],.014,'trim',gold)
+ part('Arcade joystick red ball',new T.SphereGeometry(.052,8,5),[cx+.21,cy+.2,cz],'arcade-red','#e63c53')
+ for(const side of [-1,1])rod('Arcade arm support',[cx+side*.75,96.9,102.06],[cx+side*.32,cy-.05,cz-.1],.025,'trim',gold,1,.025,true)
+ for(let row=0;row<2;row++)for(let col=0;col<3;col++){
+  const surface:TheaterSurface=col===0?'arcade-red':col===1?'arcade-blue':'arcade-yellow'
+  part(`Arcade ${row===0?'punch':'kick'} button ${col+1}`,new T.CylinderGeometry(.034,.037,.025,8),[cx-.02-col*.1,cy+.043,cz+.075-row*.15],surface,col===0?'#e63c53':col===1?'#408be9':'#f4c83f')
+ }
+ anchor=undefined
 
  // Fixed overhead pulleys and tracery stay behind the moving mask envelope.
  for(const x of [164,204,308,348]){

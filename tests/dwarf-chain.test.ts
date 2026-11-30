@@ -17,7 +17,7 @@ function fixture(gap=40,dir:1|-1=1,style:typeof styles[number]='curtain-rigger')
 }
 test('distinct contextual commands, ten drawings and mirrored contact outcomes',()=>{
  for(const dir of [1,-1] as const)for(const [relative,move,clip,gap] of [[0,'dwarf-call','brawlers-call',40],[1,'dwarf-ram','cinder-ram',100],[-1,'dwarf-breath','backdraft',105]] as const){
-  const {s,h,e,tick}=fixture(gap,dir);tick({x:relative*dir,uppercut:true});assert.equal(h.attack?.move,move)
+  const {s,h,e,tick}=fixture(gap,dir);tick({x:relative*dir,...(relative?{fireball:true}:{uppercut:true})});assert.equal(h.attack?.move,move)
   const frames=new Set<number>();for(let i=0;i<150;i++){if(h.attack?.move===move)frames.add(dwarfPose(h).frame);tick()}
   assert.equal(frames.size,10,clip);assert.equal(dwarfArt.animations[clip].frames.length,10)
   assert.ok(e.hp<300,move);assert.equal(s.events.filter(e=>e.kind==='hit'&&e.move===move).length,1)
@@ -51,13 +51,13 @@ test('six alternating confirmed attacks chain with real pause, count, recoil and
 })
 test('fire breath can be ducked, guarded or interrupted; ram respects bodies and walls',()=>{
  for(const defense of ['duck','guard','miss'] as const){
-  const {s,e,tick}=fixture(defense==='miss'?240:100);tick({x:-1,uppercut:true})
+  const {s,e,tick}=fixture(defense==='miss'?240:100);tick({x:-1,fireball:true})
   for(let i=0;i<120;i++)tick({},defense==='duck'?{down:true}:defense==='guard'?{x:1}:{})
   assert.equal(e.hp,300,defense);assert.equal(s.events.filter(e=>e.kind==='hit'&&e.move==='dwarf-breath').length,0)
  }
- const interrupt=fixture(40);interrupt.tick({x:-1,uppercut:true},{lp:true});for(let i=0;i<90;i++)interrupt.tick()
+ const interrupt=fixture(40);interrupt.tick({x:-1,fireball:true},{lp:true});for(let i=0;i<90;i++)interrupt.tick()
  assert.equal(interrupt.e.hp,300);assert.ok(interrupt.h.hp<140);assert.equal(interrupt.s.events.filter(e=>e.kind==='launch'&&e.move==='dwarf-breath').length,0)
- for(const dir of [1,-1] as const){const {h,e,tick}=fixture(40,dir);h.x=dir===1?520:80;e.x=h.x+dir*40;tick({x:dir,uppercut:true});for(let i=0;i<120;i++){tick();assert.ok(h.x>=20&&h.x<=580);assert.ok((e.x-h.x)*dir>=0)}}
+ for(const dir of [1,-1] as const){const {h,e,tick}=fixture(40,dir);h.x=dir===1?520:80;e.x=h.x+dir*40;tick({x:dir,fireball:true});for(let i=0;i<120;i++){tick();assert.ok(h.x>=20&&h.x<=580);assert.ok((e.x-h.x)*dir>=0)}}
 })
 test('Pocket Furnace can finish a confirmed chain; timeout releases all chain state',()=>{
  for(const dir of [1,-1] as const){
@@ -84,7 +84,7 @@ test('counter uses confirmed hit receipts and effects stay bounded',()=>{
 })
 test('breath leaves the authored mouth and flames stay on the upright victim through impact pause',()=>{
  const {s,h,e,tick}=fixture(105);const d=createThroneDuel(true,'run',0,'ember-dwarf');d.phase='fighting';d.combat=s
- tick({x:-1,uppercut:true});for(let i=0;i<70&&!s.events.some(e=>e.kind==='hit');i++)tick()
+ tick({x:-1,fireball:true});for(let i=0;i<70&&!s.events.some(e=>e.kind==='hit');i++)tick()
  updateFireReactions(d,false);assert.ok(s.hitStop>0);assert.equal(e.impact?.age,0)
  const breath=fireProjectileEffects(d).find(f=>f.tile!==undefined&&f.tile<4)!
  assert.ok(breath);assert.equal(breath.y-h.y,59);assert.equal(breath.x-breath.w/2-h.x,15)

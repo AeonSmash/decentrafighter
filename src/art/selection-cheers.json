@@ -34,5 +34,59 @@
       "file": "ember-dwarf-04.ogg",
       "line": "Ha! My kind of fight!"
     }
+  ],
+  "chrono-t": [
+    {
+      "file": "chrono-t-01.ogg",
+      "line": "Chrono T! Let's make this our moment!"
+    },
+    {
+      "file": "chrono-t-02.ogg",
+      "line": "Great choice! Let's light up this stage!"
+    },
+    {
+      "file": "chrono-t-03.ogg",
+      "line": "You and me? We're right on time!"
+    },
+    {
+      "file": "chrono-t-04.ogg",
+      "line": "Come on! Let's give them a show!"
+    }
+  ],
+  "ontherise": [
+    {
+      "file": "ontherise-01.ogg",
+      "line": "[playful] Let's dance!"
+    },
+    {
+      "file": "ontherise-02.ogg",
+      "line": "[excited] Ganana, let's do this!"
+    },
+    {
+      "file": "ontherise-03.ogg",
+      "line": "[confident] Double trouble, coming through!"
+    },
+    {
+      "file": "ontherise-04.ogg",
+      "line": "[warmly] The win is yours!"
+    }
+  ],
+  "empress-trash": [
+    {
+      "file": "empress-trash-01.ogg",
+      "line": "[playful] Time to shine, sweaties!"
+    },
+    {
+      "file": "empress-trash-02.ogg",
+      "line": "[confident] Crown stays on."
+    },
+    {
+      "file": "empress-trash-03.ogg",
+      "line": "[playful] It's trash can, not can not!"
+    },
+    {
+      "file": "empress-trash-04.ogg",
+      "line": "[excited] Raccoon royalty! Let's make a mess!"
+    }
   ]
 }

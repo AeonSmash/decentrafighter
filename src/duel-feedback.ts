@@ -19,9 +19,10 @@ import {duelHero,duelRigger,countdownCue,type ThroneDuel,DUEL_WIDTH} from './thr
 const BASE_SOUND_NAMES=['punch-light','punch-heavy','kick-light','kick-heavy','special','hit-light','hit-heavy','block','step','jump','land','cloth','guard','tell-jab','tell-sweep','tell-lunge','punish','ready','victory','defeat','countdown-three','countdown-two','countdown-one','fight-start','uppercut-load','uppercut-rise','hit-uppercut-body','hit-uppercut-chin','hit-uppercut-finish','block-uppercut','uppercut-land','hype-ready','hype-ignite','hype-hit','taunt-rigger','taunt-counterweight','taunt-marionette','flesh-body','wood-body','metal-body','porcelain-body','fire-contact','fire-out'] as const
 export const DWARF_SOUNDS=['dwarf-light','dwarf-heavy','dwarf-block','dwarf-swing','dwarf-smoke','dwarf-molotov-ignite','dwarf-molotov-release','dwarf-molotov-impact'] as const
 export const FIRE_SOUNDS=['fire-flight','fire-burst','fire-bottle-flight','fire-bottle-burst','fire-bottle-plant'] as const
-export const SOUND_NAMES=[...BASE_SOUND_NAMES,...TENDAI_HIT_SOUNDS,...DWARF_SOUNDS,...FIRE_SOUNDS] as const
+export const HERO_VOICES=['chrono-taunt-time','chrono-taunt-clock','chrono-fight'] as const
+export const SOUND_NAMES=[...BASE_SOUND_NAMES,...TENDAI_HIT_SOUNDS,...DWARF_SOUNDS,...FIRE_SOUNDS,...HERO_VOICES] as const
 export type DuelSound=typeof SOUND_NAMES[number]
-export function duelAudioFile(name:DuelSound){return `${name}.${name.startsWith('tendai-hit-')||name.startsWith('dwarf-')||(FIRE_SOUNDS as readonly string[]).includes(name)?'ogg':'wav'}`}
+export function duelAudioFile(name:DuelSound){return `${name}.${name.startsWith('tendai-hit-')||name.startsWith('dwarf-')||name.startsWith('chrono-')||(FIRE_SOUNDS as readonly string[]).includes(name)?'ogg':'wav'}`}
 export interface SoundCue {name:DuelSound;volume:number;pan:number;file?:DuelSound}
 /** Benchmark only: enemy attacks and Tendai's other moves retain their current mix. */
 const uppercutBenchmark=(e:PilotEvent)=>e.actor===0&&e.move==='uppercut-hp'&&!e.descent
@@ -149,6 +150,7 @@ export class DuelFeedback {
  private taunted=new Set<number>();private extinguished=new Set<number>()
  private hypeSerial=0;private escapeCue='';private finaleSound=false
  private descentCue=0
+ private heroVoiceAt=-1000;private heroVoiceIndex=0;private heroOpened=false
  private actors=new Map<number,{x:number;travel:number;crouch:boolean;guard:boolean;lastFoley:number}>()
  update(d:ThroneDuel):SoundCue[]{
   if(d.paused)return []
@@ -170,7 +172,14 @@ export class DuelFeedback {
   if(this.encounter&&this.encounter!==d.encounter)emit('ready')
   this.encounter=d.encounter
   if(this.ending&&d.finishTicks>0){emit(this.ending as 'victory'|'defeat');this.ending=''}
-  sounds.push(...combatEventSounds(d.combat.events.filter(e=>e.id>this.serial),width,d.encounter,d.fighter==='ember-dwarf',d.fighter==='ontherise',d.fighter==='chrono-t',d.fighter==='empress-trash'))
+  const fresh=d.combat.events.filter(e=>e.id>this.serial)
+  if(d.fighter==='chrono-t'&&d.phase==='fighting'){
+   if(!this.heroOpened){emit('chrono-fight',duelHero(d).x,.7);this.heroOpened=true;this.heroVoiceAt=d.ticks}
+   else if(d.ticks-this.heroVoiceAt>=720&&fresh.some(e=>e.actor===0&&e.kind==='hit'&&(e.move==='chrono-meteor'||e.move==='chrono-warp'||(e.combo??0)>=4))){
+    emit(this.heroVoiceIndex++%2?'chrono-taunt-clock':'chrono-taunt-time',duelHero(d).x,.72);this.heroVoiceAt=d.ticks
+   }
+  }
+  sounds.push(...combatEventSounds(fresh,width,d.encounter,d.fighter==='ember-dwarf',d.fighter==='ontherise',d.fighter==='chrono-t',d.fighter==='empress-trash'))
   this.serial=d.combat.eventSerial
   const tell=d.enemyThrow?.stage==='tell'?'grab:'+d.enemyThrow.serial:d.director.stage==='tell'?d.director.move+':'+d.director.turn:d.director.stage==='riposte'?'riposte':''
   if(tell&&tell!==this.tell)emit(d.enemyThrow?.stage==='tell'?'tell-lunge':d.director.move==='stage-slam'?'tell-lunge':d.director.move==='curtain-scythe'?'tell-sweep':d.director.move==='conductor-cut'?'special':d.director.move==='weight-drop'?'tell-lunge':d.director.move==='floorbreaker'?'tell-sweep':d.director.move==='thread-shot'?'special':d.director.move==='double-pull'?'tell-lunge':`tell-${d.director.move}`,duelRigger(d).x,.6)

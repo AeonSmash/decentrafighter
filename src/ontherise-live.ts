@@ -1,4 +1,7 @@
+import {quickGuide} from './first-run'
 import type {ThroneDuel} from './throne-duel'
+import kicks from './art/shared-kicks.json'
+import {airKickPose} from '../vendor/ruwa/src/combat/shared-kicks'
 import {prismRushFrame} from '../vendor/ruwa/src/combat/prism-rush'
 import {rushArt,rushPartner} from './ontherise-rush'
 import {hypnosisFrame} from '../vendor/ruwa/src/combat/hypnosis'
@@ -21,7 +24,7 @@ import dimensions from './art/ontherise-sheets.json'
 export interface RiseCell {sheet:string;x:number;y:number;w:number;h:number;pose?:number}
 export interface RiseSprite {opacity?:number;cell:RiseCell;path:string;x:number;y:number;facing:1|-1;rootX?:number;rootY:number;pixelScale?:number;depth:number;angle:number;width:number;height:number}
 export interface RiseLiveView {hero:RiseSprite;partner:RiseSprite;enemy?:RiseSprite;enemyDepth:number;contact?:{x:number;y:number}}
-export const riseSheets=dimensions
+export const riseSheets={...dimensions,'shared-kicks-v1/ontherise-air.png':{width:1024,height:384}}
 /** One shared, fixed-tick presentation for the browser and native throne. */
 export class RiseLive {
  private motion=new RiseMotion();private partner=new GananaPresentation();private cast=new CurtainSpriteSelector()
@@ -32,8 +35,8 @@ export class RiseLive {
   const s=d.combat,h=s.fighters[0],e=s.fighters[1]
   if(this.tick===s.frame&&this.view)return this.view
   this.tick=s.frame
-  const frozen=s.hitStop>0,enemy=this.cast.sample(d),neutral=this.motion.sample(h,s.frame,frozen),a=h.attack,n=riseNormal(a?.move)
-  const normal=n&&a?normals.clips[n.clip][riseNormalFrame(a.move as RiseNormal,a.frame)]:undefined
+  const frozen=s.hitStop>0,enemy=this.cast.sample(d),neutral=this.motion.sample(h,s.frame,frozen),a=h.attack,n=riseNormal(a?.move==='air-hk'?'hk':a?.move)
+  const normal=a?.move==='air-hk'?kicks.clips['ontherise-air'][airKickPose(a.frame)]:n&&a?normals.clips[n.clip][riseNormalFrame(a.move as RiseNormal,a.frame)]:undefined
   const rushing=a?.move==='prism-rush'?rushArt.clips.ontherise[prismRushFrame(a.frame)]:undefined
   const hypnotic=a?.move==='hypnosis'?hypnosisArt.clips.ontherise[hypnosisFrame(a.frame)]:undefined
   const grapple=h.clinchMotion?.role==='target'||h.grabbedBy!==null?undefined:riseGrappleView(s),m=h.twinMotion
@@ -55,7 +58,7 @@ export class RiseLive {
   let cell:RiseCell=neutral.frame,path='ontherise-motion-v1/'+cell.sheet,dir=neutral.facing
   if(reaction){cell=reaction;path='ontherise-motion-v1/'+cell.sheet}
   else if(grapple){cell=grapple.frame;path='ontherise-grapple-v1/'+cell.sheet;dir=grapple.facing}
-  else if(normal&&a){cell=normal;path='ontherise-normals-v1/'+cell.sheet;dir=a.facing}
+  else if(normal&&a){cell=normal;path=(a.move==='air-hk'?'shared-kicks-v1/':'ontherise-normals-v1/')+cell.sheet;dir=a.facing}
   else if(rushing&&a){cell=rushing;path='ontherise-rush-v1/'+cell.sheet;dir=a.facing}
   else if(hypnotic&&a){cell=hypnotic;path='ontherise-hypnosis-v1/'+cell.sheet;dir=a.facing}
   else if(m||a?.move==='twin-tempest'){
@@ -79,19 +82,7 @@ export class RiseLive {
  }
 }
 
-export function riseGuide(native=true){return [
- 'A/D or arrows: move · S/down: crouch · W/up: jump. Hold away to guard; down + away guards low.',
- '1: jab · 2: right cross · E: low kick · F: roundhouse. Hold S for crouching attacks.',
- 'Standing Space: Twin Tempest. Release and tap for each hit. First six are forgiving; last six need the timing cue.',
- 'Crouch + Space: Double Trouble — crouch punch, right swing, then Ganana hits twice.',
- 'Forward + Space: Prism Rush — advancing palm, then Ganana knockback. 4s recharge. Forward means toward the opponent.',
- 'Back + Space: Hypnosis — brief daze, broken by damage. 5s recharge. Back means away from the opponent.',
- '3 also triggers Double Trouble.',
- 'Shift or walk close: Prism Clinch. Release direction, then A/D to throw.',
- 'While holding: tap 1 / 2 for body → Ganana → body. Maximum three strikes.',
- 'Tap Shift at BREAK FREE to escape an enemy grab.',
- 'After Marionette falls: release, then tap Space to break the strings.'
- ]}
+export function riseGuide(native=true){return quickGuide(native,'ontherise')}
 export function riseChainCue(d:ThroneDuel){
  if(d.fighter!=='ontherise'||d.phase!=='fighting')return null
  const s=d.combat,p=s.twinPair,last=[...s.events].reverse().find(e=>e.kind==='hit'&&e.actor===0&&e.move==='twin-tempest')

@@ -15,6 +15,11 @@ test('Tendai keys select the same four normals for every fighter, crouching and 
  }
 })
 test('World and browser guides describe identical bindings for every fighter',()=>{
- for(const fighter of SELECT_FIGHTERS)assert.deepEqual(quickGuide(false,fighter),quickGuide(true,fighter))
+ for(const fighter of SELECT_FIGHTERS){
+  const browser=quickGuide(false,fighter),native=quickGuide(true,fighter)
+  assert.ok(native.some(line=>line.includes('Esc frees the mouse for PAUSE.')))
+  assert.ok(browser.every(line=>!line.includes('Esc frees the mouse for PAUSE.')))
+  assert.deepEqual(browser,native.map(line=>line.replace('Esc frees the mouse for PAUSE. ','')))
+ }
  assert.equal(FIGHTER_KEYS.KeyE,'lk');assert.equal(FIGHTER_KEYS.Digit3,'fireball');assert.equal(FIGHTER_KEYS.Digit4,'palm')
 })

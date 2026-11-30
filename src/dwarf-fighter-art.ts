@@ -1,14 +1,15 @@
 import manifest from './art/ember-dwarf.json'
+import kicks from './art/shared-kicks.json'
 import {DWARF_NORMALS,dwarfFrame,type DwarfClip} from '../vendor/ruwa/src/combat/dwarf-kit'
 import type {PilotFighter} from '../vendor/ruwa/src/combat/runtime'
-export const dwarfArt=manifest
+export const dwarfArt={...manifest,animations:{...manifest.animations,'flying-kick':{frames:kicks.clips['dwarf-air']},roundhouse:{frames:kicks.clips['dwarf-roundhouse']}}}
 export function dwarfPose(f:PilotFighter,tick=0):{clip:DwarfClip;frame:number;offsetX:number;offsetY:number}{
  let clip:DwarfClip='idle',frame=0
  const a=f.attack,m=f.clinchMotion,r=f.reaction
  if(f.dwarfAerialMotion?.role==='attacker'){clip=f.dwarfAerialMotion.clip;frame=f.dwarfAerialMotion.pose}
  else if(f.furnaceMotion?.role==='attacker'){clip='pocket-furnace';frame=dwarfFrame(clip,f.furnaceMotion.frame)}
  else if(m?.role==='holder'){
-  clip='grab';frame=m.frame>=144?Math.max(0,3-Math.floor((m.frame-144)/6)):dwarfFrame('grab',12+m.frame)
+  clip='grab';frame=f.universalSpace&&m.frame===0?9:m.frame>=144?Math.max(0,3-Math.floor((m.frame-144)/6)):dwarfFrame('grab',12+m.frame)
  }else if(m?.role==='target'){
   clip=f.impact?.zone==='head'?'hit-head':'hit-body';frame=f.impact?Math.min(7,1+Math.floor(f.impact.age/3)):1
  }else if(f.caughtMotion){clip='knockdown';frame=Math.min(8,Math.floor(f.caughtMotion.progress*9))}
@@ -23,8 +24,10 @@ export function dwarfPose(f:PilotFighter,tick=0):{clip:DwarfClip;frame:number;of
    if(f.throwMotion){clip='throw';frame=a.confirmed?9:dwarfFrame('throw',f.throwMotion.frame)}
    else {clip='grab';frame=a.frame<12?dwarfFrame('grab',a.frame):a.frame<15?4:Math.max(0,3-Math.floor((a.frame-15)/3))}
   }else{
-   const n=DWARF_NORMALS[a.move as keyof typeof DWARF_NORMALS]
+   const n=DWARF_NORMALS[(a.move==='air-hk'?'hk':a.move) as keyof typeof DWARF_NORMALS]
    clip=n?.clip??(a.move==='dwarf-launch'?'skybreaker':a.move==='dwarf-call'?'brawlers-call':a.move==='dwarf-ram'?'cinder-ram':a.move==='dwarf-breath'?'backdraft':a.move==='dwarf-furnace'?'pocket-furnace':a.move==='dwarf-smoke'?'smoke':a.move==='dwarf-molotov'?'molotov':'idle')
+   if(f.universalSpace&&a.move==='air-hk')clip='flying-kick'
+   if(f.universalSpace&&a.move==='hk')clip='roundhouse'
    frame=dwarfFrame(clip,a.frame)
    if(a.move==='dwarf-furnace'&&a.frame>=27&&!f.furnaceMotion){clip='crouch';frame=Math.max(0,9-Math.floor((a.frame-27)/6))}
   }
@@ -37,7 +40,7 @@ export function dwarfPose(f:PilotFighter,tick=0):{clip:DwarfClip;frame:number;of
  return {clip,frame,offsetX:0,offsetY:0}
 }
 export function dwarfCell(f:PilotFighter,tick=0){
- const p=dwarfPose(f,tick),cell=manifest.animations[p.clip].frames[p.frame]
+ const p=dwarfPose(f,tick),cell=dwarfArt.animations[p.clip].frames[p.frame]
  const grip=p.clip==='grab'||p.clip==='throw'?manifest.animations[p.clip].grips[p.frame]:{x:8,height:64}
  return {...cell,grip:{x:grip.x,y:grip.height},mirror:'mirror' in cell?cell.mirror:1}
 }

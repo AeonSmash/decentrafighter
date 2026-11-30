@@ -18,11 +18,11 @@ export function chronoPolicy(d:ThroneDuel):PilotInput{
  if(s.projectiles.some(v=>v.owner===e.id)||dangerous){p.x=-toward;p.down=d.director.move==='floorbreaker'||d.director.move==='curtain-scythe'||d.director.move==='sweep';return p}
  if(e.knockdown||e.invulnerable){if(gap>65)p.x=toward;return p}
  if(gap<=68&&!e.guarding&&!cd['chrono-chain']){p.uppercut=!h.previous.uppercut;return p}
- if(gap>84&&!cd['chrono-warp']){p.x=toward;p.uppercut=!h.previous.uppercut;return p}
+ if(gap>84&&!cd['chrono-warp']){p.x=toward;p.fireball=!h.previous.fireball;return p}
  if(gap>110&&d.director.stage==='recover'&&!cd['chrono-meteor']){p.down=true;p.uppercut=!h.previous.uppercut;return p}
  if(gap>61){p.x=toward;return p}
  if(e.guarding){p.down=!e.crouching;p.lk=!h.previous.lk;return p}
- if(!cd['chrono-stop']&&d.director.stage==='tell'){p.x=-toward;p.uppercut=!h.previous.uppercut;return p}
+ if(!cd['chrono-stop']&&d.director.stage==='tell'){p.x=-toward;p.fireball=!h.previous.fireball;return p}
  p.hp=!h.previous.hp;return p
 }
 export function probeChronoRun(onboardingSeconds=20,observe?:(d:ThroneDuel)=>void){

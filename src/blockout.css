@@ -19,3 +19,19 @@ main{display:flex;align-items:center;background:#101018}#viewport{height:auto;as
 #show-moment {position:absolute;pointer-events:none;left:50%;top:8%;transform:translateX(-50%);width:min(280px,30%);aspect-ratio:4;z-index:5}
 #show-view-label {position:absolute;pointer-events:none;left:20px;bottom:16px;width:240px;aspect-ratio:4;z-index:2}
 body.throne-combat #theater-show {display:none}
+/* The fight coach owns key teaching. Utility controls remain in the sidebar. */
+#fight-coach{position:absolute;right:1.2%;bottom:3%;width:clamp(180px,23%,285px);z-index:6;color:#fff4c6;text-align:center;pointer-events:none}
+#fight-coach[hidden],#fight-coach [hidden]{display:none}
+.coach-card{background:url('/art/fight-coach-v1/burst.png') center/100% 100%;padding:20px 18px 24px;min-height:245px;text-shadow:0 2px 3px #100816}
+.coach-call{display:block;font-size:clamp(15px,1.65vw,25px);color:#ffdc72;transform:scale(calc(1 + var(--coach-pulse,0)*.06))}
+.coach-keys{display:flex;justify-content:center;align-items:center;min-height:80px;gap:3px}
+.coach-key{display:block;flex:0 1 76px;height:76px;background-image:url('/art/fight-coach-v1/keys.png');background-size:800% 200%;transform:scale(calc(1 + var(--coach-pulse,0)*.06))}
+.coach-card h3{font-size:18px;margin:4px 0 8px}.coach-card p{font-size:13px;line-height:1.3;margin:0}
+.coach-buttons{display:flex;gap:8px;pointer-events:auto}.coach-buttons button{min-height:44px;font-weight:900;flex:1;border:2px solid #e7bd62}.coach-buttons .coach-pause{flex:2;background:#f6d35c;color:#21162d}
+.coach-guide{pointer-events:auto;position:absolute;bottom:56px;right:0;width:min(440px,75vw);max-height:65vh;overflow:auto;background:#171322f5;border:2px solid #dfbf68;padding:16px;text-align:left;font-size:14px;line-height:1.4}
+.throne-combat .fight-basics,.throne-combat #full-move-guide,.throne-combat [data-duel-action],.throne-combat #pause-throne-fight{display:none}
+@media(prefers-reduced-motion:reduce){.coach-key,.coach-call{transform:none}}
+@media(max-height:650px){.coach-card{min-height:190px;padding:14px 12px}.coach-keys{min-height:58px}.coach-key{height:54px;flex-basis:54px}.coach-card h3{font-size:15px}.coach-card p{font-size:12px}}
+
+.throne-combat #dwarf-chain-cue{display:none!important}
+.coach-count{position:absolute;width:100px;height:100px;top:-86px;right:8px;pointer-events:none}

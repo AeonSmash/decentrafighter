@@ -1,4 +1,6 @@
 import {isMobile} from '@dcl/sdk/platform'
+import {installArcadeStickArrow} from './arcade-stick-arrow'
+import {installTheaterLoading} from './theater-loading'
 import {installMobileControls} from './mobile-platform'
 import {mobileFightFov} from '../../src/mobile-controls'
 import {UiCanvasInformation} from '@dcl/sdk/ecs'
@@ -30,6 +32,7 @@ import {installTheaterTransit} from './theater-transit'
 const v=Vector3.create
 /** Finished theater, original collision routes and shared five-fighter throne run. */
 export function main(){
+ const theaterLoading=installTheaterLoading()
  const lighting=installTheaterLighting()
  let config={...DEFAULT_BLOCKOUT},view:Viewpoint='throne',seated=false,time=0,clip='idle',sheet='',key='',motion=true
  let passageOpen=false,travelError=''
@@ -39,6 +42,7 @@ export function main(){
  fight.canStart=()=>{if(fight.duel&&show.status?.queue.length){leave();show.request();return false}return !!show.status?.mine}
  const theaterCues=theaterNativeCues(()=>!fight.muted&&!seated&&!fight.duel)
  const transit=installTheaterTransit(config,()=>!seated&&!fight.duel,k=>theaterCues.play(k))
+ installArcadeStickArrow(()=>!seated&&!fight.duel&&!transit.ride.busy)
  const discoveries=installTheaterDiscoveries(config,()=>!seated&&!fight.duel&&!transit.ride.busy,()=>theaterCues.play('discover'))
  let stagePieces:{entity:Entity;name:string;x:number;y:number;z:number;height:number}[]=[]
  let blocks:Entity[]=[],moving:{entity:Entity;base:number;motion:number}[]=[]
@@ -110,8 +114,8 @@ export function main(){
   updateCamera();key=''
  }
  build()
- installBlockoutHud(()=>({artStatus:fight.artStatus,show:show.status,cheerCooldown:show.cheerRemaining(),discoveryCount:discoveries.state.visited.size,discoveryTitle:discoveries.state.detail?.title,discoveryDetail:discoveries.state.detail?.detail,discoveryAction:discoveries.nearby()?.action,rideNearby:transit.nearby(),rideBusy:transit.ride.busy,rideMessage:transit.ride.message,config,view,seated,clip,motion,passageOpen,travelError,lights:lighting.active,duel:fight.duel,fighter:fight.fighter,music:fight.music.selected,musicPlaying:fight.music.playing,musicVolume:fight.music.volume,welcomeSeconds:fight.welcomeSeconds,muted:fight.muted,inputSuspended:fight.inputSuspended}),{
-  joinShow:enter,cancelShow:()=>{wantsSeat=false;show.cancel()},cheerShow:()=>show.cheer(),
+ installBlockoutHud(()=>({theaterLoad:theaterLoading.status(),artStatus:fight.artStatus,show:show.status,cheerCooldown:show.cheerRemaining(),discoveryCount:discoveries.state.visited.size,discoveryTitle:discoveries.state.detail?.title,discoveryDetail:discoveries.state.detail?.detail,discoveryAction:discoveries.nearby()?.action,rideNearby:transit.nearby(),rideBusy:transit.ride.busy,rideMessage:transit.ride.message,config,view,seated,clip,motion,passageOpen,travelError,lights:lighting.active,duel:fight.duel,fighter:fight.fighter,music:fight.music.selected,musicPlaying:fight.music.playing,musicVolume:fight.music.volume,welcomeSeconds:fight.welcomeSeconds,muted:fight.muted,inputSuspended:fight.inputSuspended}),{
+  retryTheater:()=>theaterLoading.retry(),joinShow:enter,cancelShow:()=>{wantsSeat=false;show.cancel()},cheerShow:()=>show.cheer(),
   inspectDiscovery:()=>{const d=discoveries.nearby();if(d)discoveries.activate(d.id)},visitDiscovery,
   boardRide:()=>{const stop=transit.nearby();if(stop)transit.board(stop)},cancelRide:()=>transit.ride.cancel(),toggleLights:()=>lighting.toggle(),
   enter,leave,visit,startFight,selectionKeyboard:()=>PointerLock.createOrReplace(engine.CameraEntity,{isPointerLocked:true}),selectMusic:m=>fight.music.play(m),previewMusic:()=>{if(fight.music.playing)fight.music.stop();else {fight.muted=false;fight.music.play()}},changeMusicVolume:n=>{fight.music.volume=Math.max(0,Math.min(.7,fight.music.volume+n))},selectFighter:f=>fight.selectFighter(f),pauseFight:()=>fight.pause(),toggleSound:()=>fight.toggleSound(),reset:()=>{config={...DEFAULT_BLOCKOUT};build()},

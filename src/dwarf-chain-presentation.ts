@@ -5,7 +5,7 @@ import type {ThroneDuel} from './throne-duel'
 import {aerialCanBuffer} from '../vendor/ruwa/src/combat/dwarf-aerial'
 export function dwarfChainCue(d:ThroneDuel,native=true){
  if(d.paused||d.phase!=='fighting')return null
- if(d.fighter==='empress-trash'){const cue=empressChainCue(d);return cue?{...cue,key:cue.open?'SPACE':''}:null}
+ if(d.fighter==='empress-trash'){const cue=empressChainCue(d);return cue?{...cue,key:cue.open?(d.combat.fighters[0].universalSpace&&d.combat.fighters[0].attack?.move==='glitch-queen'?'3':'SPACE'):''}:null}
  if(d.fighter==='chrono-t'||d.fighter==='ontherise'){
   const cue=d.fighter==='chrono-t'?chronoChainCue(d):riseChainCue(d)
   return cue?{...cue,key:cue.open?'SPACE':''}:null

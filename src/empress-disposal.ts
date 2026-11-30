@@ -21,10 +21,11 @@ export class EmpressDisposalPresentation {
   if(this.seen===s.frame)return this.view
   this.seen=s.frame
   if(frozen)return this.view
-  const a=h.empressStyle&&h.attack?.move==='throw-hp'?h.attack:undefined
+  const a=h.empressStyle&&(h.attack?.move==='throw-hp'||h.attack?.move==='throw-lp')?h.attack:undefined
   if(!a){this.action=undefined;this.landing=undefined;this.target=undefined;return this.view=undefined}
   if(a!==this.action){this.action=a;this.landing=undefined;this.target=undefined}
   const g=s.grab?.attacker===h.id?s.grab:undefined
+  if(g?.clinch)return this.view={pose:1,facing:g.facing,phase:'reach'}
   if(g){this.landing={x:g.endX,y:h.floorY??0};this.target=g.target}
   const age=a.frame-MOVE.startup-MOVE.active
   const pose=g?disposalHeldPose(g.frame):a.confirmed?disposalRecoveryPose(age):a.frame<6||a.frame>=MOVE.startup+MOVE.active?0:1

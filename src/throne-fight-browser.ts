@@ -1,4 +1,5 @@
 import {BrowserSpriteAssets} from './browser-sprite-assets'
+import {FightCoachBrowser} from './fight-coach-browser'
 import {detailSprite,detailEffect} from './roster-detail'
 import {fightTexturePaths} from './fight-textures'
 import {FIGHTER_KEYS} from './fighter-controls'
@@ -39,6 +40,7 @@ import type {BlockoutSettings} from './blockout'
 
 export class BrowserThroneFight {
  private assets=new BrowserSpriteAssets()
+ private coach:FightCoachBrowser
  private foundationReady=false
  private loadError=''
  private fireTexture=new THREE.Texture()
@@ -71,6 +73,7 @@ export class BrowserThroneFight {
  private ending:HTMLDivElement
  private escapeCue:ReturnType<typeof createGrappleCue>
  constructor(scene:THREE.Scene,private viewport:HTMLElement,private textures:Map<string,THREE.Texture>,private config:()=>BlockoutSettings,private enter:()=>void){
+  this.coach=new FightCoachBrowser(viewport,()=>this.pause())
   this.textures=this.assets.textures
   this.audio.onPlay=cues=>this.onShowSound(cues)
   void this.audio.preload()
@@ -90,7 +93,7 @@ export class BrowserThroneFight {
   this.escapeCue=createGrappleCue(viewport)
   this.chainHud=createDwarfChainHud(viewport)
   this.panel=document.createElement('div');this.panel.id='throne-fight-panel'
-  this.panel.innerHTML=`<label>Fighter <select id="fighter-select"><option value="tendai">Tendai</option><option value="ember-dwarf">Ember Dwarf</option><option value="ontherise">OnTheRise</option><option value="chrono-t">Chrono T</option><option value="empress-trash">Empress Trash</option></select></label><section id="welcome-guide"><h2>Free the theatre</h2><p>${ARRIVAL_STEPS}</p><p>${ARRIVAL_BUDGET}</p>${quickGuide(false).map(line=>`<p>${line}</p>`).join('')}</section><button id="start-throne-fight" disabled>Loading fight…</button><div id="throne-duel-hud" hidden><strong id="duel-health"></strong><p id="duel-countdown" aria-label="Run time remaining" style="font: bold 32px monospace;color:#f6d35c;margin:10px 0"></p><p id="duel-cue" role="status"></p><div id="duel-hype" style="border:1px solid #d9a24c;padding:8px;background:#261c2c"><strong id="duel-hype-label"></strong><div style="height:9px;background:#514052;margin:8px 0"><div id="duel-hype-fill" style="height:100%;background:#ffb84f"></div></div><span id="duel-hype-pips"></span></div><p class="fight-basics">A/D or arrows: move · W/Up: jump · S/Down: crouch<br>1/2: punches · E/F: kicks<br>Hold away to guard · Shift: grab / escape</p><details id="full-move-guide"><summary>Full move guide · specials &amp; combos</summary><div id="fighter-move-guide"><p>Move A/D · crouch S · jump W<br>1/2 punch · E/F kick<br>Hold away to guard; down + away guards low.</p><p><strong>One press:</strong> S + Space Uppercut · Release S + Space, then tap Space at the gold airborne cue · Forward + Space / 4 Palm · 3 Fireball<br>Walk close: grab. Release direction; A/D throws.<br>S + punch: body · W + punch: head · Shift: direct throw<br>Tap Shift during BREAK FREE to escape.<br>Close in, guard, then punish an opening.<br>Confirm 1 → 1 → 2 on hits.</p></div></details><div>${(['lp','hp','lk','hk','uppercut','fireball','palm','grab'] as PilotAction[]).map((a,i)=>`<button data-duel-action="${a}">${['Jab','Cross','Kick','Heavy','Uppercut · S+Space','Fireball · 3','Palm · 4','Throw · Shift'][i]}</button>`).join('')}</div><button id="pause-throne-fight">Pause</button><button id="leave-throne-fight">Leave fight</button><button id="sound-throne-fight">Sound: on</button><p id="duel-audio-status"></p><p id="duel-finisher" role="status" style="font-size:24px;color:#f6d35c"></p><p id="duel-result"></p></div>`
+  this.panel.innerHTML=`<label>Fighter <select id="fighter-select"><option value="tendai">Tendai</option><option value="ember-dwarf">Ember Dwarf</option><option value="ontherise">OnTheRise</option><option value="chrono-t">Chrono T</option><option value="empress-trash">Empress Trash</option></select></label><section id="welcome-guide"><h2>Free the theatre</h2><p>${ARRIVAL_STEPS}</p><p>${ARRIVAL_BUDGET}</p>${quickGuide(false).map(line=>`<p>${line}</p>`).join('')}</section><button id="start-throne-fight" disabled>Loading fight…</button><div id="throne-duel-hud" hidden><strong id="duel-health"></strong><p id="duel-countdown" aria-label="Run time remaining" style="font: bold 32px monospace;color:#f6d35c;margin:10px 0"></p><p id="duel-cue" role="status"></p><div id="duel-hype" style="border:1px solid #d9a24c;padding:8px;background:#261c2c"><strong id="duel-hype-label"></strong><div style="height:9px;background:#514052;margin:8px 0"><div id="duel-hype-fill" style="height:100%;background:#ffb84f"></div></div><span id="duel-hype-pips"></span></div><p class="fight-basics">A/D or arrows: move · W/Up: jump · S/Down: crouch<br>1/2: punches · E/F: kicks<br>Hold away to guard · Shift: grab / escape</p><details id="full-move-guide"><summary>Full move guide · specials &amp; combos</summary><div id="fighter-move-guide"><p>Move A/D · crouch S · jump W<br>1/2 punch · E/F kick<br>Hold away to guard; down + away guards low.</p><p><strong>One press:</strong> S + Space Uppercut · Release S + Space, then tap Space at the gold airborne cue · Back + Space roundhouse · 3 Fireball · 4 Palm<br>Forward + Space: grab. Release direction; A/D throws.<br>S + punch: body · W + punch: head · Shift: direct throw<br>Tap Shift during BREAK FREE to escape.<br>Close in, guard, then punish an opening.<br>Confirm 1 → 1 → 2 on hits.</p></div></details><div>${(['lp','hp','lk','hk','uppercut','fireball','palm','grab'] as PilotAction[]).map((a,i)=>`<button data-duel-action="${a}">${['Jab','Cross','Kick','Heavy','Uppercut · S+Space','Fireball · 3','Palm · 4','Throw · Shift'][i]}</button>`).join('')}</div><button id="pause-throne-fight">Pause</button><button id="leave-throne-fight">Leave fight</button><button id="sound-throne-fight">Sound: on</button><p id="duel-audio-status"></p><p id="duel-finisher" role="status" style="font-size:24px;color:#f6d35c"></p><p id="duel-result"></p></div>`
   document.querySelector('aside')!.prepend(this.panel)
   this.panel.querySelector('#duel-hype')!.prepend(createArcadeBadge('hype'))
   this.controls=new PilotControls(viewport,()=>this.pause(),()=>this.start(),undefined,FIGHTER_KEYS)
@@ -148,16 +151,16 @@ export class BrowserThroneFight {
  private tendaiGuide=''
  private updateMoveGuide(){
   const el=this.panel.querySelector<HTMLElement>('#fighter-move-guide')!;this.tendaiGuide ||= el.innerHTML
-  el.innerHTML=this.fighter==='empress-trash'?empressGuide(false).map(line=>`<p>${line}</p>`).join(''):this.fighter==='chrono-t'?chronoGuide(false).map(line=>`<p>${line}</p>`).join(''):this.fighter==='ontherise'?riseGuide(false).map(line=>`<p>${line}</p>`).join(''):this.fighter==='ember-dwarf'?dwarfGuide(false).map(line=>`<p>${line}</p>`).join(''):this.tendaiGuide
+  el.innerHTML=quickGuide(false,this.fighter).map(line=>`<p>${line}</p>`).join('')
   this.panel.querySelector<HTMLElement>('#duel-hype')!.hidden=this.fighter!=='tendai'
-  const labels=this.fighter==='empress-trash'?['Jab · 1','Cross · 2','Front kick · E','High kick · F','Chain · Space','','','Royal Disposal · Shift']:this.fighter==='chrono-t'?['Jab · 1','Cross · 2','Front kick · E','Turning kick · F','Special · direction + Space','Wonder Wall · 3','Meteor · 4','Shoulder grab · Shift']:this.fighter==='ontherise'?['Jab · 1','Cross · 2','Low kick · E','Roundhouse · F','Special · direction + Space','Double Trouble · 3','','Prism Clinch · Shift']:this.fighter==='ember-dwarf'?['Jab · 1','Body hook · 2','Low kick · E','Heavy kick · F','Special · S+Space / Q','Smoke · 3','Molotov · 4','Caskbreaker grab · Shift']:['Jab','Cross','Kick','Heavy','Uppercut · S+Space','Fireball · 3','Palm · 4','Throw · Shift']
+  const labels=this.fighter==='empress-trash'?['Jab · 1','Cross · 2','Front kick · E','High kick · F','Chain · Space','','','Royal Disposal · Shift']:this.fighter==='chrono-t'?['Jab · 1','Cross · 2','Front kick · E','Turning kick · F','Special · Space','Wonder Wall · 3','Meteor · 4','Shoulder grab · Shift']:this.fighter==='ontherise'?['Jab · 1','Cross · 2','Low kick · E','Roundhouse · F','Special · Space','Double Trouble · 3','','Prism Clinch · Shift']:this.fighter==='ember-dwarf'?['Jab · 1','Body hook · 2','Low kick · E','Heavy kick · F','Special · Space','Smoke · 3','Molotov · 4','Caskbreaker grab · Shift']:['Jab','Cross','Kick','Heavy','Uppercut · S+Space','Fireball · 3','Palm · 4','Throw · Shift']
   this.panel.querySelectorAll<HTMLButtonElement>('[data-duel-action]').forEach((b,i)=>{b.textContent=labels[i];b.hidden=!labels[i]})
  }
  pause(){if(!this.duel)return;this.audio.stop();this.music.stop();pauseThroneDuel(this.duel,!this.duel.paused);this.controls.clear();this.clock.reset();if(!this.duel.paused){this.viewport.focus();void this.music.play()}}
  update(dt:number){
   this.menu.update(this.fighter,this.music.selected,this.music.playing,this.music.error,this.arrival.seconds(),this.music.volume)
   this.music.update(dt,this.duel?(this.duel.paused?'paused':this.duel.phase):this.menu.root.hidden?'away':'menu',this.audio.muted||document.hidden)
-  const d=this.duel;if(!d)return
+  const d=this.duel;this.coach.update(d);if(!d)return
   const released=advanceThroneRunClock(d,(Date.now()-this.runStartedAt)/1000)
   if(released||d.phase==='countdown'){this.controls.clear();this.clock.reset()}
   if(this.audio.active||this.audio.muted||d.paused)this.audio.play(this.openingFeedback.update(d,!this.audio.muted))

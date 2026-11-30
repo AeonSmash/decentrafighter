@@ -1,4 +1,7 @@
+import {quickGuide} from './first-run'
 import type {ThroneDuel} from './throne-duel'
+import kicks from './art/shared-kicks.json'
+import {airKickPose} from '../vendor/ruwa/src/combat/shared-kicks'
 import type {RiseSprite,RiseCell} from './ontherise-live'
 import {EmpressNormalPresentation,empressNormalArt as normals} from './empress-normal-art'
 import {EmpressMovementPresentation,empressMovementArt as movement} from './empress-movement'
@@ -17,6 +20,7 @@ export const empressSheets:Record<string,{width:number;height:number}>=Object.fr
  ...normals.sheets.map(s=>'empress-normals-v1/'+s),...movement.sheets.map(s=>'empress-movement-v1/'+s),
  'empress-royalty-v1/'+royalty.sheet,'empress-disposal-v1/'+disposal.sheet,...chain.sheets.map(s=>'empress-chain-v1/'+s),...specials.sheets.map(s=>'empress-specials-v1/'+s)
 ].map(path=>[path,{width:1024,height:768}]))
+empressSheets['shared-kicks-v1/empress-air.png']={width:1024,height:384}
 const ease=(v:number)=>{const u=Math.max(0,Math.min(1,v));return u*u*(3-2*u)}
 /** One shared presentation for rehearsal, browser throne, native and spectators. */
 export class EmpressLive {
@@ -37,6 +41,7 @@ export class EmpressLive {
   if(n){cell=normals.clips[n.clip][n.pose];path='empress-normals-v1/'+cell.sheet;dir=n.facing}
   if(a?.move==='raccoon-royalty'){cell=royalty.clips.empress[r.pose];path='empress-royalty-v1/'+royalty.sheet;dir=r.facing}
   if(m){cell=movement.clips[m.clip][m.pose];path='empress-movement-v1/'+cell.sheet;dir=m.facing}
+  if(h.universalSpace&&a?.spaceKick&&a.move==='air-lk'){cell=kicks.clips['empress-air'][airKickPose(a.frame)];path='shared-kicks-v1/'+cell.sheet;dir=a.facing}
   if(g){cell=disposal.clips.empress[g.pose];path='empress-disposal-v1/'+disposal.sheet;dir=g.facing
    if(g.dumpster){const bin=g.dumpster,c=disposal.clips.dumpster[bin.pose];extras.push(sprite('empress-disposal-v1/'+disposal.sheet,c,bin.x,bin.y,1,168,2,bin.opacity));if(g.receiver&&g.phase!=='lift')extras.push(sprite('empress-disposal-v1/'+disposal.sheet,{...c,y:c.y+132,h:60},bin.x,bin.y,1,36,-2,bin.opacity))}
    if(g.receiver){const v=g.receiver;enemy=sprite('marionette-sprites/'+v.frame.sheet,v.frame,v.x,v.y,v.facing,168,1)}
@@ -74,23 +79,12 @@ export class EmpressLive {
   return this.view={hero,enemy,enemyDepth:1,extras}
  }
 }
-export function empressGuide(native=true){return [
- 'A/D or arrows: move · W/up: jump · S/down: crouch. Hold away to guard; down + away guards low.',
- '1: jab · 2: cross · E: front kick · F: high kick.',
- 'Hold down for crouching variants. Jump + punch/kick for aerial attacks.',
- 'Standing Space: Black Heart Breakdown. Release and tap for each hit. Six easy links; six timed aerial and ground hits.',
- 'Crouch + Space: Raccoon Royalty. Three raccoons strike, then retreat.',
- 'Forward + Space: Rainbow Riot. Step in with a heavy rainbow strike.',
- 'Back + Space: Glitch Queen. Dodge back, release Space, then tap on COUNTER to strike.',
- 'Shift: Royal Disposal. Catch nearby, lift and throw into a glitching dumpster.',
- 'Tap Shift at BREAK FREE to escape. After Marionette falls, tap Space to break the strings.',
- 'Crown stays on.'
- ]}
+export function empressGuide(native=true){return quickGuide(native,'empress-trash')}
 export function empressChainCue(d:ThroneDuel){
  if(d.fighter!=='empress-trash'||d.phase!=='fighting'||d.paused)return null
  const s=d.combat,p=s.blackHeartPair,last=[...s.events].reverse().find(e=>e.kind==='hit'&&e.actor===0&&e.move==='black-heart')
  const a=s.fighters[0].attack
- if(a&&isEmpressSpecial(a.move)){const open=a.move==='glitch-queen'&&!a.countered&&glitchWindow(a.frame)&&!s.hitStop;return {count:0,scale:s.hitStop?1.2:1,open,remaining:open?(24-a.frame)/14:0,title:s.hitStop?'IMPACT!':open?'TAP SPACE — COUNTER!':a.move==='rainbow-riot'?'RAINBOW RIOT!':a.countered?'COUNTER COMMITTED!':'GLITCH QUEEN',detail:open?'Release and tap Space now':'Crown stays on.'}}
+ if(a&&isEmpressSpecial(a.move)){const open=a.move==='glitch-queen'&&!a.countered&&glitchWindow(a.frame)&&!s.hitStop;return {count:0,scale:s.hitStop?1.2:1,open,remaining:open?(24-a.frame)/14:0,title:s.hitStop?'IMPACT!':open?'TAP SPACE — COUNTER!':a.move==='rainbow-riot'?'RAINBOW RIOT!':a.countered?'COUNTER COMMITTED!':'GLITCH QUEEN',detail:open?'Release and tap 3 now':'Crown stays on.'}}
  if(!p&&(!last||s.frame-last.frame>66))return null
  const cue=p?blackHeartCue(p):null,open=!!cue?.open&&!s.hitStop&&!p?.pending
  return {count:p?.hits??last?.strike??0,scale:s.hitStop?1.2:1,open,remaining:open?Math.max(0,cue!.remaining/cue!.total):0,title:open?`TAP SPACE — HIT ${cue!.next}!`:p?.pending?'QUEUED!':p?.hits===12?'BLACK HEART BREAKDOWN!':p?.stage==='exit'?'LAND & RESET!':s.hitStop?'IMPACT!':'WATCH FOR SPACE',detail:open?(cue!.next<=6?'Release between taps · easy rhythm':'Timed finish · tap on the cue'):'Crown stays on. · twelve hits'}

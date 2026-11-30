@@ -141,3 +141,11 @@ assets/art/tendai-unified-9.png
 # Archived idle study and stale build entry: production uses 2D fighters and bin/game.js.
 assets/models/tendai-idle-relief.glb
 bin/index.js
+
+# Shared kick virtual cells are replaced by their source-detail atlases.
+assets/art/shared-kicks-v1/dwarf-air.png
+assets/art/shared-kicks-v1/dwarf-roundhouse.png
+assets/art/shared-kicks-v1/ontherise-air.png
+assets/art/shared-kicks-v1/empress-air.png
+assets/audio/selection/chrono-t-05.ogg
+assets/audio/selection/chrono-t-06.ogg

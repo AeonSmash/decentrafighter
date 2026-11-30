@@ -10,8 +10,7 @@ export function journeyKeys(d:any,held:ReadonlySet<string>):Set<string>{
  if(d.blackHeartPair){if(d.blackHeartCue?.open)tap('Space');return keys}
  if(g?.target===0){tap('ShiftLeft');return keys}
  if(g?.attacker===0&&g.interactive){
-  if(d.fighter==='ember-dwarf'){if(g.interactive.idle>=26)tap('Space')}
-  else if(g.interactive.idle>=13)keys.add(d.fighter==='ontherise'?(g.facing===1?'KeyA':'KeyD'):toward)
+  if(g.interactive.idle>=13)keys.add(d.fighter==='ontherise'?(g.facing===1?'KeyA':'KeyD'):toward)
   return keys
  }
  if(h.attack||h.stun||h.blockStun||h.knockdown||h.landing||e.hp<=0)return keys
@@ -33,11 +32,11 @@ export function journeyKeys(d:any,held:ReadonlySet<string>):Set<string>{
   else if(projectile||dangerous){keys.add(away);if(low)keys.add('KeyS')}
   else if(e.knockdown||e.invulnerable){if(gap>65)keys.add(toward)}
   else if(gap<=68&&!e.guarding&&!cd['chrono-chain'])tap('Space')
-  else if(gap>84&&!cd['chrono-warp']){keys.add(toward);tap('Space')}
+  else if(gap>84&&!cd['chrono-warp']){keys.add(toward);tap('Digit3')}
   else if(gap>110&&ai.stage==='recover'&&!cd['chrono-meteor']){keys.add('KeyS');tap('Space')}
   else if(gap>61)keys.add(toward)
   else if(e.guarding){if(!e.crouching)keys.add('KeyS');tap('KeyE')}
-  else if(!cd['chrono-stop']&&ai.stage==='tell'){keys.add(away);tap('Space')}
+  else if(!cd['chrono-stop']&&ai.stage==='tell'){keys.add(away);tap('Digit3')}
   else tap('Digit2')
  }else if(d.fighter==='empress-trash'){
   if(d.enemyThrow?.stage==='tell'&&gap<60)tap('Digit1')

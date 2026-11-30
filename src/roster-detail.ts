@@ -1,16 +1,17 @@
 import manifest from './art/roster-detail.json'
+import kicks from './art/shared-kicks.json'
 import type {DuelEffect} from './duel-feedback'
 import type {RiseSprite} from './ontherise-live'
 type Rect={x:number;y:number;w:number;h:number}
 type Detail=Rect&{path:string;ox:number;oy:number}
-const frames=manifest.frames as Record<string,Detail>
+const frames={...manifest.frames,...kicks.details} as Record<string,Detail>
 const key=(path:string,c:Rect)=>`${path}|${c.x}|${c.y}|${c.w}|${c.h}`
-export const detailSheets=manifest.sheets
+export const detailSheets={...manifest.sheets,...Object.fromEntries(kicks.sheets.map(path=>[path,{width:1024,height:1024}]))}
 const banks=new Map<string,Set<string>>()
 for(const [k,f] of Object.entries(frames)){
  const path=k.split('|')[0];if(!banks.has(path))banks.set(path,new Set());banks.get(path)!.add(f.path)
 }
-const complete=new Set((manifest as typeof manifest & {completePaths?:string[]}).completePaths??[])
+const complete=new Set([...(manifest as typeof manifest & {completePaths?:string[]}).completePaths??[],...kicks.completePaths])
 /** Retain an old atlas only when it still contains an unmatched authored cell. */
 export function detailTexturePaths(paths:string[]){return [...new Set(paths.flatMap(p=>[...(complete.has(p)?[]:[p]),...banks.get(p)??[]]))]}
 export function detailRegion(path:string,c:Rect){

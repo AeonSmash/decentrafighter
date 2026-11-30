@@ -35,7 +35,7 @@ export function mobileLayout(width:number,height:number,insets:ScreenInsets={}){
 /** Labels on the phone describe the buttons the player can actually touch. */
 export function touchCopy(text:string){
  return text.replace(/SPACE \/ Q/gi,'SPECIAL').replace(/\bSpace\b/gi,'SPECIAL').replace(/\bShift\b/gi,'GRAB')
-  .replace(/\bA\/D\b/g,'←/→').replace(/\bW\/Up\b/g,'JUMP').replace(/\bS\/Down\b/g,'DUCK')
+  .replace(/\bA\s*\/\s*D\b/g,'←/→').replace(/\bW\/Up\b/g,'JUMP').replace(/\bS\/Down\b/g,'DUCK')
   .replace(/\bS\b/g,'DUCK').replace(/\bW\b/g,'JUMP').replace(/\bE\b/g,'KICK').replace(/\bF\b/g,'HEAVY')
   .replace(/\b1(?=\s*[:+/,]|\s+(?:jab|light punch)|\s*,?\s*then)/gi,'JAB')
   .replace(/\b2(?=\s*[:+/,]|\s+heavy punch)/gi,'CROSS')
@@ -43,4 +43,4 @@ export function touchCopy(text:string){
   .replace(/\b4(?=\s*[:+]|\s+(?:Burning|palm|Wonder))/gi,'S2')
 }
 /** Only for a key legend, never for damage/hit-count prose. */
-export function touchKey(text:string){return touchCopy(text).replace(/\b1\b/g,'JAB').replace(/\b2\b/g,'CROSS').replace(/\b3\b/g,'S1').replace(/\b4\b/g,'S2')}
+export function touchKey(text:string){return touchCopy(text).replace(/\bA\b/g,'←').replace(/\bD\b/g,'→').replace(/\b1\b/g,'JAB').replace(/\b2\b/g,'CROSS').replace(/\b3\b/g,'S1').replace(/\b4\b/g,'S2')}

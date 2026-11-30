@@ -1,3 +1,4 @@
+import {sharedKickContact,sharedKickName} from './shared-kicks'
 import {beginBlackHeart,sampleBlackHeart,updateBlackHeart,type BlackHeartPair,type BlackHeartMotion} from './black-heart'
 import {beginTwin,sampleTwin,updateTwin,type TwinPair,type TwinMotion} from './twin-tempest'
 import {PRISM_RUSH,prismRushStrike,PRISM_RUSH_CONTACTS} from './prism-rush'
@@ -130,7 +131,7 @@ export function isSpecial(move: MoveId): move is SpecialMoveId { return isEmpres
 
 /** All boxes use bottom-left world coordinates: y increases UP from the floor. */
 export interface Box { x: number; y: number; width: number; height: number }
-export interface PilotAttack { partnerHits?: number; partnerTarget?: number; actionId?: number; empowered?: boolean; targetX?: number; move: MoveId; frame: number; connected: boolean; confirmed: boolean; facing: 1 | -1; missed: boolean; countered?: boolean; approachFacing?: 1 | -1; hitTargets?: number[]; vaultRear?: boolean; strikeTargets?: Record<number, number[]> }
+export interface PilotAttack { spaceKick?: boolean; partnerHits?: number; partnerTarget?: number; actionId?: number; empowered?: boolean; targetX?: number; move: MoveId; frame: number; connected: boolean; confirmed: boolean; facing: 1 | -1; missed: boolean; countered?: boolean; approachFacing?: 1 | -1; hitTargets?: number[]; vaultRear?: boolean; strikeTargets?: Record<number, number[]> }
 export function attackRecovery(attack: PilotAttack): number {
   const move = MOVES[attack.move]
   return attack.countered ? move.counterRecovery ?? move.recovery : move.recovery
@@ -169,6 +170,7 @@ export interface PilotFighter {
   dwarfAerialMotion?:DwarfAerialMotion
   descentMotion?:DescentMotion
   /** Fighter edition opt-in; preserved Ruwa and isolated rehearsals stay unchanged. */
+  universalSpace?:boolean
   contextualControls?:boolean
   autoGrabTicks?:number
   /** Duel-owned banked charge, consumed only when an eligible special starts. */
@@ -203,7 +205,7 @@ export interface PilotFighter {
   hp: number; maxHp: number; attack: PilotAttack | null; stun: number; blockStun: number
   invulnerable: number; crouching: boolean; guarding: boolean; combo: number
   knockdown: number; landing: number; airAttackUsed: boolean; jumpDrift: number
-  buffer: { button: AttackButton; remaining: number; crouching?: boolean } | null; jumpBuffer: number
+  buffer: { button: AttackButton; remaining: number; crouching?: boolean; spaceKick?: boolean } | null; jumpBuffer: number
   previous: PilotInput; hitsTaken: number; lastAttacker: number | null
   motion: DirectionSample[]; specialBuffer: { move: SpecialMoveId; facing: 1 | -1; remaining: number; targetX?: number } | null
   grabbedBy: number | null
@@ -229,6 +231,7 @@ export function usesTendaiContacts(f: PilotFighter) { return !f.empressStyle && 
 /** The expanded adult uppercut owns its exposure budget; legacy moves keep theirs. */
 export function moveFor(f: PilotFighter, move: MoveId): Move {
   const base = MOVES[move]
+  if(sharedKickName(f,move)?.endsWith('-air'))return {...MOVES['air-hk'],label:'Flying side kick',startup:12,active:3,recovery:17,damage:12,height:'overhead',antiAir:false}
   const normal=f.empressStyle?empressAttack(move):f.chronoStyle?chronoNormal(move):f.partnerStyle==='ganana'?riseNormal(move):undefined
   if(normal){const n=normal,ticks=n.ticks;return {...base,label:n.label,
     startup:ticks.slice(0,4).reduce<number>((a,b)=>a+b,0),active:ticks[4],
@@ -240,6 +243,7 @@ export function moveFor(f: PilotFighter, move: MoveId): Move {
       return {...base,startup,active,recovery:ticks.slice(5).reduce<number>((a,b)=>a+b,0),reach:n.x+9,damage:n.damage,height:n.height,pushback:n.pushback,bottom:n.y-9,top:n.y+9,antiAir:false}}
     if(isThrow(move))return {...base,startup:12,active:3,recovery:12,reach:55,damage:20}
   }
+  if(f.empressStyle&&f.universalSpace&&move==='throw-lp')return {...base,startup:12,active:3,recovery:25,reach:48,damage:0}
   if(f.empressStyle && isThrow(move)) return {...base,...ROYAL_DISPOSAL,label:'Royal Disposal'}
   if(f.grappleStyle && isThrow(move)) return {...base,startup:12,active:3,reach:48,damage:f.grappleStyle==='ontherise'?RISE_GRAPPLE.damage:f.grappleStyle==='tendai'?18:20,...(f.grappleStyle==='ontherise'?{recovery:RISE_GRAPPLE.recovery}:{})}
   if (f.artProfile !== 'adult-tendai-v1' || !usesTendaiContacts(f) || !isUppercut(move)) return base
@@ -428,6 +432,8 @@ export function attackBox(f: PilotFighter): Box | null {
   if (!a || a.move==='chrono-meteor' || a.move==='dwarf-smoke' || a.move==='dwarf-molotov' || a.move==='stage-slam-hp' || isFireball(a.move) || isGust(a.move) || isFault(a.move) || isThrow(a.move) || (isReversal(a.move) && !a.countered)) return null
   const m = moveFor(f,a.move)
   if (a.frame < m.startup || a.frame >= m.startup + m.active) return null
+  const kick=sharedKickContact(f,a.move)
+  if(kick)return {x:f.x+a.facing*kick.x-kick.r,y:f.y+kick.y-kick.r,width:kick.r*2,height:kick.r*2}
   const normal=f.empressStyle?empressAttack(a.move):f.chronoStyle?chronoNormal(a.move):f.partnerStyle==='ganana'?riseNormal(a.move):undefined
   if(isEmpressSpecial(a.move)){if(a.move==='glitch-queen'&&!a.countered)return null;const n=empressSpecialContact(a.move);return {x:f.x+a.facing*n.x-n.r,y:f.y+n.y-n.r,width:n.r*2,height:n.r*2}}
   if(a.move==='black-heart'){const n=empressAttack('lp')!;return {x:f.x+a.facing*n.x-n.r,y:f.y+n.y-n.r,width:n.r*2,height:n.r*2}}
@@ -569,7 +575,7 @@ function sample(s: PilotState, f: PilotFighter, input: PilotInput) {
     // must not immediately throw. Commands cannot queue through contact pauses.
     if(!input.x)h.directionArmed=true
     if(!s.hitStop&&!h.strike&&!h.turn&&h.idle>=12){
-      if(f.character==='ember-dwarf'){if(pressedNow('uppercut'))h.command={direction:-held.facing as 1|-1}}
+      if(f.character==='ember-dwarf'&&!f.universalSpace){if(pressedNow('uppercut'))h.command={direction:-held.facing as 1|-1}}
       else if(pressedNow('lp')||pressedNow('hp'))h.command={zone:f.grappleStyle==='ontherise'?(held.hits===1?'head':'body'):input.down?'body':'head'}
       else if(h.directionArmed&&Math.abs(input.x)>.25&&!input.down){h.command={direction:sign(input.x)};h.directionArmed=false}
     }
@@ -596,7 +602,23 @@ function sample(s: PilotState, f: PilotFighter, input: PilotInput) {
   }
   // Visible single-press commands share the ordinary buffer, commitment and
   // recovery rules. No synthetic direction history or repeating held attacks.
-  const easy = (['uppercut','fireball','palm'] as const).find(key => pressedNow(key))
+  let easy = (['uppercut','fireball','palm'] as const).find(key => pressedNow(key))
+  const spaceIntent=input.intents?.uppercut??input
+  // Shared physical Space contract; paired combo continuation cues above retain
+  // their explicit timing. A fresh press is required; held Space never repeats.
+  if(f.universalSpace&&easy==='uppercut'&&f.dwarfChain?.hits!==5){
+    if(!grounded(f)){
+      if(free(f)&&!f.airAttackUsed){f.buffer={button:f.empressStyle?'lk':'hk',remaining:bufferTicks,spaceKick:true};f.specialBuffer=null}
+      easy=undefined
+    }else if(!spaceIntent.down&&Math.abs(spaceIntent.x)>.25){
+      if(free(f)&&!input.jump){
+        if(spaceIntent.x*f.facing>0){f.specialBuffer={move:'throw-lp',facing:f.facing,remaining:bufferTicks};f.buffer=null}
+        else {f.buffer={button:'hk',remaining:bufferTicks,crouching:false};f.specialBuffer=null}
+        f.motion=[]
+      }
+      easy=undefined
+    }
+  }
   const empressIntent=input.intents?.uppercut??input
   if(f.empressStyle&&easy==='uppercut'&&!empressIntent.down&&grounded(f)&&free(f)&&!input.jump){
     const a=f.attack
@@ -612,25 +634,34 @@ function sample(s: PilotState, f: PilotFighter, input: PilotInput) {
   if(f.empressStyle&&easy==='uppercut'&&empressIntent.down&&grounded(f)&&free(f)&&!input.jump&&!f.royaltyCooldown){
     f.specialBuffer={move:'raccoon-royalty',facing:f.facing,remaining:INPUT_BUFFER};f.buffer=null;f.motion=[]
   }
-  if(f.partnerStyle==='ganana'&&(easy==='fireball'||easy==='uppercut')&&grounded(f)&&free(f)&&!input.jump){
+  if(f.partnerStyle==='ganana'&&((easy==='fireball'&&!f.universalSpace)||easy==='uppercut')&&grounded(f)&&free(f)&&!input.jump){
     // Down wins over horizontal intent; each Space action requires a fresh press.
     const move:SpecialMoveId|undefined=easy==='fireball'||input.down?'double-trouble':input.x*f.facing<-.25?'hypnosis':input.x*f.facing>.25?'prism-rush':Math.abs(input.x)<.25?(f.partnerCombo?'twin-tempest':'double-trouble'):undefined
     const cooldown=move==='prism-rush'?f.rushCooldown:move==='hypnosis'?f.hypnosisCooldown:move==='twin-tempest'?f.twinCooldown:0
     if(move&&!cooldown){f.specialBuffer={move,facing:f.facing,remaining:s.inputBufferTicks??INPUT_BUFFER};f.buffer=null;f.motion=[]}
   }
-  if(f.chronoStyle&&easy&&grounded(f)&&free(f)&&!input.jump){
+  if(f.chronoStyle&&easy&&!(f.universalSpace&&easy==='fireball')&&grounded(f)&&free(f)&&!input.jump){
     const move=chronoSpecialInput(easy,input.down,input.x,f.facing)
     if(!f.chronoCooldowns?.[move]&&(move!=='chrono-meteor'||!s.projectiles.some(p=>p.owner===f.id))) {f.specialBuffer={move,facing:f.facing,remaining:s.inputBufferTicks??INPUT_BUFFER};f.buffer=null;f.motion=[]}
   }
+  if(f.universalSpace&&easy==='fireball'&&grounded(f)&&free(f)&&!input.jump){
+    if(f.empressStyle&&f.attack?.move==='glitch-queen'&&glitchWindow(f.attack.frame)&&!s.hitStop)f.attack.countered=true
+    const v=input.intents?.fireball??input,dir=v.x*f.facing
+    const move:SpecialMoveId|undefined=f.empressStyle?(dir>.25?'rainbow-riot':dir<-.25?'glitch-queen':'raccoon-royalty'):f.partnerStyle?(dir>.25?'prism-rush':dir<-.25?'hypnosis':'double-trouble'):f.chronoStyle?(dir>.25?'chrono-warp':dir<-.25?'chrono-stop':'chrono-swarm'):undefined
+    const cooldown=move==='rainbow-riot'?f.rainbowCooldown:move==='glitch-queen'?f.glitchCooldown:move==='raccoon-royalty'?f.royaltyCooldown:move==='prism-rush'?f.rushCooldown:move==='hypnosis'?f.hypnosisCooldown:move?.startsWith('chrono-')?f.chronoCooldowns?.[move as ChronoSpecial]:0
+    if(move&&!cooldown&&!f.attack){f.specialBuffer={move,facing:f.facing,remaining:bufferTicks};f.buffer=null;f.motion=[]}
+  }
+  if(f.universalSpace&&f.empressStyle&&easy==='palm'&&grounded(f)&&free(f)&&!f.blackHeartCooldown){f.specialBuffer={move:'black-heart',facing:f.facing,remaining:bufferTicks};f.buffer=null}
+  if(f.universalSpace&&f.partnerStyle&&easy==='palm'&&grounded(f)&&free(f)&&!f.hypnosisCooldown){f.specialBuffer={move:'hypnosis',facing:f.facing,remaining:bufferTicks};f.buffer=null}
   const contextual=easy==='uppercut'&&f.contextualControls
   const intent=responsive&&easy?input.intents?.[easy]??input:input
-  const specialMove=easy==='uppercut'?(contextual&&!intent.down?(intent.x*f.facing<-.25?'fireball-lp':'palm-hp'):'uppercut-hp'):easy==='fireball'?'fireball-lp':'palm-hp'
-  if (!f.partnerStyle && easy && (!contextual||intent.down||Math.abs(intent.x)>.25) && usesTendaiContacts(f) && f.artProfile === 'adult-tendai-v1' && grounded(f) && !input.jump && !f.stun && !f.knockdown && f.hp > 0) {
+  const specialMove=easy==='uppercut'?(contextual&&!f.universalSpace&&!intent.down?(intent.x*f.facing<-.25?'fireball-lp':'palm-hp'):'uppercut-hp'):easy==='fireball'?'fireball-lp':'palm-hp'
+  if (!f.partnerStyle && easy && (!contextual||f.universalSpace||intent.down||Math.abs(intent.x)>.25) && usesTendaiContacts(f) && f.artProfile === 'adult-tendai-v1' && grounded(f) && !input.jump && !f.stun && !f.knockdown && f.hp > 0) {
     f.specialBuffer = { move:specialMove, facing: f.facing, remaining: bufferTicks }
     f.buffer = null; f.motion = []
   }
   if(f.character==='ember-dwarf'&&easy&&grounded(f)&&free(f)&&!input.jump){
-    const move:SpecialMoveId=easy==='fireball'?'dwarf-smoke':easy==='palm'?'dwarf-molotov':f.dwarfChain?.hits===5?'dwarf-launch':input.down?'dwarf-furnace':input.x*f.facing>.25?'dwarf-ram':input.x*f.facing<-.25?'dwarf-breath':'dwarf-call'
+    const move:SpecialMoveId=easy==='fireball'?(f.universalSpace&&input.x*f.facing>.25?'dwarf-ram':f.universalSpace&&input.x*f.facing<-.25?'dwarf-breath':'dwarf-smoke'):easy==='palm'?'dwarf-molotov':f.dwarfChain?.hits===5?'dwarf-launch':input.down?'dwarf-furnace':input.x*f.facing>.25?'dwarf-ram':input.x*f.facing<-.25?'dwarf-breath':'dwarf-call'
     const cooldown=move==='dwarf-launch'?0:move==='dwarf-call'?f.chainCooldown:move==='dwarf-ram'?f.ramCooldown:move==='dwarf-breath'?f.breathCooldown:move==='dwarf-furnace'?f.furnaceCooldown:move==='dwarf-smoke'?f.smokeCooldown:f.molotovCooldown
     if(!cooldown&&(!['dwarf-smoke','dwarf-molotov'].includes(move)||!s.projectiles.some(p=>p.owner===f.id))){f.specialBuffer={move,facing:f.facing,remaining:s.inputBufferTicks??INPUT_BUFFER};f.buffer=null;f.motion=[]}
   }
@@ -685,7 +716,7 @@ function canSpecialCancel(f: PilotFighter): boolean {
 function beginAttack(s: PilotState, f: PilotFighter, button: AttackButton) {
   const airborne = !grounded(f)
   if(!airborne&&f.buffer?.crouching!==undefined)f.crouching=f.buffer.crouching
-  if((f.character==='ember-dwarf'||f.partnerStyle==='ganana')&&airborne){f.buffer=null;return}
+  if((f.character==='ember-dwarf'||f.partnerStyle==='ganana')&&airborne&&!f.buffer?.spaceKick){f.buffer=null;return}
   if(f.character==='ember-dwarf')f.crouching=false
   const move: MoveId = f.character==='ember-dwarf'&&f.dwarfChain?.hits===5?'dwarf-launch':airborne ? `air-${button}` : f.crouching ? `low-${button}` : button
   const approachFacing = f.facing
@@ -693,7 +724,7 @@ function beginAttack(s: PilotState, f: PilotFighter, button: AttackButton) {
   // that direction. It no longer needs an invisible backward split-leg hit.
   const target = s.arena ? combatFocus(s, f) : s.fighters.find(other => other.id !== f.id)
   if (target && airborne && f.character === 'tendai' && (button === 'lk' || button === 'hk')) f.facing = sign(target.x - f.x)
-  f.attack = { move, frame: 0, connected: false, confirmed: false, facing: f.facing, missed: false, hitTargets: [], ...(airborne ? { approachFacing } : {}) }
+  f.attack = { move, spaceKick:!!f.buffer?.spaceKick, frame: 0, connected: false, confirmed: false, facing: f.facing, missed: false, hitTargets: [], ...(airborne ? { approachFacing } : {}) }
   f.buffer = null
   f.motion = []
   f.guarding = false
@@ -888,7 +919,7 @@ function updateFighter(s: PilotState, f: PilotFighter, other: PilotFighter | und
   f.guarding = false
   // A short deliberate walk-in at contact range. A held guard, normal attack,
   // airborne body, hitstun or recovery never turns into an automatic capture.
-  if(f.contextualControls){
+  if(f.contextualControls&&!f.universalSpace){
     const closing=!!other&&!s.grab&&!f.attack&&free(f)&&free(other)&&!other.attack&&grounded(f)&&grounded(other)&&
       Math.abs(f.y-other.y)<1&&Math.abs(f.x-other.x)<=44&&!(other.grappleImmunity??0)&&!other.invulnerable&&
       input.x*f.facing>.25&&!input.down&&!input.jump&&!input.lp&&!input.hp&&!input.lk&&!input.hk&&!input.uppercut&&!input.fireball&&!input.palm&&!input.grab&&!f.buffer&&!f.specialBuffer
@@ -1271,7 +1302,7 @@ function resolveContact(s: PilotState, contact: Contact, holdContact = false) {
 function beginClinch(s:PilotState,attacker:PilotFighter,target:PilotFighter){
   const a=attacker.attack!
   s.grab={attacker:attacker.id,target:target.id,move:'throw-lp',facing:a.facing,frame:0,duration:CLINCH_END,startX:target.x,endX:target.x,clinch:true,hits:0,escapeHeld:!!target.previous.grab}
-  if(attacker.contextualControls)s.grab.interactive={age:0,idle:0,damage:0,directionArmed:false}
+  if(attacker.contextualControls||attacker.universalSpace)s.grab.interactive={age:0,idle:0,damage:0,directionArmed:false}
   a.connected=true
   target.grabbedBy=attacker.id;target.attack=null;target.guarding=false;target.crouching=false
   for(const f of [attacker,target]){f.vx=0;f.vy=0;delete f.reaction;delete f.recoil;delete f.throwMotion;delete f.caughtMotion;f.buffer=null;f.specialBuffer=null;f.jumpBuffer=0;f.motion=[]}
@@ -1330,7 +1361,7 @@ function clinchHit(s:PilotState,g:PilotGrab,a:PilotFighter,b:PilotFighter,index:
 function updateInteractiveClinch(s:PilotState,g:PilotGrab,a:PilotFighter,b:PilotFighter){
   const h=g.interactive!
   g.escapePressed=false
-  if(a.character==='ember-dwarf'){
+  if(a.character==='ember-dwarf'&&!a.universalSpace){
     h.age++;h.idle++;g.frame=h.age;a.clinchMotion!.frame=g.frame;b.clinchMotion!.frame=0
     if(h.command&&h.idle>=25){h.command=undefined;finishInteractiveThrow(s,g,a,b);return}
     if(h.age>=97)releaseClinch(s)
@@ -1385,7 +1416,7 @@ function canGrab(attacker: PilotFighter, target: PilotFighter): boolean {
 function beginGrab(s: PilotState, attacker: PilotFighter, target: PilotFighter) {
   const a = attacker.attack!
   if (!isThrow(a.move)) return
-  if(attacker.grappleStyle&&a.move==='throw-lp'){beginClinch(s,attacker,target);return}
+  if((attacker.grappleStyle||attacker.universalSpace)&&a.move==='throw-lp'){beginClinch(s,attacker,target);return}
   const strong = a.move === 'throw-hp'
   const sacrifice=attacker.grappleStyle==='tendai',backward=sacrifice||attacker.empressStyle||attacker.character==='ember-dwarf'||attacker.grappleStyle==='ontherise',forward=!!attacker.grappleStyle&&!backward
   // Tendai slides inward at the rear boundary for his backward roll. Enemy
