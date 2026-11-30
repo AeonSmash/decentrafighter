@@ -10,6 +10,10 @@ export const FIGHTER_CARDS={
 } as const
 export type FightMusic='neon-rush'|'rigger-strings'|'off'
 export const MUSIC_CHOICES:readonly FightMusic[]=['neon-rush','rigger-strings','off']
+/** Presentation-only randomness; never consume the deterministic combat RNG. */
+export function randomFightMusic(random:()=>number=Math.random):Exclude<FightMusic,'off'>{
+ return random()<.5?'neon-rush':'rigger-strings'
+}
 export const MUSIC_TRACKS={
  'neon-rush':{name:'NEON QUARTER RUSH',style:'90s arcade · drums / bass / synth',file:'neon-rush.ogg'},
  'rigger-strings':{name:'STRINGS OF THE RIGGER',style:'Theatre duel · strings / breakbeat',file:'rigger-strings.ogg'},

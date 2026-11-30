@@ -33,9 +33,18 @@ files.update((
 
 # Audit only names/locations on failure; never echo suspected credentials.
 patterns = [r'-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----', r'gh[pousr]_[A-Za-z0-9]{30,}', r'github_pat_[A-Za-z0-9_]{40,}', r'AKIA[A-Z0-9]{16}', r'\bsk-[A-Za-z0-9_-]{32,}', r'[A-Za-z0-9._%+-]+@(?:gmail|hotmail|outlook|yahoo)\.com', r'contactConsent|noticeVersion|Wallet address \(unverified\)']
+def public_text(rel):
+    text = (ROOT / rel).read_text(encoding='utf-8-sig')
+    if rel == 'scene/scene.json':
+        scene = json.loads(text)
+        # Hub contact/beneficiary metadata is not needed to inspect the code.
+        scene.pop('contact', None)
+        scene.pop('creator', None)
+        text = json.dumps(scene, indent=2, ensure_ascii=False) + '\n'
+    return text
 violations=[]
 for rel in sorted(files):
-    source=(ROOT / rel).read_text(encoding='utf-8-sig')
+    source=public_text(rel)
     if rel != 'tools/export-public-source.py' and any(re.search(p,source) for p in patterns): violations.append(rel)
 if violations: raise SystemExit('Public export blocked by private-content scan: '+', '.join(violations))
 
@@ -43,7 +52,7 @@ DEST.mkdir(exist_ok=True)
 records=[]
 for rel in sorted(files):
     p=DEST / rel;p.parent.mkdir(parents=True,exist_ok=True)
-    p.write_text((ROOT / rel).read_text(encoding='utf-8-sig'),encoding='utf-8',newline='\n')
+    p.write_text(public_text(rel),encoding='utf-8',newline='\n')
     records.append({'path':rel,'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'sourceSha256':hashlib.sha256((ROOT / rel).read_bytes()).hexdigest()})
 (DEST/'README.md').write_text('''# Decentra Fighter II: The Big Boss Fight
 
@@ -101,7 +110,7 @@ exported source file. Build output and dependencies are not committed.
 
 ## Controls
 
-Take the throne, choose a fighter, then start. Control begins with the fight.
+Take the throne, browse with WASD/arrows and press Space, or click a fighter to start. Music is chosen randomly. Control begins with the fight; there is no Pause button.
 WASD/arrows move, jump and crouch. Hold away to guard. **1/2** light/heavy punch,
 **E/F** light/heavy kick, **Space** contextual special, **3/4** direct specials,
 **Shift** grab/escape. Airborne Space is a flying sidekick, back + Space a roundhouse,

@@ -4,7 +4,7 @@
   "display": {
     "title": "Decentra Fighter II: The Big Boss Fight",
     "description": "A vaulted opera house with a throne-controlled five-fighter arcade battle, elevated viewing boxes and a concealed final boss.",
-    "navmapThumbnail": "assets/Images/decentra-fighter-ii-thumbnail-v1.png"
+    "navmapThumbnail": "assets/Images/decentra-fighter-ii-dcl-safe-228x160.png"
   },
   "main": "bin/game.js",
   "requiredPermissions": [],
@@ -1049,7 +1049,7 @@
       "default": true,
       "position": {
         "x": 250,
-        "y": 96.1,
+        "y": 96.0999984741211,
         "z": 96
       },
       "cameraTarget": {
@@ -1058,5 +1058,9 @@
         "z": 282
       }
     }
-  ]
+  ],
+  "rating": "A",
+  "skyboxConfig": {
+    "transitionMode": 0
+  }
 }

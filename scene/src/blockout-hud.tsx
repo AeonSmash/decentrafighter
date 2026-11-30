@@ -1,4 +1,5 @@
 import {fightTip} from '../../src/fight-coach'
+import {ArrivalAssetNotice} from './arrival-asset-notice'
 import {FightCoachHud} from './fight-coach-hud'
 import type {TheaterLoadSummary} from '../../src/theater-loading'
 import {createTheaterMenuHud} from './theater-menu-hud'
@@ -23,13 +24,14 @@ import {hypeLabel} from '../../src/hype'
 import type {BlockoutSettings,Viewpoint} from '../../src/blockout'
 import {duelHero,duelRigger,duelEnemyName,duelCue,duelTimeLabel,countdownCue,type ThroneDuel} from '../../src/throne-duel'
 export type HudState={theaterLoad?:TheaterLoadSummary;artStatus:string;show?:ShowStatus;cheerCooldown:number;discoveryCount:number;discoveryTitle?:string;discoveryDetail?:string;discoveryAction?:string;rideNearby?:'throne'|'stage';rideBusy:boolean;rideMessage:string;lights:boolean;music:FightMusic;musicPlaying:boolean;musicVolume:number;fighter:PlayableFighter;welcomeSeconds:number;config:BlockoutSettings;view:Viewpoint;seated:boolean;clip:string;motion:boolean;passageOpen:boolean;travelError:string;duel:ThroneDuel|null;muted:boolean;inputSuspended:boolean}
-export type HudActions={retryTheater:()=>void;joinShow:()=>void;cancelShow:()=>void;cheerShow:()=>void;inspectDiscovery:()=>void;visitDiscovery:(id:DiscoveryId)=>void;boardRide:()=>void;cancelRide:()=>void;toggleLights:()=>void;selectionKeyboard:()=>void;selectMusic:(m:FightMusic)=>void;previewMusic:()=>void;changeMusicVolume:(n:number)=>void;selectFighter:(f:PlayableFighter)=>void;toggleSound:()=>void;startFight:()=>void;pauseFight:()=>void;enter:()=>void;leave:()=>void;visit:(v:Viewpoint)=>void;reset:()=>void;view:(v:Viewpoint)=>void;clip:(name:string)=>void;toggleMotion:()=>void;}
+export type HudActions={retryTheater:()=>void;joinShow:()=>void;cancelShow:()=>void;cheerShow:()=>void;inspectDiscovery:()=>void;visitDiscovery:(id:DiscoveryId)=>void;boardRide:()=>void;cancelRide:()=>void;toggleLights:()=>void;selectionKeyboard:()=>void;selectMusic:(m:FightMusic)=>void;previewMusic:()=>void;changeMusicVolume:(n:number)=>void;selectFighter:(f:PlayableFighter)=>void;toggleSound:()=>void;startFight:()=>void;enter:()=>void;leave:()=>void;visit:(v:Viewpoint)=>void;reset:()=>void;view:(v:Viewpoint)=>void;clip:(name:string)=>void;toggleMotion:()=>void;}
 export function installBlockoutHud(read:()=>HudState,a:HudActions){
  const mobile=createMobileHud(),theaterMenu=createTheaterMenuHud()
+ const arrivalStartedAt=Date.now()
  let help=false,helpPage=0,uiScale=1
  const button=(text:string,fn:()=>void,width=110)=><UiEntity uiTransform={{width:width*uiScale,height:36*uiScale,margin:2*uiScale,pointerFilter:'block'}} uiBackground={hudTexture('button')} onMouseDown={fn}><Label value={text} fontSize={18*uiScale} uiTransform={{width:'100%',height:'100%',pointerFilter:'none'}}/></UiEntity>
- ReactEcsRenderer.setUiRenderer(()=>{
-  const s=read();uiScale=Math.min(1.8,Math.max(.8,(UiCanvasInformation.getOrNull(engine.RootEntity)?.height||1080)/1080))
+ const renderHud=(s:HudState)=>{
+  uiScale=Math.min(1.8,Math.max(.8,(UiCanvasInformation.getOrNull(engine.RootEntity)?.height||1080)/1080))
   if(isMobile()){const c=UiCanvasInformation.getOrNull(engine.RootEntity);return mobile(s,a,c?.width||800,c?.height||400,c?.screenInsetArea)}
   if(s.rideBusy){theaterMenu(s,a,0,0,1,0)}
   if(s.rideBusy)return <UiEntity uiTransform={{positionType:'absolute',position:{bottom:40,left:'30%'},width:'40%',height:110*uiScale,padding:10*uiScale,flexDirection:'column'}} uiBackground={hudTexture('panel')}><Label value={s.rideMessage} fontSize={22*uiScale} uiTransform={{height:44*uiScale}}/>{button('Stop ride · return to boarding landing',a.cancelRide,330)}</UiEntity>
@@ -95,15 +97,15 @@ export function installBlockoutHud(read:()=>HudState,a:HudActions){
     <UiEntity uiTransform={{positionType:'absolute',position:{right:safeRight,bottom},width:px(300),flexDirection:'column',alignItems:'center',pointerFilter:'none'}}>
      {fightTip(d)?<FightCoachHud tip={fightTip(d)!} width={px(300)} tick={d.ticks}/>:null}
      <UiEntity uiTransform={{width:'100%',height:px(50),flexDirection:'row',justifyContent:'space-between',pointerFilter:'none'}}>
-      <UiEntity uiTransform={{width:'62%',height:px(46),flexDirection:'column',pointerFilter:'block'}} uiBackground={hudTexture('button-active')} onMouseDown={()=>{help=false;a.pauseFight()}}><Label value={d.paused?'▶ RESUME':'Ⅱ PAUSE'} color={Color4.fromHexString('#171320')} fontSize={px(21)} uiTransform={{width:'100%',height:px(27),pointerFilter:'none'}}/><Label value={d.paused?'Continue fighting':'Esc: free mouse cursor'} color={Color4.fromHexString('#171320')} fontSize={px(12)} uiTransform={{width:'100%',height:px(17),pointerFilter:'none'}}/></UiEntity>
-      <UiEntity uiTransform={{width:'35%',height:px(46),pointerFilter:'block'}} uiBackground={hudTexture('button')} onMouseDown={()=>{help=!help;helpPage=0;if(help&&!d.paused)a.pauseFight()}}><Label value="KEYS" fontSize={px(20)} uiTransform={{width:'100%',height:'100%',pointerFilter:'none'}}/></UiEntity>
+      <UiEntity uiTransform={{width:'48%',height:px(46),pointerFilter:'block'}} uiBackground={hudTexture('button')} onMouseDown={()=>{help=!help;helpPage=0}}><Label value="KEYS" fontSize={px(20)} uiTransform={{width:'100%',height:'100%',pointerFilter:'none'}}/></UiEntity>
+      <UiEntity uiTransform={{width:'48%',height:px(46),pointerFilter:'block'}} uiBackground={hudTexture('button')} onMouseDown={a.leave}><Label value="LEAVE" fontSize={px(20)} uiTransform={{width:'100%',height:'100%',pointerFilter:'none'}}/></UiEntity>
      </UiEntity>
-     {d.paused||d.phase==='victory'||d.phase==='defeat'?<UiEntity uiTransform={{width:'100%',flexDirection:'column',pointerFilter:'none'}}>
+     {s.artStatus.includes('could not')||d.phase==='victory'||d.phase==='defeat'?<UiEntity uiTransform={{width:'100%',flexDirection:'column',pointerFilter:'none'}}>
       {button('RETRY',a.startFight,300)}{button(s.muted?'SOUND OFF':'SOUND ON',a.toggleSound,300)}{button('LEAVE THRONE',a.leave,300)}
      </UiEntity>:null}
     </UiEntity>
     {help?<UiEntity uiTransform={{positionType:'absolute',position:{top:top+px(172),left},width,height:px(guideLines.length*43+110),padding:px(12),flexDirection:'column'}} uiBackground={hudTexture('panel')}>
-     <Label value={`KEY GUIDE ${helpPage+1}/${guidePages} · Fight paused; run clock continues`} fontSize={px(23)} color={gold} uiTransform={{height:px(32)}}/>
+     <Label value={`KEY GUIDE ${helpPage+1}/${guidePages} · Fight stays live`} fontSize={px(23)} color={gold} uiTransform={{height:px(32)}}/>
      {guideLines.map(line=><Label value={line} fontSize={px(18)} color={white} textAlign='middle-left' uiTransform={{height:px(43),width:'100%'}}/>)}
      <UiEntity uiTransform={{flexDirection:'row',justifyContent:'space-between',height:px(46)}}>{action('PREVIOUS',()=>{helpPage=(helpPage+guidePages-1)%guidePages})}{action('NEXT',()=>{helpPage=(helpPage+1)%guidePages})}{action('CLOSE',()=>{help=false},true)}</UiEntity>
     </UiEntity>:null}
@@ -112,8 +114,15 @@ export function installBlockoutHud(read:()=>HudState,a:HudActions){
   // Character selection is a centered modal, independent of the combat HUD's
   // asymmetric Explorer/chat clearance. Keep the same scale on both axes.
   const menuWidth=Math.min(1220*scale,w-48*scale)
-  if(s.seated)return <FighterSelectHud left={(w-menuWidth)/2} top={24*scale} width={menuWidth} height={hgt-48*scale} fighter={s.fighter} music={s.music} volume={s.musicVolume} playing={s.musicPlaying} seconds={s.welcomeSeconds} keyboard={a.selectionKeyboard} select={a.selectFighter} selectMusic={a.selectMusic} preview={a.previewMusic} changeVolume={a.changeMusicVolume} start={a.startFight} leave={a.leave}/>
+  if(s.seated)return <FighterSelectHud left={(w-menuWidth)/2} top={24*scale} width={menuWidth} height={hgt-48*scale} fighter={s.fighter} seconds={s.welcomeSeconds} keyboard={a.selectionKeyboard} select={a.selectFighter} start={a.startFight} leave={a.leave}/>
   return arrivalMenu
+ }
+ ReactEcsRenderer.setUiRenderer(()=>{
+  const s=read(),canvas=UiCanvasInformation.getOrNull(engine.RootEntity)
+  return <UiEntity uiTransform={{width:'100%',height:'100%',pointerFilter:'none'}}>
+   {renderHud(s)}
+   <ArrivalAssetNotice seconds={(Date.now()-arrivalStartedAt)/1000} width={canvas?.width||1920} height={canvas?.height||1080} mobile={isMobile()} insets={canvas?.screenInsetArea} fighting={!!s.duel}/>
+  </UiEntity>
  // This HUD already scales against UiCanvasInformation and applies safe insets.
  // SDK 7.32 defaults to another virtual-canvas scale; disable that second scale.
  },{virtualWidth:0,virtualHeight:0,screenInset:'none'})

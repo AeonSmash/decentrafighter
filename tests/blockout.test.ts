@@ -6,7 +6,9 @@ import {galleries,theaterWalkways,theaterGuardSpans} from '../src/theater'
 import {Euler,Matrix4,Vector3} from 'three'
 test('World covers 32 by 32 unique parcels and spawns on the separate balcony',()=>{
  assert.equal(scene.scene.parcels.length,1024);assert.equal(new Set(scene.scene.parcels).size,1024)
- assert.ok(scene.scene.parcels.includes('31,31'));assert.equal(scene.spawnPoints[0].position.y,96.1)
+ assert.ok(scene.scene.parcels.includes('31,31'))
+ // Creator Hub round-trips spawn coordinates through single-precision floats.
+ assert.ok(Math.abs(scene.spawnPoints[0].position.y-96.1)<1e-5)
  const boxes=blockoutGeometry(DEFAULT_BLOCKOUT),balcony=boxes.find(b=>b.name==='Audience platform')!,stage=boxes.find(b=>b.name==='Distant fighting deck')!
  assert.ok(balcony.solid);assert.ok(stage.p[2]-stage.s[2]/2>balcony.p[2]+balcony.s[2]/2+100)
  assert.ok(!boxes.some(b=>/puppeteer|marionette/i.test(b.name)))

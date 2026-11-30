@@ -116,7 +116,7 @@ export class ShowEvents {
   if(next){this.moment=next;this.until=now+(next==='victory'?10000:1300);this.momentSerial++}
   if(now>this.until)this.moment=''
   this.previousCombo=combo;this.previousPunishes=d.punishes;this.previousKO=ko;this.previousPhase=d.phase
-  return {run:this.run,serial:++this.seq,fighter:d.fighter,phase:d.phase,encounter:d.encounter,elapsed:Math.round(d.elapsedSeconds*10)/10,opening:d.openingSeconds,hp:[h.hp,h.maxHp,r.hp,r.maxHp],combo:d.bestCombo,punishes:d.punishes,blocks:d.blocks,reveal:d.revealTicks,finish:d.finishTicks,tick:d.combat.frame,paused:d.paused,moment:this.moment,momentSerial:this.momentSerial,sprites,sounds}
+  return {run:this.run,serial:++this.seq,fighter:d.fighter,phase:d.phase,encounter:d.encounter,elapsed:Math.round(d.elapsedSeconds*10)/10,opening:d.openingSeconds+3-(d.openingDuration??3),hp:[h.hp,h.maxHp,r.hp,r.maxHp],combo:d.bestCombo,punishes:d.punishes,blocks:d.blocks,reveal:d.revealTicks,finish:d.finishTicks,tick:d.combat.frame,paused:d.paused,moment:this.moment,momentSerial:this.momentSerial,sprites,sounds}
  }
 }
 /** Only scenery receives this reconstruction; never step it or use it for damage. */

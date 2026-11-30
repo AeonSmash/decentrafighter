@@ -1,9 +1,10 @@
 import {AudioSource,engine,Name,Transform,type Entity} from '@dcl/sdk/ecs'
-import {MUSIC_TRACKS,musicGain,advanceMusicGain,type FightMusic} from '../../src/fighter-select'
+import {MUSIC_TRACKS,musicGain,advanceMusicGain,randomFightMusic,type FightMusic} from '../../src/fighter-select'
 /** Local-only background voice; never uses the impact voice pool. */
 export class FightMusicPlayer {
  selected:FightMusic='neon-rush';volume=.35;playing=false
  private entity:Entity|null=null;private gain=0
+ playRandom(){this.play(randomFightMusic())}
  play(track=this.selected){
   const changed=this.selected!==track;this.selected=track
   if(track==='off'){this.stop();return}

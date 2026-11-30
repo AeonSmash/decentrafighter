@@ -7,7 +7,6 @@ import {mobileLayout,touchCopy,touchKey,type ScreenInsets} from '../../src/mobil
 import {nativeFightActions} from './fight-input-actions'
 import {SELECT_FIGHTERS,FIGHTER_CARDS,MUSIC_CHOICES,portraitFile,portraitUvs} from '../../src/fighter-select'
 import {fighterName} from '../../src/playable-fighter'
-import {quickGuide} from '../../src/first-run'
 import {duelHero,duelRigger,duelEnemyName,duelTimeLabel,duelCue,countdownCue} from '../../src/throne-duel'
 import {dwarfChainCue} from '../../src/dwarf-chain-presentation'
 import {descentPrompt} from '../../src/descent-art'
@@ -19,7 +18,7 @@ import type {HudState,HudActions} from './blockout-hud'
 const gold=Color4.fromHexString('#f6d35c'),white=Color4.fromHexString('#fff8e9')
 /** Separate phone composition: desktop proportions and bindings remain intact. */
 export function createMobileHud(){
- let menuOpen=false,views=false,page=0,help=false
+ let menuOpen=false,views=false
  return (s:HudState,a:HudActions,width:number,height:number,insets:ScreenInsets={})=>{
   const l=mobileLayout(width,height,insets),box=(x:number,y:number,w:number,h:number)=>({positionType:'absolute' as const,position:{left:x,top:y},width:w,height:h})
   const text=(value:string,w:number,h=24,size=14)=><Label value={value} fontSize={size} color={white} uiTransform={{width:w,height:h,pointerFilter:'none',flexShrink:0}}/>
@@ -35,21 +34,12 @@ export function createMobileHud(){
   if(s.duel){
    const d=s.duel,h=duelHero(d),r=duelRigger(d),ended=d.phase==='victory'||d.phase==='defeat'
    if(!l.playable)return root(panel(<UiEntity uiTransform={{flexDirection:'column',alignItems:'center'}}>{text('Turn your phone for room to fight.',l.w-16,54,17)}{button('LEAVE THRONE',a.leave,180)}</UiEntity>))
-   if(d.paused||ended){
-    const guide=[
-     'Hold arrows to move. JUMP leaps; DUCK crouches. Hold away to guard; down + away guards low.',
-     'JAB / CROSS: light / heavy punch. KICK / HEAVY: light / heavy kick. Hold DUCK for crouching attacks.',
-     'SPECIAL = Space. S1 = 3. S2 = 4. GRAB = Shift. Tap again at gold cues; holding never chains automatically.',
-     ...quickGuide(false,s.fighter).slice(3).map(touchCopy),
-    ]
-    page=Math.max(0,Math.min(page,guide.length-1))
+   if(ended){
     const ann=fightAnnouncement(d),bw=Math.min(240,l.w-16,(l.h-130)*1.5)
     return root(panel(<UiEntity uiTransform={{width:'100%',height:'100%',flexDirection:'column',alignItems:'center',justifyContent:'space-around'}}>
-     {ended&&ann?<ArcadeBadgeArt badge={ann.badge} width={bw}/>:text(help?'MOVE GUIDE':'PAUSED',l.w-16,32,21)}
-     {text(ended?(ann?.detail??duelCue(d,'native')):help?guide[page]:'Combat paused. The five-minute run clock continues.',l.w-32,help?Math.min(128,l.h-160):48,16)}
-     {help&&!ended?<UiEntity uiTransform={{width:l.w-16,flexDirection:'row',justifyContent:'space-between'}}>{button('← BACK',()=>page=(page+guide.length-1)%guide.length,92)}{text(`${page+1} / ${guide.length}`,64,44)}{button('NEXT →',()=>page=(page+1)%guide.length,92)}</UiEntity>:null}
-     <UiEntity uiTransform={{width:l.w-16,flexDirection:'row',justifyContent:'space-between'}}>{button(ended?'RETRY':'RESUME',()=>{help=false;ended?a.startFight():a.pauseFight()},(l.w-26)/2,true)}{button('LEAVE',a.leave,(l.w-26)/2)}</UiEntity>
-     {!ended?<UiEntity uiTransform={{width:l.w-16,flexDirection:'row',justifyContent:'space-between'}}>{button(s.artStatus?'RETRY ART':help?'CLOSE GUIDE':'MOVES',()=>{if(s.artStatus)a.startFight();else help=!help},(l.w-26)/2)}{button(s.muted?'SOUND OFF':'SOUND ON',a.toggleSound,(l.w-26)/2)}</UiEntity>:null}
+     {ann?<ArcadeBadgeArt badge={ann.badge} width={bw}/>:text('RESULT',l.w-16,32,21)}
+     {text(ann?.detail??duelCue(d,'native'),l.w-32,48,16)}
+     <UiEntity uiTransform={{width:l.w-16,flexDirection:'row',justifyContent:'space-between'}}>{button('RETRY',a.startFight,(l.w-26)/2,true)}{button('LEAVE',a.leave,(l.w-26)/2)}</UiEntity>
     </UiEntity>))
    }
    const bar=(name:string,hp:number,max:number,w:number)=><UiEntity uiTransform={{width:w,flexDirection:'column',pointerFilter:'none'}}>{text(name,w,22,13)}<UiEntity uiTransform={{width:w,height:10,pointerFilter:'none'}} uiBackground={{color:Color4.fromHexString('#662d42')}}><UiEntity uiTransform={{width:`${Math.max(0,Math.min(100,hp/max*100))}%`,height:10,pointerFilter:'none'}} uiBackground={{color:hp/max<.25?Color4.fromHexString('#ff825d'):gold}}/></UiEntity></UiEntity>
@@ -63,7 +53,7 @@ export function createMobileHud(){
     <UiEntity uiTransform={{...box(l.left,l.top,l.w,72),padding:5,flexDirection:'column',pointerFilter:'none'}} uiBackground={hudTexture('panel')}>
      <UiEntity uiTransform={{width:'100%',height:40,flexDirection:'row',justifyContent:'space-between',pointerFilter:'none'}}>
       {bar(fighterName(d.fighter),h.hp,h.maxHp,(l.w-140)/2)}{text(duelTimeLabel(d),52,38,20)}{bar(duelEnemyName(d),r.hp,r.maxHp,(l.w-140)/2)}
-      {button('PAUSE',()=>{help=false;a.pauseFight()},64)}
+      {button('LEAVE',a.leave,64)}
      </UiEntity>{text(prompt||cue,l.w-10,24,13)}
     </UiEntity>
     {opening?<UiEntity uiTransform={{...box((width-openingW)/2,l.top+80,openingW,openingW/(opening==='fight'?2:1)),pointerFilter:'none'}} uiBackground={{textureMode:'stretch',texture:{src:`assets/art/countdown/${opening}.png`,filterMode:'bi-linear'}}}/>:null}
@@ -83,10 +73,9 @@ export function createMobileHud(){
   if(s.seated){
    const cardW=(l.w-36)/5,compact=l.h<310,portrait=Math.min(compact?54:78,cardW),card=FIGHTER_CARDS[s.fighter]
    return root(panel(<UiEntity uiTransform={{width:'100%',height:'100%',flexDirection:'column',alignItems:'center',justifyContent:'space-around'}}>
-    {text('CHOOSE YOUR FIGHTER',l.w-16,28,19)}
+    {text('TAP A FIGHTER TO START',l.w-16,28,19)}
     <UiEntity uiTransform={{width:l.w-16,flexDirection:'row',justifyContent:'space-between'}}>{SELECT_FIGHTERS.map(f=><UiEntity key={f} uiTransform={{width:cardW,height:portrait+44,flexDirection:'column',alignItems:'center',pointerFilter:'block'}} uiBackground={hudTexture(s.fighter===f?'button-active':'button')} onMouseDown={()=>a.selectFighter(f)}><UiEntity uiTransform={{width:portrait,height:portrait,pointerFilter:'none'}} uiBackground={{textureMode:'stretch',texture:{src:`assets/art/fighter-select-v1/${portraitFile(f)}.png`,filterMode:'bi-linear'},uvs:portraitUvs(f)}}/>{text(f==='empress-trash'?'EMPRESS\nTRASH':f==='ember-dwarf'?'EMBER\nDWARF':f==='ontherise'?'ON THE\nRISE':fighterName(f),cardW,44,11)}</UiEntity>)}</UiEntity>
     {text(card.name+' · '+card.tag,l.w-20,compact?30:38,14)}
-    <UiEntity uiTransform={{width:l.w-16,flexDirection:'row',justifyContent:'space-between'}}>{MUSIC_CHOICES.map(m=>button(m==='neon-rush'?'NEON':m==='rigger-strings'?'STRINGS':'NO MUSIC',()=>a.selectMusic(m),(l.w-26)/3,s.music===m))}</UiEntity>
     {!compact?text('Touch controls · Move + SPECIAL for directional moves',l.w-16,30,12):null}
     <UiEntity uiTransform={{width:l.w-16,flexDirection:'row',justifyContent:'space-between'}}>{button('FIGHT!',a.startFight,(l.w-26)*.66,true)}{button('LEAVE',a.leave,(l.w-26)*.32)}</UiEntity>
    </UiEntity>))

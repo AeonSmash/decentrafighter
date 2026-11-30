@@ -2,7 +2,11 @@ import {test} from 'node:test'
 import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
 import {createHash} from 'node:crypto'
-import {FIGHTER_CARDS,SELECT_FIGHTERS,MUSIC_CHOICES,MUSIC_TRACKS,musicGain,advanceMusicGain,selectTimeLabel,portraitUvs,nextRosterItem} from '../src/fighter-select'
+import {FIGHTER_CARDS,SELECT_FIGHTERS,MUSIC_CHOICES,MUSIC_TRACKS,musicGain,advanceMusicGain,selectTimeLabel,portraitUvs,nextRosterItem,randomFightMusic} from '../src/fighter-select'
+test('automatic music chooses either installed track and never silent off',()=>{
+ assert.equal(randomFightMusic(()=>0),'neon-rush');assert.equal(randomFightMusic(()=>.4999),'neon-rush')
+ assert.equal(randomFightMusic(()=>.5),'rigger-strings');assert.equal(randomFightMusic(()=>.9999),'rigger-strings')
+})
 test('selection only offers installed fighters and preserves physical key differences',()=>{
  assert.deepEqual(SELECT_FIGHTERS,['tendai','ember-dwarf','ontherise','chrono-t','empress-trash'])
  assert.match(FIGHTER_CARDS.tendai.moves(true).join(),/SPACE/);assert.match(FIGHTER_CARDS.tendai.moves(false).join(),/SPACE/)

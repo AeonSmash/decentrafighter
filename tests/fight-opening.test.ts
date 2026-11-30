@@ -2,6 +2,25 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import {createThroneDuel,advanceThroneRunClock,countdownCue,stepThroneDuel,duelTimeLabel,duelHero,duelRigger,pauseThroneDuel} from '../src/throne-duel'
 import {NO_INPUT} from '../vendor/ruwa/src/combat/runtime'
+import {OpeningFeedback} from '../src/duel-feedback'
+import {ShowEvents,showCountdown} from '../src/theater-show'
+
+test('native instant start releases input immediately, preserves real elapsed time and announces FIGHT once',()=>{
+ for(const fighter of ['tendai','ember-dwarf','ontherise','chrono-t','empress-trash'] as const){
+  const d=createThroneDuel(false,'run',12,fighter,true),audio=new OpeningFeedback()
+  assert.equal(advanceThroneRunClock(d,0),true)
+  assert.equal(d.phase,'fighting');assert.equal(d.paused,false);assert.equal(d.elapsedSeconds,12)
+  assert.equal(countdownCue(d),'fight')
+  assert.deepEqual(audio.update(d).map(c=>c.name),['fight-start'])
+  assert.deepEqual(audio.update(d),[])
+  const show=new ShowEvents()
+  assert.equal(showCountdown(show.frame(d,[],[],0)),'fight')
+  stepThroneDuel(d,{...NO_INPUT,x:1});assert.ok(duelHero(d).x>110)
+  advanceThroneRunClock(d,.8);assert.equal(countdownCue(d),null)
+  assert.equal(showCountdown(show.frame(d,[],[],800)),null)
+  advanceThroneRunClock(d,280);assert.equal(d.phase,'defeat');assert.equal(d.elapsedSeconds,292)
+ }
+})
 
 test('3, 2, 1 locks both fighters, damage, simulation until FIGHT; countdown consumes the total budget',()=>{
  const d=createThroneDuel(false,'run'),initial=JSON.stringify(d.combat)

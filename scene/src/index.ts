@@ -57,8 +57,9 @@ export function main(){
  VirtualCamera.create(camera,{lookAtEntity:target})
  function updateCamera(){const p=cameraPose(config,view);Transform.getMutable(camera).position=v(...p.position);Transform.getMutable(target).position=v(...p.target);const c=UiCanvasInformation.getOrNull(engine.RootEntity);VirtualCamera.getMutable(camera).fov=isMobile()?mobileFightFov(c?.width||800,c?.height||400,config.distance,config.stageWidth,c?.screenInsetArea):60}
  let mobileViewport=''
- function enter(){if(transit.ride.busy)return;if(!show.status?.mine||!show.core?.self.request){wantsSeat=(!show.status?.owner||show.status.owner===show.core?.self.id)&&!show.status?.queue.length;show.request();return}wantsSeat=false;seated=true;fight.openMenu();if(!isMobile())PointerLock.createOrReplace(engine.CameraEntity,{isPointerLocked:true});view='throne';updateCamera();MainCamera.createOrReplace(engine.CameraEntity,{virtualCameraEntity:camera});InputModifier.createOrReplace(engine.PlayerEntity,{mode:InputModifier.Mode.Standard({disableWalk:true,disableJog:true,disableRun:true,disableJump:true})})}
+ function enter(){if(transit.ride.busy)return;if(!show.status?.mine||!show.core?.self.request){wantsSeat=(!show.status?.owner||show.status.owner===show.core?.self.id)&&!show.status?.queue.length;show.request();return}wantsSeat=false;seated=true;fight.openMenu();if(!isMobile())PointerLock.createOrReplace(engine.CameraEntity,{isPointerLocked:false});view='throne';updateCamera();MainCamera.createOrReplace(engine.CameraEntity,{virtualCameraEntity:camera});InputModifier.createOrReplace(engine.PlayerEntity,{mode:InputModifier.Mode.Standard({disableWalk:true,disableJog:true,disableRun:true,disableJump:true})})}
  function startFight(){if(transit.ride.busy)return;if(!seated)enter();if(seated)fight.start()}
+ function chooseFighter(fighter:typeof fight.fighter){if(fight.duel||!seated)return;fight.selectFighter(fighter);startFight()}
  function leave(){wantsSeat=false;show.cancel();fight.stop();seated=false;MainCamera.deleteFrom(engine.CameraEntity);InputModifier.deleteFrom(engine.PlayerEntity)}
  const groundReturn=new GroundReturn(async()=>{
   if(seated)leave();wantsSeat=false;view='throne';travelError=''
@@ -104,7 +105,7 @@ export function main(){
     Material.setPbrMaterial(e,{...(texture?{texture,emissiveTexture:texture}:{}),albedoColor:Color4.fromHexString(color),roughness:.9,emissiveColor:Color3.fromHexString(color),emissiveIntensity:surface==='glow'?(b.emissive??1):textured?THEATER_FILL.textured:THEATER_FILL.plain})
    }
    if(b.motion)moving.push({entity:e,base:b.rotation?.[2]??0,motion:b.motion})
-   if(b.name==='Enter throne')pointerEventsSystem.onPointerDown({entity:e,opts:{button:InputAction.IA_POINTER,hoverText:'Take the throne — choose fighter and music',maxDistance:8}},enter)
+   if(b.name==='Enter throne')pointerEventsSystem.onPointerDown({entity:e,opts:{button:InputAction.IA_POINTER,hoverText:'Take the throne — choose your fighter',maxDistance:8}},enter)
    if(b.interaction==='hatch'){
     MeshCollider.setBox(e)
     pointerEventsSystem.onPointerDown({entity:e,opts:{button:InputAction.IA_POINTER,hoverText:passageOpen?'Close service passage':'Open service passage',maxDistance:5}},()=>{passageOpen=!passageOpen;build()})
@@ -118,7 +119,7 @@ export function main(){
   retryTheater:()=>theaterLoading.retry(),joinShow:enter,cancelShow:()=>{wantsSeat=false;show.cancel()},cheerShow:()=>show.cheer(),
   inspectDiscovery:()=>{const d=discoveries.nearby();if(d)discoveries.activate(d.id)},visitDiscovery,
   boardRide:()=>{const stop=transit.nearby();if(stop)transit.board(stop)},cancelRide:()=>transit.ride.cancel(),toggleLights:()=>lighting.toggle(),
-  enter,leave,visit,startFight,selectionKeyboard:()=>PointerLock.createOrReplace(engine.CameraEntity,{isPointerLocked:true}),selectMusic:m=>fight.music.play(m),previewMusic:()=>{if(fight.music.playing)fight.music.stop();else {fight.muted=false;fight.music.play()}},changeMusicVolume:n=>{fight.music.volume=Math.max(0,Math.min(.7,fight.music.volume+n))},selectFighter:f=>fight.selectFighter(f),pauseFight:()=>fight.pause(),toggleSound:()=>fight.toggleSound(),reset:()=>{config={...DEFAULT_BLOCKOUT};build()},
+  enter,leave,visit,startFight,selectionKeyboard:()=>PointerLock.createOrReplace(engine.CameraEntity,{isPointerLocked:true}),selectMusic:m=>fight.music.play(m),previewMusic:()=>{if(fight.music.playing)fight.music.stop();else {fight.muted=false;fight.music.play()}},changeMusicVolume:n=>{fight.music.volume=Math.max(0,Math.min(.7,fight.music.volume+n))},selectFighter:chooseFighter,toggleSound:()=>fight.toggleSound(),reset:()=>{config={...DEFAULT_BLOCKOUT};build()},
   view:(next:Viewpoint)=>{if(!seated)enter();view=next;updateCamera()},
   clip:(next:string)=>{clip=next;time=0;key=''},toggleMotion:()=>{motion=!motion}
  })

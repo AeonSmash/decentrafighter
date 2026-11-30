@@ -2,6 +2,9 @@
 # This also affects SDK local preview; never exclude an active native asset.
 # Verified by: npm run audit:scene (repo root).
 tools/
+# Unselected thumbnail candidates retained locally; the center-safe 228x160 is live.
+assets/Images/decentra-fighter-ii-dcl-1920x1080.png
+assets/Images/decentra-fighter-ii-dcl-228x160.png
 
 # Replaced 3D cast studies; all production fighters use 2D sprites.
 assets/models/cast/counterweight-rigger.glb

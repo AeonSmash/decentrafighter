@@ -24,7 +24,7 @@ export type DuelPhase='countdown'|'arrival'|'fighting'|'transition'|'reveal'|'fi
 export const RIGGER_PATTERN:readonly RiggerAttack[]=['jab','sweep','lunge','thread-shot','jab','double-pull']
 export const RIGGER_TUNING={guard:38,reset:24,rangedReset:6,rangedCycle:90,rangedHold:78,jabReach:94,sweepReach:62,lungeReach:120,walk:1,press:.8,recovery:{jab:16,sweep:28,lunge:42,'thread-shot':42,'double-pull':60,'weight-drop':60,floorbreaker:48,'conductor-cut':48,'curtain-scythe':48,'stage-slam':66}} as const
 export interface ThroneDuel {
- fighter:PlayableFighter;
+ fighter:PlayableFighter;openingDuration?:number;
  intro?:EnemyIntro;burns?:Burn[];fireSerial:number;
  onboardingSeconds:number;finale?:{started:number;released:boolean;requested:boolean;cast:boolean;burstAt:number|null}
  coach:OpeningCoachState
@@ -40,12 +40,12 @@ export interface ThroneDuel {
 }
 export const duelHero=(d:ThroneDuel)=>d.combat.fighters[0]
 export const duelRigger=(d:ThroneDuel)=>d.combat.fighters[1]
-export function createThroneDuel(retry=false,scope:'first'|'underlings'|'run'='first',onboardingSeconds=0,fighter:PlayableFighter='tendai'):ThroneDuel{
+export function createThroneDuel(retry=false,scope:'first'|'underlings'|'run'='first',onboardingSeconds=0,fighter:PlayableFighter='tendai',instantStart=false):ThroneDuel{
  const combat=createCombat([{id:HERO_ID,character:'tendai',team:0,x:110,hp:140},{id:RIGGER_ID,character:'tendai',presentation:'training',team:1,x:retry||scope==='run'?250:335,hp:180}],{width:DUEL_WIDTH,inputBufferTicks:6,comboSlowdown:0})
  combat.fighters[0].artProfile='adult-tendai-v1';combat.fighters[0].artRevision='unified-v1';combat.fighters[0].contextualControls=scope==='run'
  combat.fighters[0].grappleStyle='tendai';combat.fighters[1].grappleStyle='curtain-rigger'
  configurePlayable(combat.fighters[0],fighter,scope==='run')
- return {fighter,fireSerial:0,onboardingSeconds:Math.max(0,Number.isFinite(onboardingSeconds)?onboardingSeconds:0),coach:createOpeningCoach(),hype:createHype(),scope,slamTarget:null,revealTicks:0,encounter:1,completedRiggers:0,combat,openingSeconds:0,elapsedSeconds:0,phase:scope==='run'?'countdown':'arrival',paused:false,ticks:0,finishTicks:0,pullBeat:0,rangedWait:0,specialCooldown:240,guardLow:false,rangedGuard:false,blockedPressure:0,arrivalTicks:retry?30:150,lastFailure:'Watch the windup, then counter.',director:{stage:'approach',ticks:0,turn:0,aim:-1,move:'jab'},lastEvent:0,message:'Hold away to guard. Down + away guards low. Hit back after a miss.',messageTicks:240,bestCombo:0,punishes:0,blocks:0,answers:{low:0,intercept:0,palm:0,space:0}}
+ return {fighter,openingDuration:instantStart?0:OPENING_SECONDS,fireSerial:0,onboardingSeconds:Math.max(0,Number.isFinite(onboardingSeconds)?onboardingSeconds:0),coach:createOpeningCoach(),hype:createHype(),scope,slamTarget:null,revealTicks:0,encounter:1,completedRiggers:0,combat,openingSeconds:0,elapsedSeconds:0,phase:scope==='run'?'countdown':'arrival',paused:false,ticks:0,finishTicks:0,pullBeat:0,rangedWait:0,specialCooldown:240,guardLow:false,rangedGuard:false,blockedPressure:0,arrivalTicks:retry?30:150,lastFailure:'Watch the windup, then counter.',director:{stage:'approach',ticks:0,turn:0,aim:-1,move:'jab'},lastEvent:0,message:'Hold away to guard. Down + away guards low. Hit back after a miss.',messageTicks:240,bestCombo:0,punishes:0,blocks:0,answers:{low:0,intercept:0,palm:0,space:0}}
 }
 export function pauseThroneDuel(d:ThroneDuel,paused:boolean){d.paused=paused;clearPilotInputs(d.combat)}
 function announce(d:ThroneDuel,text:string,ticks=100){d.message=text;d.messageTicks=ticks}
@@ -54,14 +54,14 @@ function announce(d:ThroneDuel,text:string,ticks=100){d.message=text;d.messageTi
 export function advanceThroneRunClock(d:ThroneDuel,secondsSinceStart:number):boolean{
  if(!Number.isFinite(secondsSinceStart)||d.phase==='victory'||d.phase==='defeat')return false
  d.openingSeconds=Math.max(d.openingSeconds,secondsSinceStart)
- const released=d.phase==='countdown'&&d.openingSeconds>=OPENING_SECONDS
+ const released=d.phase==='countdown'&&d.openingSeconds>=(d.openingDuration??OPENING_SECONDS)
  if(released){d.phase='fighting';clearPilotInputs(d.combat)}
  advanceThroneDeadline(d,d.onboardingSeconds+d.openingSeconds)
  return released
 }
 export function countdownCue(d:ThroneDuel):'3'|'2'|'1'|'fight'|null{
  if(d.phase==='countdown')return d.openingSeconds<1?'3':d.openingSeconds<2?'2':'1'
- return d.scope==='run'&&d.phase==='fighting'&&d.encounter===1&&d.openingSeconds>=OPENING_SECONDS&&d.openingSeconds<OPENING_SECONDS+.8?'fight':null
+ return d.scope==='run'&&d.phase==='fighting'&&d.encounter===1&&d.openingSeconds>=(d.openingDuration??OPENING_SECONDS)&&d.openingSeconds<(d.openingDuration??OPENING_SECONDS)+.8?'fight':null
 }
 /** Absolute elapsed wall time from the interactive welcome, including the ending.
  * The drivers own the clock so simulation catch-up caps cannot extend the run. */

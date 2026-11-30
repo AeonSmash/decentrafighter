@@ -19,5 +19,8 @@ function Export-Art([string]$inputPath,[string]$outputPath,[int]$width,[int]$hei
 }
 # Mechanical size exports only; preserve both generated originals and alpha.
 Export-Art 'assets/ui/decentra-fighter-ii-thumbnail-v1/decentra-fighter-ii-the-big-boss-fight.png' 'scene/assets/Images/decentra-fighter-ii-thumbnail-v1.png' 944 531 $true
+Copy-Item -LiteralPath (Join-Path $repo 'assets/ui/decentra-fighter-ii-thumbnail-dcl-v1/decentra-fighter-ii-dcl-228x160.png') -Destination (Join-Path $repo 'scene/assets/Images/decentra-fighter-ii-dcl-228x160.png')
+Export-Art 'assets/ui/decentra-fighter-ii-thumbnail-dcl-v2/source.png' 'scene/assets/Images/decentra-fighter-ii-dcl-safe-228x160.png' 228 160 $true
 Export-Art 'assets/ui/arcade-brand-v1/down-arrow-source.png' 'scene/assets/art/arcade-brand-v1/down-arrow.png' 256 256 $false
+Export-Art 'assets/ui/arcade-brand-v1/press-spacebar-source.png' 'scene/assets/art/arcade-brand-v1/press-spacebar.png' 1024 320 $false
 Export-Art 'assets/ui/decentra-fighter-ii-thumbnail-v1/decentra-fighter-ii-the-big-boss-fight.png' 'review/arcade-brand-v1/submission/cover.png' 630 500 $true

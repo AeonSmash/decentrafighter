@@ -9,6 +9,7 @@ import {fightTexturePaths} from '../../src/fight-textures'
 import {spriteTextureReady,retrySpriteTextures} from './sprite-textures'
 import {warmFighterSprites,fightSpriteReadiness} from './sprite-preload'
 import {spritePlane} from '../../src/sprite-plane'
+import {nativePlaneUvs} from '../../src/native-plane-uv'
 import {ChronoLive} from '../../src/chrono-live'
 import {RiseLive,type RiseSprite} from '../../src/ontherise-live'
 import {FightMusicPlayer} from './fight-music'
@@ -21,7 +22,7 @@ import {grappleLayers} from '../../src/grapple-layers'
 import {throwTransform} from '../../src/paired-throw-art'
 import {engine,Transform,Name,AudioSource,MeshRenderer,Material,MaterialTransparencyMode,inputSystem,InputAction,PointerEventType,PointerLock,VisibilityComponent,TextureFilterMode,type Entity} from '@dcl/sdk/ecs'
 import {Vector3,Quaternion,Color3,Color4} from '@dcl/sdk/math'
-import {duelEnemyVisible,createThroneDuel,advanceThroneRunClock,stepThroneDuel,pauseThroneDuel,duelHero,duelRigger,type ThroneDuel} from '../../src/throne-duel'
+import {duelEnemyVisible,createThroneDuel,advanceThroneRunClock,stepThroneDuel,duelHero,duelRigger,type ThroneDuel} from '../../src/throne-duel'
 import {duelScale,duelPosition} from '../../src/duel-presentation'
 import {PlayableArt,playerCell,playerSheet,type PlayableFighter} from '../../src/playable-fighter'
 import {FightClock} from '../../src/encounter'
@@ -114,12 +115,12 @@ export class ThroneFight {
    if(this.duel)clearPilotInputs(this.duel.combat)
   })
  }
- start(){if(!this.canStart())return;const retry=this.attempted||this.arrival.seconds()>=292;if(retry)this.arrival.reset();this.arrival.begin();const onboarding=this.arrival.seconds();this.attempted=true;this.stop();this.menuOpen=false;this.music.play();this.feedback=new DuelFeedback();this.openingFeedback=new OpeningFeedback();this.duel=createThroneDuel(retry,'run',onboarding,this.fighter);this.runStartedAt=Date.now();this.voices=Array.from({length:12},()=>this.entity('Local duel sound'));this.voice=0;this.selector=new PlayableArt();this.spriteSelector=new CurtainSpriteSelector();this.hero=this.entity('Playable '+this.fighter);this.heroParts=[this.hero,...Array.from({length:5},()=>this.entity('Player sprite layer'))];this.model=this.entity('Active enemy 2D sprite');this.companion=this.entity('Ganana partner sprite');this.rise=new RiseLive();this.chrono=new ChronoLive();this.empress=new EmpressLive();this.effects=Array.from({length:32},()=>this.entity('Duel contact / projectile'));retrySpriteTextures(fightTexturePaths(this.fighter));this.loadingArt=true;this.input.start();if(!isMobile())PointerLock.createOrReplace(engine.CameraEntity,{isPointerLocked:true})}
+ start(){if(!this.canStart())return;const retry=this.attempted||this.arrival.seconds()>=292;if(retry)this.arrival.reset();this.arrival.begin();const onboarding=this.arrival.seconds();this.attempted=true;this.stop();this.menuOpen=false;this.music.playRandom();this.feedback=new DuelFeedback();this.openingFeedback=new OpeningFeedback();this.duel=createThroneDuel(retry,'run',onboarding,this.fighter,true);this.runStartedAt=Date.now();this.voices=Array.from({length:12},()=>this.entity('Local duel sound'));this.voice=0;this.selector=new PlayableArt();this.spriteSelector=new CurtainSpriteSelector();this.hero=this.entity('Playable '+this.fighter);this.heroParts=[this.hero,...Array.from({length:5},()=>this.entity('Player sprite layer'))];this.model=this.entity('Active enemy 2D sprite');this.companion=this.entity('Ganana partner sprite');this.rise=new RiseLive();this.chrono=new ChronoLive();this.empress=new EmpressLive();this.effects=Array.from({length:32},()=>this.entity('Duel contact / projectile'));retrySpriteTextures(fightTexturePaths(this.fighter));this.loadingArt=true;this.queueCheer(this.fighter);this.input.start();if(!isMobile())PointerLock.createOrReplace(engine.CameraEntity,{isPointerLocked:true})}
  stop(){this.silence();this.menuOpen=false;this.music.stop();this.surfaces.clear();this.uploads.clear();for(const e of this.entities)engine.removeEntity(e);this.entities=[];this.voices=[];this.effects=[];this.hero=null;this.heroParts=[];this.model=null;this.companion=null;this.duel=null;this.loadingArt=false;this.preparedFrames=0;this.artStatus='';this.clock.reset();this.sheet='';this.key='';this.enemySheet='';this.enemyKey='';this.input.stop()}
  toggleSound(){this.muted=!this.muted;if(this.muted)this.silence()}
  private silence(){this.cheers.cancel();if(this.cheerVoice!==null)AudioSource.stopSound(this.cheerVoice,true);if(this.selectionVoice!==null)AudioSource.stopSound(this.selectionVoice,true);for(const e of this.voices)AudioSource.stopSound(e,true)}
  private play(cues:SoundCue[]){this.onShowSound(cues);if(this.muted)return;for(const cue of cues){const e=this.voices[this.voice++%this.voices.length];AudioSource.createOrReplace(e,{audioClipUrl:`assets/audio/duel/${duelAudioFile(cue.file??cue.name)}`,global:true,volume:cue.volume*.7,loop:false});AudioSource.playSound(e,`assets/audio/duel/${duelAudioFile(cue.file??cue.name)}`,true)}}
- pause(){if(!this.duel)return;this.silence();pauseThroneDuel(this.duel,!this.duel.paused);this.clock.reset();this.input.reset()}
+
  private renderRise(entity:Entity,p:RiseSprite,c:BlockoutSettings){
   p=detailSprite(p)
   entity=this.surface(entity,p.path,p.pixelScale?'smooth':'painted')
@@ -130,7 +131,8 @@ export class ThroneFight {
  }
  private entity(name:string){const e=engine.addEntity();this.entities.push(e);Transform.create(e);Name.create(e,{value:name});return e}
  update(dt:number){
-  if(this.menuOpen&&!this.muted){
+  if(this.menuOpen)fightSpriteReadiness(this.fighter)
+  if((this.menuOpen||this.duel)&&!this.muted){
    const cheer=this.cheers.take(Date.now())
    if(cheer){
     if(this.cheerVoice===null){this.cheerVoice=engine.addEntity();Transform.create(this.cheerVoice);Name.create(this.cheerVoice,{value:'Local fighter selection cheer'})}
@@ -189,15 +191,14 @@ export class ThroneFight {
   const fx=duelEffects(d).map(detailEffect)
   this.effects.forEach((e,i)=>{const extra=ev?.extras[i];if(extra){VisibilityComponent.createOrReplace(e,{visible:true});this.renderRise(e,extra,c);return}const effect=fx[i-(ev?.extras.length??0)];VisibilityComponent.createOrReplace(e,{visible:!!effect});if(!effect)return;e=this.surface(e,effect.cell?(effect.path??'ember-dwarf-v1/'+effect.cell.sheet):effect.tile!==undefined?'effects/fire-v3.png':'',effect.cell||effect.tile!==undefined?'effect':'box');const p=duelPosition(c,effect.x,effect.y),t=Transform.getMutable(e);t.position=v(p[0],p[1],p[2]-4-i*.001);t.scale=v(effect.w*scale,effect.h*scale,1);t.rotation=Quaternion.fromEulerDegrees(0,0,effect.angle*180/Math.PI)
    if(effect.cell){
-    const c=effect.cell,top=1-c.y/1024,bottom=top-c.h/1024;let l=c.x/1024,r=(c.x+c.w)/1024;if(effect.flip)[l,r]=[r,l]
-    if(this.uploads.changed(e,'mesh',`${effect.path??c.sheet}:${c.x}:${c.y}:${c.w}:${c.h}:${effect.flip}`))MeshRenderer.setPlane(e,[r,bottom,r,top,l,top,l,bottom,r,top,r,bottom,l,bottom,l,top])
+    const c=effect.cell,top=1-c.y/1024,bottom=top-c.h/1024,l=c.x/1024,r=(c.x+c.w)/1024
+    if(this.uploads.changed(e,'mesh',`${effect.path??c.sheet}:${c.x}:${c.y}:${c.w}:${c.h}:${effect.flip}`))MeshRenderer.setPlane(e,nativePlaneUvs(l,bottom,r,top,!!effect.flip))
     const texture=Material.Texture.Common({src:'assets/art/'+(effect.path??'ember-dwarf-v1/'+c.sheet),filterMode:effect.path?.startsWith('roster-detail-v1/')?TextureFilterMode.TFM_BILINEAR:TextureFilterMode.TFM_POINT})
     if(this.uploads.changed(e,'material',`${effect.path??c.sheet}:${effect.color}:${effect.opacity??1}`))setEffectMaterial(e,texture,effect.color,effect.opacity??1)
    }else if(effect.tile!==undefined){
-    let l=effect.tile%4/4,r=l+.25
-    if(effect.flip)[l,r]=[r,l]
+    const l=effect.tile%4/4,r=l+.25
     const top=1-Math.floor(effect.tile/4)/4,bottom=top-.25
-    if(this.uploads.changed(e,'mesh','tile:'+effect.tile+':'+effect.flip))MeshRenderer.setPlane(e,[r,bottom,r,top,l,top,l,bottom,r,top,r,bottom,l,bottom,l,top])
+    if(this.uploads.changed(e,'mesh','tile:'+effect.tile+':'+effect.flip))MeshRenderer.setPlane(e,nativePlaneUvs(l,bottom,r,top,!!effect.flip))
     const texture=Material.Texture.Common({src:'assets/art/effects/fire-v3.png',filterMode:TextureFilterMode.TFM_BILINEAR})
     if(this.uploads.changed(e,'material',`tile:${effect.color}:${effect.opacity??1}`))setEffectMaterial(e,texture,effect.color,effect.opacity??1)
    }else{if(this.uploads.changed(e,'mesh','box'))MeshRenderer.setBox(e);if(this.uploads.changed(e,'material',`box:${effect.color}:${effect.opacity??1}`))setEffectMaterial(e,undefined,effect.color,effect.opacity??1)}
