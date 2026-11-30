@@ -1,3 +1,4 @@
+import {BrowserSpriteAssets} from './browser-sprite-assets'
 import {detailSprite,detailEffect} from './roster-detail'
 import {fightTexturePaths} from './fight-textures'
 import {FIGHTER_KEYS} from './fighter-controls'
@@ -37,7 +38,10 @@ import {CurtainSprite} from './cast-sprite-browser'
 import type {BlockoutSettings} from './blockout'
 
 export class BrowserThroneFight {
- private fireTexture=new THREE.TextureLoader().load('/art/effects/fire-v3.png')
+ private assets=new BrowserSpriteAssets()
+ private foundationReady=false
+ private loadError=''
+ private fireTexture=new THREE.Texture()
  private uploads=new RenderCache<number>()
  onShowSound:(cues:SoundCue[])=>void=()=>{}
  canStart:()=>boolean=()=>true
@@ -51,8 +55,7 @@ export class BrowserThroneFight {
  readonly music=new BrowserFightMusic()
  private menu:FighterSelectMenu
  private loadRevision=0
- private dwarfLoading:Promise<void>|null=null
- private empressLoading:Promise<void>|null=null;private chronoLoading:Promise<void>|null=null;private empress=new EmpressLive();private chrono=new ChronoLive();private riseLoading:Promise<void>|null=null;private rise=new RiseLive();private companion:THREE.Mesh
+ private empress=new EmpressLive();private chrono=new ChronoLive();private rise=new RiseLive();private companion:THREE.Mesh
  private readyToStart=false
  private runStartedAt=0
  private arrival=new ArrivalClock();private attempted=false
@@ -68,6 +71,7 @@ export class BrowserThroneFight {
  private ending:HTMLDivElement
  private escapeCue:ReturnType<typeof createGrappleCue>
  constructor(scene:THREE.Scene,private viewport:HTMLElement,private textures:Map<string,THREE.Texture>,private config:()=>BlockoutSettings,private enter:()=>void){
+  this.textures=this.assets.textures
   this.audio.onPlay=cues=>this.onShowSound(cues)
   void this.audio.preload()
   this.fireTexture.colorSpace=THREE.SRGBColorSpace;this.fireTexture.generateMipmaps=false;this.fireTexture.minFilter=THREE.LinearFilter;this.fireTexture.magFilter=THREE.LinearFilter
@@ -75,7 +79,7 @@ export class BrowserThroneFight {
   this.companion=new THREE.Mesh(new THREE.PlaneGeometry(1,1),mat.clone());this.companion.visible=false;this.group.add(this.companion)
   this.hero=new THREE.Mesh(new THREE.PlaneGeometry(1,1),mat);this.heroParts=[this.hero,...Array.from({length:5},()=>new THREE.Mesh(new THREE.PlaneGeometry(1,1),mat.clone()))];this.group.add(...this.heroParts)
   this.parts=riggerPose(createThroneDuel()).map(p=>{const mesh=new THREE.Mesh(unit,new THREE.MeshStandardMaterial({color:p.color,roughness:.8,emissive:p.color,emissiveIntensity:.25}));this.group.add(mesh);return mesh})
-  this.model=new CurtainSprite(this.group)
+  this.model=new CurtainSprite(this.group,this.assets)
   this.fx=Array.from({length:32},()=>{const mesh=new THREE.Mesh(new THREE.PlaneGeometry(1,1),new THREE.MeshBasicMaterial({color:'#ffd480',transparent:true,depthWrite:false,side:THREE.DoubleSide}));this.group.add(mesh);return mesh})
   scene.add(this.group);this.group.visible=false;viewport.tabIndex=0;viewport.setAttribute('aria-label','Throne fight controls')
   this.opening=document.createElement('div');this.opening.id='fight-opening';this.opening.setAttribute('role','status');this.opening.hidden=true
@@ -92,7 +96,7 @@ export class BrowserThroneFight {
   this.controls=new PilotControls(viewport,()=>this.pause(),()=>this.start(),undefined,FIGHTER_KEYS)
   const moveGuide=this.panel.querySelector<HTMLDetailsElement>('#full-move-guide')!
   moveGuide.addEventListener('toggle',()=>{if(!moveGuide.open&&this.duel){this.controls.clear();this.viewport.focus({preventScroll:true})}})
-  document.querySelector<HTMLButtonElement>('#start-throne-fight')!.onclick=()=>this.start()
+  document.querySelector<HTMLButtonElement>('#start-throne-fight')!.onclick=()=>{if(this.readyToStart)this.start();else if(this.foundationReady)void this.loadFighter()}
   this.panel.querySelector<HTMLButtonElement>('#pause-throne-fight')!.onclick=()=>this.pause()
   this.panel.querySelector<HTMLButtonElement>('#leave-throne-fight')!.onclick=()=>this.stop()
   this.panel.querySelector<HTMLButtonElement>('#sound-throne-fight')!.onclick=()=>{this.audio.toggle();this.viewport.focus()}
@@ -113,47 +117,32 @@ export class BrowserThroneFight {
  get muted(){return this.audio.muted}
  get selecting(){return !this.menu.root.hidden}
  toggleSound(){this.audio.toggle()}
- async ready(){await this.audio.preload();await this.loadFighter();this.arrival.begin()}
+ async ready(){this.foundationReady=true;await this.loadFighter();this.arrival.begin()}
+ loadingSnapshot(){return {...this.assets.snapshot(),foundationReady:this.foundationReady,ready:this.readyToStart,fighter:this.fighter,error:this.loadError,readyPaths:[...this.textures.keys()]}}
  private async loadFighter(){
-  const revision=++this.loadRevision;const b=document.querySelector<HTMLButtonElement>('#start-throne-fight')!;this.readyToStart=false;b.disabled=true;b.textContent='Loading fighter…'
+  if(!this.foundationReady)return
+  const fighter=this.fighter,revision=++this.loadRevision,b=document.querySelector<HTMLButtonElement>('#start-throne-fight')!
+  this.readyToStart=false;this.loadError='';b.disabled=true;b.textContent='Loading fighters…'
   try{
-   await Promise.all(fightTexturePaths(this.fighter).filter(p=>p.includes('/roster-detail-v1/')).map(async src=>{const path=src.replace('assets/art/','');if(this.textures.has(path))return;const t=await new THREE.TextureLoader().loadAsync('/art/'+path);t.colorSpace=THREE.SRGBColorSpace;t.magFilter=t.minFilter=THREE.LinearFilter;t.generateMipmaps=false;this.textures.set(path,t)}))
-   if(this.fighter==='ember-dwarf'){
-    this.dwarfLoading??=Promise.all(Array.from({length:dwarfArt.counts.atlases},async(_,i)=>{const name=`ember-dwarf-${i}.png`,t=await new THREE.TextureLoader().loadAsync(`/art/ember-dwarf-v1/${name}`);t.colorSpace=THREE.SRGBColorSpace;t.magFilter=THREE.NearestFilter;t.minFilter=THREE.NearestFilter;t.generateMipmaps=false;this.textures.set(`ember-dwarf-v1/${name}`,t)})).then(()=>{})
-    await this.dwarfLoading
-   }
-   if(this.fighter==='empress-trash'){this.empressLoading??=Promise.all(Object.keys(empressSheets).map(async path=>{const t=await new THREE.TextureLoader().loadAsync('/art/'+path);t.colorSpace=THREE.SRGBColorSpace;t.magFilter=THREE.LinearFilter;t.minFilter=THREE.LinearFilter;t.generateMipmaps=false;this.textures.set(path,t)})).then(()=>{});await this.empressLoading}
-   if(this.fighter==='chrono-t'){
-    this.chronoLoading??=Promise.all(Object.keys(chronoSheets).map(async path=>{const t=await new THREE.TextureLoader().loadAsync('/art/'+path);t.colorSpace=THREE.SRGBColorSpace;t.magFilter=THREE.LinearFilter;t.minFilter=THREE.LinearFilter;t.generateMipmaps=false;this.textures.set(path,t)})).then(()=>{});await this.chronoLoading
-   }
-   if(this.fighter==='ontherise'){
-    this.riseLoading??=Promise.all(Object.keys(riseSheets).map(async path=>{const t=await new THREE.TextureLoader().loadAsync('/art/'+path);t.colorSpace=THREE.SRGBColorSpace;t.magFilter=THREE.NearestFilter;t.minFilter=THREE.NearestFilter;t.generateMipmaps=false;this.textures.set(path,t)})).then(()=>{})
-    await this.riseLoading
-   }
+   await Promise.all([this.assets.load(fightTexturePaths(fighter).map(p=>p.replace('assets/art/',''))),this.model.prepare()])
    if(revision!==this.loadRevision)return
-   this.panel.querySelector<HTMLElement>('#welcome-guide')!.innerHTML=`<h2>${fighterName(this.fighter)} · Free the theatre</h2><p>${ARRIVAL_STEPS}</p><p>${ARRIVAL_BUDGET}</p>${quickGuide(false,this.fighter).map(line=>`<p>${line}</p>`).join('')}`
+   this.fireTexture=this.textures.get('effects/fire-v3.png')!
+   this.panel.querySelector<HTMLElement>('#welcome-guide')!.innerHTML=`<h2>${fighterName(fighter)} · Free the theatre</h2><p>${ARRIVAL_STEPS}</p><p>${ARRIVAL_BUDGET}</p>${quickGuide(false,fighter).map(line=>`<p>${line}</p>`).join('')}`
    this.readyToStart=true;b.disabled=false;b.textContent='Start first fight'
-  }catch(error){if(revision!==this.loadRevision)return;this.empressLoading=null;this.chronoLoading=null;this.riseLoading=null;this.dwarfLoading=null;b.textContent='Fighter load failed — reselect to retry';console.error(error)}
+  }catch(error){if(revision!==this.loadRevision)return;this.loadError=String(error);b.disabled=false;b.textContent='Retry loading artwork'}
  }
 
  private lockControls(lock:boolean){document.querySelectorAll<HTMLInputElement|HTMLButtonElement|HTMLSelectElement>('aside input,aside select,aside button,[data-view]').forEach(el=>{if(!this.panel.contains(el))el.disabled=lock||el.dataset.fixedTheater==='true'})}
  start(){if(!this.readyToStart||!this.canStart())return;document.body.classList.add('throne-combat');document.querySelector('aside')!.scrollTop=0;this.menu.hide();this.panel.prepend(document.querySelector<HTMLButtonElement>('#start-throne-fight')!);document.querySelector('#open-fighter-select')!.setAttribute('hidden','');void this.music.play();this.panel.querySelector<HTMLSelectElement>('#fighter-select')!.disabled=true;const retry=this.attempted||this.arrival.seconds()>=292;if(retry)this.arrival.reset();this.arrival.begin();const onboarding=this.arrival.seconds();this.attempted=true;this.audio.stop();this.feedback=new DuelFeedback();this.openingFeedback=new OpeningFeedback();this.duel=createThroneDuel(retry,'run',onboarding,this.fighter);this.runStartedAt=Date.now();void this.audio.unlock();this.selector=new PlayableArt();this.rise=new RiseLive();this.chrono=new ChronoLive();this.empress=new EmpressLive();this.clock.reset();this.controls.clear();this.key='';this.group.visible=true;this.updateMoveGuide();this.panel.querySelector<HTMLElement>('#welcome-guide')!.hidden=true;this.enter();this.viewport.focus();this.lockControls(true);this.panel.querySelector<HTMLElement>('#throne-duel-hud')!.hidden=false;document.querySelector<HTMLButtonElement>('#start-throne-fight')!.textContent='Retry fight · R'}
  stop(){this.onStop();document.body.classList.remove('throne-combat');this.chainHud(null);this.panel.querySelector<HTMLSelectElement>('#fighter-select')!.disabled=false;this.ending.hidden=true;this.escapeCue(null);this.opening.hidden=true;this.audio.stop();this.duel=null;this.group.visible=false;this.panel.querySelector<HTMLElement>('#welcome-guide')!.hidden=true;this.menu.show(document.querySelector<HTMLButtonElement>('#start-throne-fight')!);document.querySelector('#open-fighter-select')!.removeAttribute('hidden');this.music.stop();this.clock.reset();this.controls.clear();this.lockControls(false);this.panel.querySelector<HTMLElement>('#throne-duel-hud')!.hidden=true;document.querySelector<HTMLButtonElement>('#start-throne-fight')!.textContent='Start first fight'}
- private effectTextures=new Map<string,THREE.Texture>()
- private effectTexture(sheet:string,path=`ember-dwarf-v1/${sheet}`){
-  let t=this.effectTextures.get(path)
-  if(!t){t=this.textures.get(path)!.clone();t.repeat.set(1,1);t.offset.set(0,0);t.needsUpdate=true;this.effectTextures.set(path,t)}
-  return t
- }
- private riseTextures=new Map<string,THREE.Texture>()
+ private effectTexture(sheet:string,path=`ember-dwarf-v1/${sheet}`){return this.textures.get(path)!}
  private renderRise(mesh:THREE.Mesh,p:RiseSprite,c:BlockoutSettings){
   p=detailSprite(p)
-  // Independent sampler per plane: Ganana can share an atlas with OTR safely.
-  const key=mesh.id+':'+p.path;let t=this.riseTextures.get(key)
-  if(!t){t=this.textures.get(p.path)!.clone();t.needsUpdate=true;this.riseTextures.set(key,t)}
-  const f=p.cell;t.repeat.set(p.facing*f.w/p.width,f.h/p.height);t.offset.set((f.x+(p.facing<0?f.w:0))/p.width,1-(f.y+f.h)/p.height)
-  const mat=mesh.material as THREE.MeshBasicMaterial;mat.color.set('#ffffff');mat.opacity=p.opacity??1;if(mat.map!==t){mat.map=t;mat.needsUpdate=true}
-  const uv=mesh.geometry.getAttribute('uv');uv.setXY(0,0,1);uv.setXY(1,1,1);uv.setXY(2,0,0);uv.setXY(3,1,0);uv.needsUpdate=true
+  const t=this.textures.get(p.path),f=p.cell,mat=mesh.material as THREE.MeshBasicMaterial
+  if(!textureReady(t)){mesh.visible=false;return}
+  mat.color.set('#ffffff');mat.opacity=p.opacity??1;if(mat.map!==t){mat.map=t!;mat.needsUpdate=true}
+  const l=(f.x+(p.facing<0?f.w:0))/p.width,r=(f.x+(p.facing>0?f.w:0))/p.width,top=1-f.y/p.height,bottom=top-f.h/p.height
+  const uv=mesh.geometry.getAttribute('uv');uv.setXY(0,l,top);uv.setXY(1,r,top);uv.setXY(2,l,bottom);uv.setXY(3,r,bottom);uv.needsUpdate=true
   const plane=spritePlane(p);mesh.position.set(...duelPosition(c,plane.x,plane.y));mesh.position.z+=p.depth;mesh.scale.set(plane.w*duelScale(c),plane.h*duelScale(c),1);mesh.rotation.z=p.angle
  }
  private tendaiGuide=''

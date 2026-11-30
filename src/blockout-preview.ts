@@ -1,4 +1,5 @@
 import {detailSprite,detailTexturePaths} from './roster-detail'
+import {tendaiIdleOffset} from './tendai-idle-registration'
 import {spritePlane} from './sprite-plane'
 import {installBrowserShow} from './theater-show-browser'
 import * as THREE from 'three'
@@ -41,9 +42,12 @@ function material(color:string,emission=0){const key=color+emission;let m=materi
 const heroMaterial=new THREE.MeshBasicMaterial({transparent:true,alphaTest:.25,side:THREE.DoubleSide,toneMapped:false})
 const hero=new THREE.Mesh(new THREE.PlaneGeometry(1,1),heroMaterial);hero.visible=false;scene.add(hero)
 let relief:THREE.Group|undefined,mixer:THREE.AnimationMixer|undefined
-new GLTFLoader().load('/models/tendai-idle-relief.glb',g=>{
+let reliefLoading=false
+function loadRelief(){if(reliefLoading||relief)return;reliefLoading=true;new GLTFLoader().load('/models/tendai-idle-relief.glb',g=>{
  relief=g.scene;relief.visible=false;scene.add(relief);mixer=new THREE.AnimationMixer(relief);mixer.clipAction(g.animations[0]).play()
-},undefined,error=>{$('error').textContent='Extruded idle failed to load; showing the flat sprite.';console.error(error)})
+},undefined,error=>{$('error').textContent='Extruded idle failed to load; showing the flat sprite.';console.error(error);reliefLoading=false})}
+$('extruded').parentElement!.hidden=!scaleStudy;$('idle-angle').parentElement!.hidden=!scaleStudy
+$('extruded').onchange=()=>{if(scaleStudy&&$<HTMLInputElement>('extruded').checked)loadRelief()}
 const textures=new Map<string,THREE.Texture>()
 let cancelTransit=()=>{}
 const fight=new BrowserThroneFight(scene,$('viewport'),textures,()=>config,()=>{cancelTransit();view='throne';poseCamera()})
@@ -82,7 +86,7 @@ $('reset').onclick=()=>{config={...DEFAULT_BLOCKOUT};rebuild()}
 $('export').onclick=()=>{const url=URL.createObjectURL(new Blob([JSON.stringify(config,null,2)+'\n'],{type:'application/json'})),a=document.createElement('a');a.href=url;a.download='blockout-settings.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
 const loader=new THREE.TextureLoader()
 const clips=Object.keys(art.animations) as (keyof typeof art.animations)[]
-Promise.all(detailTexturePaths([...new Set(clips.flatMap(k=>art.animations[k].frames.map(f=>f.sheet)))]).map(async name=>{const t=await loader.loadAsync('/art/'+(name.startsWith('roster-detail-v1/')?'':'scene/')+name);t.colorSpace=THREE.SRGBColorSpace;t.magFilter=THREE.LinearFilter;t.minFilter=THREE.LinearFilter;t.generateMipmaps=false;textures.set(name,t)})).then(async()=>{if(!scaleStudy)await loadTheater();ready=true;fight.ready()}).catch(error=>{$('error').textContent='Fight or theater assets failed to load. Reload to retry.';console.error(error)})
+Promise.all((scaleStudy?detailTexturePaths([...new Set(clips.flatMap(k=>art.animations[k].frames.map(f=>f.sheet)))]):[]).map(async name=>{const t=await loader.loadAsync('/art/'+(name.startsWith('roster-detail-v1/')?'':'scene/')+name);t.colorSpace=THREE.SRGBColorSpace;t.magFilter=THREE.LinearFilter;t.minFilter=THREE.LinearFilter;t.generateMipmaps=false;textures.set(name,t)})).then(async()=>{if(!scaleStudy)await loadTheater();await fight.ready();ready=true}).catch(error=>{$('error').textContent='Fight or theater assets failed to load. Reload to retry.';console.error(error)})
 rebuild()
 const resize=new ResizeObserver(()=>{const el=$('viewport');renderer.setSize(el.clientWidth,el.clientHeight);camera.aspect=el.clientWidth/el.clientHeight;camera.updateProjectionMatrix()});resize.observe($('viewport'))
 let previous=performance.now()
@@ -106,7 +110,7 @@ function render(now:number){const dt=Math.min((now-previous)/1000,.1);elapsed+=d
  if(ready&&!stageDuel&&!show){const anim=art.animations[clip as typeof clips[number]],total=anim.frames.reduce((sum,f)=>sum+f.durationMs,0),cycle=anim.loop?total:total+600;let ms=elapsed*1000%cycle,i=0;while(i<anim.frames.length-1&&ms>=anim.frames[i].durationMs){ms-=anim.frames[i].durationMs;i++}
   const old=anim.frames[i],key=clip+':'+i,p=detailSprite({path:old.sheet,cell:old,x:0,y:0,facing:1,rootY:168,angle:0,depth:0,width:1024,height:1024}),f=p.cell
   if(frameKey!==key){const t=textures.get(p.path)!;t.repeat.set(f.w/1024,f.h/1024);t.offset.set(f.x/1024,1-(f.y+f.h)/1024);heroMaterial.map=t;heroMaterial.needsUpdate=true;frameKey=key}
-  const [x,y,z]=stagePosition(config),scale=config.fighterHeight/112,offset=art.review.clips[clip as keyof typeof art.review.clips]?.frameOffsets?.[i]??{x:0,y:0},plane=spritePlane(p)
+  const [x,y,z]=stagePosition(config),scale=config.fighterHeight/112,offset=clip==='idle'?tendaiIdleOffset(i):art.review.clips[clip as keyof typeof art.review.clips]?.frameOffsets?.[i]??{x:0,y:0},plane=spritePlane(p)
   hero.position.set(x-config.stageWidth*.13+(offset.x+plane.x)*scale,y+(plane.y-offset.y)*scale,z-.5);hero.scale.set(plane.w*scale,plane.h*scale,1)
   const showRelief=!!relief&&clip==='idle'&&$<HTMLInputElement>('extruded').checked
   hero.visible=!showRelief
@@ -116,4 +120,4 @@ function render(now:number){const dt=Math.min((now-previous)/1000,.1);elapsed+=d
  renderer.render(scene,camera);requestAnimationFrame(render)
 }
 requestAnimationFrame(render)
-Object.assign(window,{blockoutSnapshot:()=>({show:show?.snapshot(),lanterns:lanternRig?.snapshot(),discoveries:discoveries?.snapshot(),theaterCues:[...theaterCues.events],transit:transit?.snapshot(),ready,theaterReady,finishedTheater:!scaleStudy,architectureSurfaces:scaleStudy?world.children.length:theater.staticSurfaces+theater.dynamicSurfaces,textureImages:renderer.info.memory.textures,view,passageOpen,music:fight.music.snapshot(),duel:fight.snapshot(),config:{...config},camera:camera.position.toArray(),stage:stagePosition(config),reveal:bossRevealProgress(fight.duel),enemyVisible:fight.duel?duelEnemyVisible(fight.duel):false,curtainY:world.children.find(n=>n.name==='Opaque rear curtain')?.position.y,objects:world.children.length,renderCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles,clip,fov:camera.fov,heroVisible:hero.visible,extrudedReady:!!relief,extrudedVisible:relief?.visible??false,extrudedAngle:relief?.rotation.y??0,activeReliefFrames:relief?.children.filter(n=>n.scale.x>.5).map(n=>n.name)??[]})})
+Object.assign(window,{blockoutSnapshot:()=>({show:show?.snapshot(),lanterns:lanternRig?.snapshot(),discoveries:discoveries?.snapshot(),theaterCues:[...theaterCues.events],transit:transit?.snapshot(),ready,theaterReady,loading:fight.loadingSnapshot(),finishedTheater:!scaleStudy,architectureSurfaces:scaleStudy?world.children.length:theater.staticSurfaces+theater.dynamicSurfaces,textureImages:renderer.info.memory.textures,view,passageOpen,music:fight.music.snapshot(),duel:fight.snapshot(),config:{...config},camera:camera.position.toArray(),stage:stagePosition(config),reveal:bossRevealProgress(fight.duel),enemyVisible:fight.duel?duelEnemyVisible(fight.duel):false,curtainY:world.children.find(n=>n.name==='Opaque rear curtain')?.position.y,objects:world.children.length,renderCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles,clip,fov:camera.fov,heroVisible:hero.visible,extrudedReady:!!relief,extrudedVisible:relief?.visible??false,extrudedAngle:relief?.rotation.y??0,activeReliefFrames:relief?.children.filter(n=>n.scale.x>.5).map(n=>n.name)??[]})})

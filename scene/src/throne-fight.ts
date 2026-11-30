@@ -62,6 +62,7 @@ export class ThroneFight {
  }
  private runStartedAt=0
  loadingArt=false
+ private preparedFrames=0
  artStatus=''
  readonly arrival=new ArrivalClock()
  private attempted=false
@@ -83,11 +84,13 @@ export class ThroneFight {
  private prepareSurfaces(){
   if(this.hero===null||this.model===null)return
   for(const src of fightTexturePaths(this.fighter)){
+   if(!spriteTextureReady(src,10))continue
    const path=src.replace(/^assets\/art\//,''),enemy=path.startsWith('marionette-sprites/')||/^roster-detail-v1\/(curtain|counterweight|marionette)-/.test(path),smooth=path.startsWith('roster-detail-v1/')||!enemy&&this.fighter==='chrono-t'
    const e=this.surfaces.prepare(enemy?this.model:this.hero,(smooth?'smooth':'painted')+':'+path)
    if(!MeshRenderer.has(e)){
     MeshRenderer.setPlane(e)
     setFighterMaterial(e,Material.Texture.Common({src,filterMode:smooth?TextureFilterMode.TFM_BILINEAR:TextureFilterMode.TFM_POINT}))
+    this.uploads.changed(e,'material',path+':1')
    }
   }
  }
@@ -107,8 +110,8 @@ export class ThroneFight {
    if(this.duel)clearPilotInputs(this.duel.combat)
   })
  }
- start(){if(!this.canStart())return;const retry=this.attempted||this.arrival.seconds()>=292;if(retry)this.arrival.reset();this.arrival.begin();const onboarding=this.arrival.seconds();this.attempted=true;this.stop();this.menuOpen=false;this.music.play();this.feedback=new DuelFeedback();this.openingFeedback=new OpeningFeedback();this.duel=createThroneDuel(retry,'run',onboarding,this.fighter);this.runStartedAt=Date.now();this.voices=Array.from({length:12},()=>this.entity('Local duel sound'));this.voice=0;this.selector=new PlayableArt();this.spriteSelector=new CurtainSpriteSelector();this.hero=this.entity('Playable '+this.fighter);this.heroParts=[this.hero,...Array.from({length:5},()=>this.entity('Player sprite layer'))];this.model=this.entity('Active enemy 2D sprite');this.companion=this.entity('Ganana partner sprite');this.rise=new RiseLive();this.chrono=new ChronoLive();this.empress=new EmpressLive();this.effects=Array.from({length:32},()=>this.entity('Duel contact / projectile'));retrySpriteTextures();this.loadingArt=true;this.input.start();PointerLock.createOrReplace(engine.CameraEntity,{isPointerLocked:true})}
- stop(){this.silence();this.menuOpen=false;this.music.stop();this.surfaces.clear();this.uploads.clear();for(const e of this.entities)engine.removeEntity(e);this.entities=[];this.voices=[];this.effects=[];this.hero=null;this.heroParts=[];this.model=null;this.companion=null;this.duel=null;this.loadingArt=false;this.artStatus='';this.clock.reset();this.sheet='';this.key='';this.enemySheet='';this.enemyKey='';this.input.stop()}
+ start(){if(!this.canStart())return;const retry=this.attempted||this.arrival.seconds()>=292;if(retry)this.arrival.reset();this.arrival.begin();const onboarding=this.arrival.seconds();this.attempted=true;this.stop();this.menuOpen=false;this.music.play();this.feedback=new DuelFeedback();this.openingFeedback=new OpeningFeedback();this.duel=createThroneDuel(retry,'run',onboarding,this.fighter);this.runStartedAt=Date.now();this.voices=Array.from({length:12},()=>this.entity('Local duel sound'));this.voice=0;this.selector=new PlayableArt();this.spriteSelector=new CurtainSpriteSelector();this.hero=this.entity('Playable '+this.fighter);this.heroParts=[this.hero,...Array.from({length:5},()=>this.entity('Player sprite layer'))];this.model=this.entity('Active enemy 2D sprite');this.companion=this.entity('Ganana partner sprite');this.rise=new RiseLive();this.chrono=new ChronoLive();this.empress=new EmpressLive();this.effects=Array.from({length:32},()=>this.entity('Duel contact / projectile'));retrySpriteTextures(fightTexturePaths(this.fighter));this.loadingArt=true;this.input.start();PointerLock.createOrReplace(engine.CameraEntity,{isPointerLocked:true})}
+ stop(){this.silence();this.menuOpen=false;this.music.stop();this.surfaces.clear();this.uploads.clear();for(const e of this.entities)engine.removeEntity(e);this.entities=[];this.voices=[];this.effects=[];this.hero=null;this.heroParts=[];this.model=null;this.companion=null;this.duel=null;this.loadingArt=false;this.preparedFrames=0;this.artStatus='';this.clock.reset();this.sheet='';this.key='';this.enemySheet='';this.enemyKey='';this.input.stop()}
  toggleSound(){this.muted=!this.muted;if(this.muted)this.silence()}
  private silence(){this.cheers.cancel();if(this.cheerVoice!==null)AudioSource.stopSound(this.cheerVoice,true);if(this.selectionVoice!==null)AudioSource.stopSound(this.selectionVoice,true);for(const e of this.voices)AudioSource.stopSound(e,true)}
  private play(cues:SoundCue[]){this.onShowSound(cues);if(this.muted)return;for(const cue of cues){const e=this.voices[this.voice++%this.voices.length];AudioSource.createOrReplace(e,{audioClipUrl:`assets/audio/duel/${duelAudioFile(cue.file??cue.name)}`,global:true,volume:cue.volume*.7,loop:false});AudioSource.playSound(e,`assets/audio/duel/${duelAudioFile(cue.file??cue.name)}`,true)}}
@@ -139,7 +142,8 @@ export class ThroneFight {
    const art=fightSpriteReadiness(this.fighter)
    this.artStatus=art.failed.length?'Fighter artwork could not load. Retry or choose another fighter.':`Preparing fighters… ${art.ready} / ${art.total}`
    this.runStartedAt=Date.now()
-   if(art.ready===art.total){this.loadingArt=false;this.artStatus=''}
+   this.preparedFrames=art.ready===art.total?this.preparedFrames+1:0
+   if(this.preparedFrames>=3){this.loadingArt=false;this.artStatus='';this.preparedFrames=0}
   }
   if(!this.loadingArt&&advanceThroneRunClock(d,(Date.now()-this.runStartedAt)/1000)){this.input.countdownSample();this.clock.reset()}
   if(!this.loadingArt)this.play(this.openingFeedback.update(d,!this.muted))
@@ -155,6 +159,7 @@ export class ThroneFight {
   const c=this.config(),scale=duelScale(c),f=duelHero(d),rv=this.rise.sample(d),cv=this.chrono.sample(d),ev=this.empress.sample(d),sel=rv||cv||ev?undefined:this.selector.sample(f,d.combat.frame,d.combat.hitStop>0)
   this.surfaces.begin()
   if(this.loadingArt||d.phase==='countdown')this.prepareSurfaces()
+  if(this.loadingArt){this.surfaces.end();return}
   if(this.companion!==null)VisibilityComponent.createOrReplace(this.companion,{visible:!!rv})
   if(ev){this.heroParts.forEach((entity,i)=>VisibilityComponent.createOrReplace(entity,{visible:i===0}));this.renderRise(this.hero,ev.hero,c)}
   if(cv){this.heroParts.forEach((entity,i)=>VisibilityComponent.createOrReplace(entity,{visible:i===0}));this.renderRise(this.hero,cv.hero,c)}

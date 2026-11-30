@@ -67,3 +67,13 @@ test('prepared surfaces stay hidden while the native material attaches, retainin
  pool.begin();pool.get(0,'kick');pool.end();assert.deepEqual(visible,new Set([first]))
  pool.begin();pool.get(0,'kick');pool.end();assert.deepEqual(visible,new Set([next]))
 })
+
+test('material preparation starts after texture readiness, not when a stalled request was created',()=>{
+ let serial=0;const visible=new Set<number>()
+ const pool=new SpriteBindings(()=>++serial,e=>visible.delete(e),e=>visible.delete(e),8,e=>visible.add(e),2)
+ pool.begin();const first=pool.prepare(0,'idle');pool.end()
+ for(let n=0;n<2;n++){pool.begin();pool.get(0,'idle');pool.end()}
+ for(let n=0;n<120;n++){pool.begin();pool.get(0,'kick',false);pool.end();assert.deepEqual(visible,new Set([first]))}
+ for(let n=0;n<2;n++){pool.begin();pool.get(0,'kick',true);pool.end();assert.deepEqual(visible,new Set([first]))}
+ pool.begin();const kick=pool.get(0,'kick',true);pool.end();assert.deepEqual(visible,new Set([kick]))
+})

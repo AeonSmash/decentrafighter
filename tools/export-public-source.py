@@ -114,7 +114,7 @@ Chrono T and Empress Trash, used with permission for this game. Original charact
 story and setting retain their respective rights. See THIRD_PARTY_NOTICES.md.
 
 AI tools assisted code, artwork and audio production, including OpenAI/Codex,
-ChatGPT image generation, PixelLab and ElevenLabs. Human direction, supplied avatar
+ChatGPT image generation, PixelLab, ElevenLabs and existing Suno music masters. Human direction, supplied avatar
 references, selection, alignment, gameplay integration and review shaped the release.
 AI assistance does not imply exclusive rights over unprotectable material or waive
 third-party rights. Original creative content is not offered under the MIT license.

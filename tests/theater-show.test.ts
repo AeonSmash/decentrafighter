@@ -11,6 +11,14 @@ function room(){let now=1795912789310;const clients:TheaterShow[]=[];const mail:
  const tick=(ms=100)=>{for(let t=0;t<ms;t+=100){now+=100;for(const c of clients)c.tick(now);for(const m of mail.splice(0))for(const c of clients)if(c.self.id!==m.from)c.receive(m.raw,now)}}
  return {add,tick,clients,get now(){return now}}
 }
+test('unoccupied stage rotates through all five fighters and wraps cleanly',()=>{
+ const show=new TheaterShow('viewer','Viewer',()=>{},0)
+ for(let round=0;round<2;round++)for(let i=0;i<SELECT_FIGHTERS.length;i++){
+  const now=(round*SELECT_FIGHTERS.length+i)*8000
+  assert.equal(show.status(now).fighter,SELECT_FIGHTERS[i])
+  assert.equal(show.status(now+7999).fighter,SELECT_FIGHTERS[i])
+ }
+})
 test('simultaneous seat requests converge on one owner and stable queue order',()=>{
  const r=room(),b=r.add('b'),a=r.add('a'),c=r.add('c');b.request(r.now);a.request(r.now);c.request(r.now+1);r.tick(2500)
  for(const p of r.clients){assert.equal(p.status(r.now).owner,'a');assert.deepEqual(p.status(r.now).queue,['b','c'])}

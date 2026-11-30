@@ -137,3 +137,7 @@ assets/art/tendai-unified-7.png
 assets/art/tendai-unified-8.png
 assets/art/tendai-unified-9.png
 # SOURCE DETAIL END
+
+# Archived idle study and stale build entry: production uses 2D fighters and bin/game.js.
+assets/models/tendai-idle-relief.glb
+bin/index.js

@@ -1,4 +1,5 @@
 import {detailSprite} from '../../src/roster-detail'
+import {tendaiIdleOffset} from '../../src/tendai-idle-registration'
 import {spritePlane} from '../../src/sprite-plane'
 import {installNativeShow} from './theater-show'
 import {NativeShowSprites} from './show-sprites'
@@ -27,7 +28,7 @@ const v=Vector3.create
 export function main(){
  const lighting=installTheaterLighting()
  let config={...DEFAULT_BLOCKOUT},view:Viewpoint='throne',seated=false,time=0,clip='idle',sheet='',key='',motion=true
- let extruded=false,yaw=0,passageOpen=false,travelError=''
+ let passageOpen=false,travelError=''
  const fight=new ThroneFight(()=>config)
  const show=installNativeShow(fight,n=>lighting.pulse(n));let wantsSeat=false,hadLease=false
  fight.canStart=()=>{if(fight.duel&&show.status?.queue.length){leave();show.request();return false}return !!show.status?.mine}
@@ -44,10 +45,6 @@ export function main(){
  const camera=engine.addEntity(),target=engine.addEntity(),hero=engine.addEntity()
  const referenceSprite=new NativeShowSprites()
  Transform.create(camera);Transform.create(target);Transform.create(hero);Name.create(hero,{value:'Giant Tendai scale reference'})
- const relief=engine.addEntity()
- Transform.create(relief);Name.create(relief,{value:'Tendai extruded idle — eight silhouette meshes'})
- GltfContainer.create(relief,{src:'assets/models/tendai-idle-relief.glb',visibleMeshesCollisionMask:0,invisibleMeshesCollisionMask:0})
- Animator.create(relief,{states:[{clip:'Idle_Extruded',playing:true,loop:true,speed:1}]})
  VirtualCamera.create(camera,{lookAtEntity:target})
  function updateCamera(){const p=cameraPose(config,view);Transform.getMutable(camera).position=v(...p.position);Transform.getMutable(target).position=v(...p.target)}
  function enter(){if(transit.ride.busy)return;if(!show.status?.mine||!show.core?.self.request){wantsSeat=(!show.status?.owner||show.status.owner===show.core?.self.id)&&!show.status?.queue.length;show.request();return}wantsSeat=false;seated=true;fight.openMenu();PointerLock.createOrReplace(engine.CameraEntity,{isPointerLocked:true});view='throne';updateCamera();MainCamera.createOrReplace(engine.CameraEntity,{virtualCameraEntity:camera});InputModifier.createOrReplace(engine.PlayerEntity,{mode:InputModifier.Mode.Standard({disableWalk:true,disableJog:true,disableRun:true,disableJump:true})})}
@@ -107,14 +104,13 @@ export function main(){
   updateCamera();key=''
  }
  build()
- installBlockoutHud(()=>({artStatus:fight.artStatus,show:show.status,cheerCooldown:show.cheerRemaining(),discoveryCount:discoveries.state.visited.size,discoveryTitle:discoveries.state.detail?.title,discoveryDetail:discoveries.state.detail?.detail,discoveryAction:discoveries.nearby()?.action,rideNearby:transit.nearby(),rideBusy:transit.ride.busy,rideMessage:transit.ride.message,config,view,seated,clip,motion,extruded,yaw,passageOpen,travelError,lights:lighting.active,duel:fight.duel,fighter:fight.fighter,music:fight.music.selected,musicPlaying:fight.music.playing,musicVolume:fight.music.volume,welcomeSeconds:fight.welcomeSeconds,muted:fight.muted,inputSuspended:fight.inputSuspended}),{
+ installBlockoutHud(()=>({artStatus:fight.artStatus,show:show.status,cheerCooldown:show.cheerRemaining(),discoveryCount:discoveries.state.visited.size,discoveryTitle:discoveries.state.detail?.title,discoveryDetail:discoveries.state.detail?.detail,discoveryAction:discoveries.nearby()?.action,rideNearby:transit.nearby(),rideBusy:transit.ride.busy,rideMessage:transit.ride.message,config,view,seated,clip,motion,passageOpen,travelError,lights:lighting.active,duel:fight.duel,fighter:fight.fighter,music:fight.music.selected,musicPlaying:fight.music.playing,musicVolume:fight.music.volume,welcomeSeconds:fight.welcomeSeconds,muted:fight.muted,inputSuspended:fight.inputSuspended}),{
   joinShow:enter,cancelShow:()=>{wantsSeat=false;show.cancel()},cheerShow:()=>show.cheer(),
   inspectDiscovery:()=>{const d=discoveries.nearby();if(d)discoveries.activate(d.id)},visitDiscovery,
   boardRide:()=>{const stop=transit.nearby();if(stop)transit.board(stop)},cancelRide:()=>transit.ride.cancel(),toggleLights:()=>lighting.toggle(),
   enter,leave,visit,startFight,selectionKeyboard:()=>PointerLock.createOrReplace(engine.CameraEntity,{isPointerLocked:true}),selectMusic:m=>fight.music.play(m),previewMusic:()=>{if(fight.music.playing)fight.music.stop();else {fight.muted=false;fight.music.play()}},changeMusicVolume:n=>{fight.music.volume=Math.max(0,Math.min(.7,fight.music.volume+n))},selectFighter:f=>fight.selectFighter(f),pauseFight:()=>fight.pause(),toggleSound:()=>fight.toggleSound(),reset:()=>{config={...DEFAULT_BLOCKOUT};build()},
   view:(next:Viewpoint)=>{if(!seated)enter();view=next;updateCamera()},
-  clip:(next:string)=>{clip=next;time=0;key=''},toggleMotion:()=>{motion=!motion},
-  toggleExtrusion:()=>{extruded=!extruded;clip='idle';time=0;key=''},rotate:()=>{yaw=(yaw+30)%120}
+  clip:(next:string)=>{clip=next;time=0;key=''},toggleMotion:()=>{motion=!motion}
  })
  engine.addSystem(dt=>{
   transit.update(dt);discoveries.update(dt);theaterCues.update()
@@ -139,13 +135,9 @@ export function main(){
   const anim=art.animations[clip as keyof typeof art.animations],total=anim.frames.reduce((sum,f)=>sum+f.durationMs,0),cycle=anim.loop?total:total+600
   let ms=time*1000%cycle,i=0;while(i<anim.frames.length-1&&ms>=anim.frames[i].durationMs){ms-=anim.frames[i].durationMs;i++}
   const old=anim.frames[i],detail=detailSprite({path:old.sheet,cell:old,x:0,y:0,facing:1,rootY:168,angle:0,depth:0,width:1024,height:1024}),f=detail.cell,plane=spritePlane(detail)
-  const [x,y,z]=stagePosition(config),s=config.fighterHeight/112,offset=art.review.clips[clip as keyof typeof art.review.clips]?.frameOffsets?.[i]??{x:0,y:0},transform=Transform.getMutable(hero)
+  const [x,y,z]=stagePosition(config),s=config.fighterHeight/112,offset=clip==='idle'?tendaiIdleOffset(i):art.review.clips[clip as keyof typeof art.review.clips]?.frameOffsets?.[i]??{x:0,y:0},transform=Transform.getMutable(hero)
   transform.position=v(x-config.stageWidth*.13+(offset.x+plane.x)*s,y+(plane.y-offset.y)*s,z-.5);transform.scale=v(plane.w*s,plane.h*s,1)
-  const useRelief=extruded&&clip==='idle'
-  referenceSprite.update(!fight.duel&&!show.active&&!useRelief?[{id:0,path:'art/'+detail.path,uv:[f.x/1024,1-(f.y+f.h)/1024,(f.x+f.w)/1024,1-f.y/1024],p:[transform.position.x,transform.position.y,transform.position.z],s:[transform.scale.x,transform.scale.y,1],q:[0,0,0,1],color:[1,1,1,1],box:false,blend:false,smooth:!!detail.pixelScale}]:[],0,dt,false)
-  VisibilityComponent.createOrReplace(relief,{visible:!fight.duel&&!show.active&&useRelief})
-  const rt=Transform.getMutable(relief)
-  // Native glTF import flips X; match the original right-facing sprite and face the throne.
-  rt.position=v(x-config.stageWidth*.13,y,z-.5);rt.scale=v(-s,s,-s);rt.rotation=Quaternion.fromEulerDegrees(0,yaw,0)
+  referenceSprite.update(!fight.duel&&!show.active?[{id:0,path:'art/'+detail.path,uv:[f.x/1024,1-(f.y+f.h)/1024,(f.x+f.w)/1024,1-f.y/1024],p:[transform.position.x,transform.position.y,transform.position.z],s:[transform.scale.x,transform.scale.y,1],q:[0,0,0,1],color:[1,1,1,1],box:false,blend:false,smooth:!!detail.pixelScale}]:[],0,dt,false)
+
  })
 }

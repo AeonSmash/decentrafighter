@@ -41,7 +41,7 @@ test('all five current fighter banks transmit valid poses without fallback artwo
   const state=await page.evaluate(()=>(window as any).blockoutSnapshot());writeFileSync(`review/empress-chain-v1/spectator-${fighter}.json`,JSON.stringify(state.show,null,2));expect(state.show.wireValid).toBe(true)
   await page.keyboard.press('KeyK');await page.waitForTimeout(200)
   const received=await observer.evaluate(()=>(window as any).blockoutSnapshot().show);expect(received.frame.sprites.length).toBeGreaterThanOrEqual(fighter==='ontherise'?3:2)
-  if(fighter==='empress-trash')expect(received.frame.sprites.some((s:any)=>s.path.startsWith('art/empress-'))).toBe(true)
+  if(fighter==='empress-trash')expect(received.frame.sprites.some((s:any)=>s.path.startsWith('art/roster-detail-v1/empress-'))).toBe(true)
   await page.locator('#leave-throne-fight').click();await observer.waitForFunction(()=>(window as any).blockoutSnapshot?.().show?.owner==='')
  }
  expect(errors).toEqual([])

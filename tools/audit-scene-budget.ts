@@ -70,7 +70,7 @@ const audioPaths=unique([
  'assets/audio/ui/fighter-select.ogg'
 ])
 const environmentPaths=theater.textureFiles.map(p=>'assets/theater-v1/'+p)
-const modelPaths=['assets/models/tendai-idle-relief.glb',...[...theater.chunks.map(c=>c.file),...theater.movingFiles].map(p=>'assets/theater-v1/'+p)]
+const modelPaths=[...theater.chunks.map(c=>c.file),...theater.movingFiles].map(p=>'assets/theater-v1/'+p)
 const required=unique(['scene.json','main.crdt','bin/game.js',...texturePaths,...environmentPaths,...audioPaths,...modelPaths])
 const missing=required.filter(p=>!fs.existsSync(path.join(scene,p)))
 const excludedRequired=required.filter(p=>!publishedSet.has(p))
@@ -100,7 +100,7 @@ const shared=unique([...groups['curtain-rigger'],...groups['counterweight-rigger
 const previewIdle=detailTexturePaths(sheets(art.animations.idle))
 const profiles=Object.fromEntries(['tendai','dwarf','ontherise','chrono','empress'].map(id=>{
  const paths=unique([...groups[id],...shared,...previewIdle]);const embeddedTextures=embedded.filter(m=>m.path.includes('/models/')).reduce((n,m)=>n+m.textures,0)
- return [id,{imageFiles:paths.length,embeddedTextures,environmentImages:environmentPaths.length,totalTextureReservation:paths.length+embeddedTextures+environmentPaths.length,note:'One selected fighter, all three encounters, all UI/countdown/combo images, fire, shared environment and optional native preview; not a live simultaneous count or a guarantee of cache eviction.'}]
+ return [id,{imageFiles:paths.length,embeddedTextures,environmentImages:environmentPaths.length,totalTextureReservation:paths.length+embeddedTextures+environmentPaths.length,note:'One selected fighter, all three encounters, all UI/countdown/combo images, fire, shared environment and sprite preview; not a live simultaneous count or a guarantee of cache eviction.'}]
 }))
 const report={
  measuredAt:new Date().toISOString(),version:JSON.parse(fs.readFileSync(path.join(root,'package.json'),'utf8')).version,

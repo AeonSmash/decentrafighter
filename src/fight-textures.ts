@@ -21,6 +21,9 @@ const banks:Record<PlayableFighter,string[]>={
 }
 const receiverIds=['curtain-rigger','counterweight-rigger','midnight-marionette'] as const
 const enemies=unique(sheets({normal:spriteClips('curtain-rigger'),counterweightClips,marionetteClips,receivers:receiverIds.map(id=>({throws:throwArt.characters[id],grapple:grappleArt[id],descent:descentArt[id]}))})).map(s=>'marionette-sprites/'+s)
-export const fighterTexturePaths=(fighter:PlayableFighter)=>detailTexturePaths(banks[fighter]).map(s=>'assets/art/'+s)
+const resolved=Object.fromEntries(Object.entries(banks).map(([id,paths])=>[id,detailTexturePaths(paths).map(s=>'assets/art/'+s)])) as Record<PlayableFighter,string[]>
+const enemyPaths=detailTexturePaths(enemies).map(s=>'assets/art/'+s)
+const fights=Object.fromEntries(Object.entries(resolved).map(([id,paths])=>[id,unique([...paths,...enemyPaths,'assets/art/effects/fire-v3.png'])])) as Record<PlayableFighter,string[]>
+export const fighterTexturePaths=(fighter:PlayableFighter)=>resolved[fighter]
 /** Prime all three encounters and paired receiver poses before the countdown. */
-export const fightTexturePaths=(fighter:PlayableFighter)=>unique([...fighterTexturePaths(fighter),...detailTexturePaths(enemies).map(s=>'assets/art/'+s),'assets/art/effects/fire-v3.png'])
+export const fightTexturePaths=(fighter:PlayableFighter)=>fights[fighter]

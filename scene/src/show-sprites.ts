@@ -23,7 +23,8 @@ export class NativeShowSprites {
  update(sprites:ShowSprite[],serial:number,dt:number,interpolate=true){
   if(serial!==this.serial){this.serial=serial;this.age=0;this.origins=new Map(this.positions)}this.age+=dt
   this.slots.begin();this.positions.clear()
-  for(const s of sprites){const e=this.slots.get(s.id,JSON.stringify([s.path,s.smooth,s.box,s.blend]),spriteTextureReady(s.path?'assets/'+s.path:''))
+  for(const s of sprites){const ready=spriteTextureReady(s.path?'assets/'+s.path:''),e=this.slots.get(s.id,JSON.stringify([s.path,s.smooth,s.box,s.blend]),ready)
+   if(!ready)continue
    const t=Transform.getMutable(e),a=interpolate?Math.min(1,this.age/.05):1,p=this.origins.get(s.id),blend=p&&Math.hypot(...s.p.map((n,i)=>n-p[i]))<50?a:1
    t.position=Vector3.create(...s.p.map((n,i)=>p?p[i]+(n-p[i])*blend:n) as [number,number,number]);t.scale=Vector3.create(...s.s as [number,number,number]);t.rotation=Quaternion.create(...s.q as [number,number,number,number])
    this.positions.set(s.id,[t.position.x,t.position.y,t.position.z])

@@ -98,7 +98,7 @@ export class TheaterShow {
  private waiting(){return [...this.peers.values()].map(p=>p.data).filter(p=>p.request>0&&p.id!==this.control.owner&&this.control.used[p.id]!==p.request).sort((a,b)=>a.request-b.request||a.id.localeCompare(b.id))}
  status(now=Date.now()):ShowStatus{
   const owner=this.peers.get(this.control.owner),queue=this.waiting(),ready=now-this.joined>=1000&&now-this.stableAt>=600
-  return {owner:owner?.data.id??'',name:owner?.data.name??'',mine:owner?.data.id===this.self.id&&this.control.lease>0&&this.self.request>0&&this.self.request===this.control.ticket,queued:queue.findIndex(p=>p.id===this.self.id)+1,queue:queue.map(p=>p.name),ready,stale:!!owner&&now-owner.seen>2000,audience:this.peers.size,cheers:Math.min(100,this.applause.length*20),fighter:owner?.data.fighter??SELECT_FIGHTERS[Math.floor(now/8000)%4],frame:owner?.data.frame}
+  return {owner:owner?.data.id??'',name:owner?.data.name??'',mine:owner?.data.id===this.self.id&&this.control.lease>0&&this.self.request>0&&this.self.request===this.control.ticket,queued:queue.findIndex(p=>p.id===this.self.id)+1,queue:queue.map(p=>p.name),ready,stale:!!owner&&now-owner.seen>2000,audience:this.peers.size,cheers:Math.min(100,this.applause.length*20),fighter:owner?.data.fighter??SELECT_FIGHTERS[Math.floor(now/8000)%SELECT_FIGHTERS.length],frame:owner?.data.frame}
  }
 }
 

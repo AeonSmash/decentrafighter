@@ -1,21 +1,22 @@
 /** A renderer must never show the new atlas UVs on the preceding atlas texture.
  * Each cached surface owns one texture identity for its entire lifetime. */
 export class SpriteBindings<T> {
- private entries=new Map<string,{value:T;used:number;created:number}>();private current=new Map<number,T>();private next=new Map<number,T>();private tick=0
+ private entries=new Map<string,{value:T;used:number;readyAt?:number}>();private current=new Map<number,T>();private next=new Map<number,T>();private tick=0
  constructor(private create:()=>T,private hide:(value:T)=>void,private remove:(value:T)=>void,private idleLimit=96,private show:(value:T)=>void=()=>{},private preparationFrames=0){}
  begin(){this.tick++;this.next.clear()}
  private entry(slot:number,identity:string){
   const key=JSON.stringify([slot,identity]);let entry=this.entries.get(key)
-  if(!entry){entry={value:this.create(),used:this.tick,created:this.tick};this.entries.set(key,entry);this.hide(entry.value)}
+  if(!entry){entry={value:this.create(),used:this.tick};this.entries.set(key,entry);this.hide(entry.value)}
   entry.used=this.tick;return entry
  }
  /** Allocate a hidden material surface ahead of its first animation contact. */
- prepare(slot:number,identity:string){return this.entry(slot,identity).value}
+ prepare(slot:number,identity:string){const entry=this.entry(slot,identity);entry.readyAt??=this.tick;return entry.value}
  /** Prepare a candidate without tearing down the last drawable pose. Omitted
   * slots still disappear; pending textures alone must never erase an actor. */
  get(slot:number,identity:string,ready=true,visible=true){
   const entry=this.entry(slot,identity)
-  const drawable=ready&&this.tick-entry.created>=this.preparationFrames
+  if(ready)entry.readyAt??=this.tick;else entry.readyAt=undefined
+  const drawable=ready&&this.tick-entry.readyAt!>=this.preparationFrames
   const displayed=visible?(drawable?entry.value:this.current.get(slot)):undefined
   if(displayed!==undefined)this.next.set(slot,displayed)
   return entry.value

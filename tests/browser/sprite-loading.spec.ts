@@ -25,9 +25,9 @@ test('spectator sprites never paint an unready or failed atlas, including swaps 
   expect((await draw()).visible).toBe(1)
  }
  await page.evaluate(()=>{(window as any).probe.sprite.path='art/missing-polish.png'})
- expect(await draw()).toEqual({visible:0,changed:0})
+ const retained=await draw();expect(retained.visible).toBe(1);expect(retained.changed).toBeGreaterThan(100)
  await page.waitForTimeout(200)
- expect(await draw()).toEqual({visible:0,changed:0})
+ expect(await draw()).toEqual(retained)
  await page.evaluate(()=>{(window as any).probe.sprite.path='art/chrono-t-v1/chrono-unified-1.png'})
  expect((await draw()).visible).toBe(1)
 })

@@ -8,13 +8,15 @@ import {TheaterAttract} from '../../src/theater-attract'
 import {portraitFile,portraitUvs} from '../../src/fighter-select'
 import {duelAudioFile} from '../../src/duel-feedback'
 import {NativeShowSprites} from './show-sprites'
-import {warmFighterSprites} from './sprite-preload'
+import {fightSpriteReadiness} from './sprite-preload'
+import {retrySpriteTextures} from './sprite-textures'
+import {fightTexturePaths} from '../../src/fight-textures'
 import type {ThroneFight} from './throne-fight'
 
 const Presence=engine.defineComponent('aeonsmash::theater-show-v1',{payload:Schemas.String})
 export function installNativeShow(fight:ThroneFight,pulse:(n:number)=>void){
  let core:TheaterShow|undefined,peer:Entity|undefined,lastCapture=0,serial=0,moment=-1,cheers=0,lastSound=0,source='',pendingRequest=false,soundSerial=0,pulseAge=10,boardKey=''
- let watchedAnother=false,wasMine=false,warmFighter=''
+ let watchedAnother=false,wasMine=false,warmRun=''
  let stageProjection:ReturnType<typeof showStage>=null
  const received=new Map<Entity,string>()
  const events=new ShowEvents(),remote=new NativeShowSprites(),attract=new TheaterAttract();let sounds:ShowFrame['sounds']=[]
@@ -43,7 +45,8 @@ export function installNativeShow(fight:ThroneFight,pulse:(n:number)=>void){
    core.self.fighter=fight.fighter
    if(fight.duel&&now-lastCapture>=50){lastCapture=now;core.setFrame({...events.frame(fight.duel,fight.captureShow(),sounds,now),preparing:fight.loadingArt})}
    const s=core.tick(now),f=s.frame
-   if(warmFighter!==(f?.fighter??s.fighter)){warmFighter=f?.fighter??s.fighter;warmFighterSprites(f?.fighter??s.fighter)}
+   // A real challenger needs all encounters; idle demos request only visible frames.
+   if(f&&!s.mine){const run=s.owner+':'+f.run;if(run!==warmRun){warmRun=run;retrySpriteTextures(fightTexturePaths(f.fighter))}fightSpriteReadiness(f.fighter)}
    if(s.owner&&s.owner!==core.self.id)watchedAnother=true
    if(s.mine&&!wasMine&&watchedAnother){fight.beginTurn();watchedAnother=false}
    wasMine=s.mine
