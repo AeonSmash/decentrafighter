@@ -95,7 +95,7 @@ export function createMobileHud(){
    </UiEntity>
    {text(s.travelError||s.discoveryAction||'Explore the theater or join the next fight.',panelW-12,36,12)}
    {views?<UiEntity uiTransform={{width:panelW-12,flexDirection:'column'}}>
-    <UiEntity uiTransform={{width:'100%',flexDirection:'row',justifyContent:'space-between'}}>{button('THRONE',()=>a.visit('throne'),(panelW-22)/3)}{button('GALLERY',()=>a.visit('spectator'),(panelW-22)/3)}{button('FIGHTERS',()=>a.visit('fighters'),(panelW-22)/3)}</UiEntity>
+    <UiEntity uiTransform={{width:'100%',flexDirection:'row',justifyContent:'space-between'}}>{button('THRONE',()=>a.visit('throne'),(panelW-22)/3)}{button('GALLERY',()=>a.visit('upper'),(panelW-22)/3)}{button('FIGHTERS',()=>a.visit('fighters'),(panelW-22)/3)}</UiEntity>
     <UiEntity uiTransform={{width:'100%',flexDirection:'row',justifyContent:'space-between'}}>{button(s.rideNearby?'RIDE':'ENTRANCE',s.rideNearby?a.boardRide:()=>a.visit('entrance'),(panelW-22)/2)}{button(s.discoveryAction?'DISCOVER':s.muted?'SOUND OFF':'SOUND ON',s.discoveryAction?a.inspectDiscovery:a.toggleSound,(panelW-22)/2)}</UiEntity>
    </UiEntity>:null}
   </UiEntity>)

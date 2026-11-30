@@ -198,8 +198,8 @@
     },
     {
       "path": "scene/src/mobile-hud.tsx",
-      "sha256": "7126bc31f991f329a8d72966e4219cf6023172521a512800502745b9c32747d5",
-      "sourceSha256": "7126bc31f991f329a8d72966e4219cf6023172521a512800502745b9c32747d5"
+      "sha256": "e78d280e026586306d6520f0389fe997572ee0e546a714dc4385ac847ba3e7cc",
+      "sourceSha256": "e78d280e026586306d6520f0389fe997572ee0e546a714dc4385ac847ba3e7cc"
     },
     {
       "path": "scene/src/mobile-platform.ts",
@@ -2053,8 +2053,8 @@
     },
     {
       "path": "tools/check-mobile-hud.mjs",
-      "sha256": "b6673247c21292382d91a10a90d5af0b261eca9d64b005db24ff3c591535d788",
-      "sourceSha256": "b6673247c21292382d91a10a90d5af0b261eca9d64b005db24ff3c591535d788"
+      "sha256": "5756d499a517e3fdfe0e748b9953fec76aeec2d532252b418234e52efb17bea5",
+      "sourceSha256": "5756d499a517e3fdfe0e748b9953fec76aeec2d532252b418234e52efb17bea5"
     },
     {
       "path": "tools/export-cast-transitions.ts",

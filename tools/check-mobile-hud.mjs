@@ -63,6 +63,11 @@ try{
    if(mode==='paused'){
     await page.locator('[data-click]').filter({hasText:'MOVES'}).click();assert.ok(await page.locator('[data-label="MOVE GUIDE"]').count())
    }
+   if(mode==='spectator'){
+    await page.locator('[data-click]').filter({hasText:'VIEWS'}).click()
+    await page.locator('[data-click]').filter({hasText:'GALLERY'}).click()
+    assert.ok((await page.evaluate(()=>window.events)).some(e=>e[0]==='visit'&&e[1]==='upper'))
+   }
   }
  }
  assert.deepEqual(errors,[])
